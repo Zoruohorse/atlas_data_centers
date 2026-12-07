@@ -29,7 +29,12 @@
       "es-solaria-grid-feasibility-2025",
       "es-grid-plan-2030-2026",
       "fi-grid-priority-draft-2026",
-      "fr-shift-dc-scenarios-2026"
+      "fr-shift-dc-scenarios-2026",
+      "se-svk-large-load-pause-2026",
+      "de-reifegrad-first-cycle-2026",
+      "pl-uc84-six-month-review-2026",
+      "fr-villedieu-google-withdrawal-2026",
+      "gb-neso-10yo-attrition-2026"
     ],
     "guide": "Distinguer la demande de capacité, la réservation, le contrat de raccordement, la mise sous tension et la consommation. Séparer la priorité sectorielle du classement par maturité, le gel temporaire du refus définitif, et l'attribution initiale de la réévaluation de la puissance sous-utilisée.",
     "questions": [
@@ -66,7 +71,10 @@
       "es-spaindc-rd1032-appeal-2026",
       "be-farciennes-greenpeace-stop-request-2026",
       "fr-brebieres-corbehem-enquiry-2026",
-      "us-va-ashburn-potomac-promise-2026"
+      "us-va-ashburn-potomac-promise-2026",
+      "se-svk-large-load-pause-2026",
+      "fr-segro-marseille-permit-refusal-announced-2026",
+      "fr-ballainvilliers-par03-enquiry-2026"
     ],
     "guide": "Ne pas mettre sur le même plan une restriction d'urbanisme, une suspension de permis environnemental, une pause de réservation électrique, une proposition législative et une mobilisation. Comparer le territoire, le seuil, les exceptions et la durée, sans attribuer une règle locale au pays entier.",
     "questions": [
@@ -130,7 +138,10 @@
       "ie-equinix-db8-gas-appeal-2025",
       "gb-ai-energy-council-2025",
       "fr-shift-dc-scenarios-2026",
-      "fr-ozans-2026"
+      "fr-ozans-2026",
+      "fr-bethune-nebius-gas-supply-2026",
+      "fr-rte-fe2050-dc-scenarios-2026",
+      "jp-occto-data-center-demand-2026"
     ],
     "guide": "Distinguer couverture annuelle et corrélation horaire, production additionnelle et achat de certificats, production ou stockage associé et obligation d'autonomie. La flexibilité contractuelle, l'effacement et les exigences de tenue aux perturbations répondent à des objectifs différents.",
     "questions": [
@@ -164,7 +175,8 @@
       "us-epa-turbine-nsps-2026",
       "us-eia-energy-survey-2026",
       "us-hyperscale-electricity-emissions-study-2026",
-      "fr-shift-dc-scenarios-2026"
+      "fr-shift-dc-scenarios-2026",
+      "fr-eu-datacenterbombs-launch-2026"
     ],
     "guide": "Comparer les indicateurs avec leurs unités, seuils et périmètres : PUE, WUE, ERF et puissance informatique ou électrique. Une obligation de déclaration ne constitue pas à elle seule une norme minimale de performance ; un projet de norme ne vaut pas norme applicable.",
     "questions": [
@@ -198,7 +210,11 @@
       "ie-gb-north-south-interconnector-challenge-2025",
       "fr-villedieu-google-site-miroir-2026",
       "be-farciennes-greenpeace-stop-request-2026",
-      "sddc-campaign-expanded-2026"
+      "sddc-campaign-expanded-2026",
+      "fr-hdf-collectives-federation-meeting-2026",
+      "fr-ozans-concertation-suspension-request-2026",
+      "eu-uk-yougov-grid-priority-poll-2026",
+      "fr-eu-datacenterbombs-launch-2026"
     ],
     "relations": true,
     "guide": "Distinguer projet, contestation, recours, décision administrative et mobilisation annoncée. Une source de campagne prouve une revendication, pas sa représentativité. Une similitude de règles ne prouve ni coordination, ni transfert, ni ingérence ; distinguer souveraineté numérique et sécurité électrique.",

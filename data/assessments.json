@@ -180,5 +180,12 @@
     "kind": "procedure",
     "mechanism": "competitive-capacity-allocation",
     "detail": "Concours de capacité à certains nœuds de transport en cas de sursouscription ; critères et garanties selon le texte applicable."
+  },
+  {
+    "criterionId": "grid-reservations",
+    "regulationId": "se-svk-large-load-pause-2026",
+    "kind": "temporary",
+    "mechanism": "connection-decision-pause",
+    "detail": "Pause des nouveaux avis et décisions et modifications substantielles à partir de 50 MW ; les réservations existantes sont préservées. Mécanisme distinct d'une suspension générale des réservations."
   }
 ]

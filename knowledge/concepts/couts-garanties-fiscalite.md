@@ -1,6 +1,6 @@
 # Garanties financières, attribution des coûts et fiscalité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -36,7 +36,7 @@ Sélection de lecture, complétée automatiquement par les évaluations existant
 - Fiche cartographique : [PL](https://zoruohorse.github.io/atlas_data_centers/#PL)
 - Date d'effet renseignée : 2026-04-30
 
-La loi du 13 mars 2026 modifie le droit polonais de l’énergie, notamment en introduisant des conventions de raccordement flexibles et en révisant les conditions financières de certaines demandes. Son champ dépasse les data centers. La loi publiée le 15 avril entre généralement en vigueur le 30 avril 2026, avec exceptions et dispositions transitoires applicables le 16 octobre. Pour les demandes concernées sur des réseaux de tension nominale supérieure à 1 kV : frais de dossier de 1 PLN/kW plafonnés à 100 000 PLN, acompte de 60 PLN/kW plafonné à 6 M PLN, et garantie d’exécution distincte de 30 PLN/kW jusqu’à 100 MW puis 60 PLN/kW pour la fraction supérieure, plafonnée à 12 M PLN, sous réserve des exceptions légales. Il s’agit d’une réforme générale du raccordement, non d’une taxe spécifique aux data centers.
+La loi du 13 mars 2026 modifie le droit polonais de l’énergie, notamment en introduisant des conventions de raccordement flexibles et en révisant les conditions financières de certaines demandes. Son champ dépasse les data centers. La loi publiée le 15 avril entre généralement en vigueur le 30 avril 2026, avec exceptions et dispositions transitoires applicables le 16 octobre. Pour les demandes concernées sur des réseaux de tension nominale supérieure à 1 kV : frais de dossier de 1 PLN/kW plafonnés à 100 000 PLN, acompte de 60 PLN/kW plafonné à 6 M PLN, et garantie d’exécution distincte de 30 PLN/kW jusqu’à 100 MW puis 60 PLN/kW pour la fraction supérieure, plafonnée à 12 M PLN, sous réserve des exceptions légales. Il s’agit d’une réforme générale du raccordement, non d’une taxe spécifique aux data centers. Le bilan PSE du 1er décembre documente le fonctionnement opérationnel de la réforme ; voir pl-uc84-six-month-review-2026. Aucune nouvelle règle spécifique aux data centers n'est introduite par ce bilan.
 
 **Opérateurs :** Vérifier les frais, acomptes, garanties et dispositions transitoires applicables à la demande ; distinguer les trois instruments.
 
@@ -55,7 +55,7 @@ Le texte publié au Journal officiel le 17 novembre institue un dispositif spéc
 
 **Réseau :** Le nouveau cadre vise à qualifier les demandes et à réduire les réservations spéculatives ; les coûts de raccordement et de renforcement induits sont à la charge des investisseurs selon le dispositif.
 
-Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse) · [DCmag — nouveau dispositif grec](<https://dcmag.fr/la-grece-impose-aux-data-centers-une-contribution-annuelle-de-20-000-euros-par-mw/>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Journal officiel grec — référence FEK 190/2026](<https://search.et.gr/el/fek/?fekId=808529>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ### Texas — normes de raccordement des grandes charges §25.194
 

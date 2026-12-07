@@ -355,13 +355,15 @@
     ],
     "stage": "effective",
     "title": "Réforme générale de l’accès au réseau électrique",
-    "summary": "La loi du 13 mars 2026 modifie le droit polonais de l’énergie, notamment en introduisant des conventions de raccordement flexibles et en révisant les conditions financières de certaines demandes. Son champ dépasse les data centers. La loi publiée le 15 avril entre généralement en vigueur le 30 avril 2026, avec exceptions et dispositions transitoires applicables le 16 octobre. Pour les demandes concernées sur des réseaux de tension nominale supérieure à 1 kV : frais de dossier de 1 PLN/kW plafonnés à 100 000 PLN, acompte de 60 PLN/kW plafonné à 6 M PLN, et garantie d’exécution distincte de 30 PLN/kW jusqu’à 100 MW puis 60 PLN/kW pour la fraction supérieure, plafonnée à 12 M PLN, sous réserve des exceptions légales. Il s’agit d’une réforme générale du raccordement, non d’une taxe spécifique aux data centers.",
+    "summary": "La loi du 13 mars 2026 modifie le droit polonais de l’énergie, notamment en introduisant des conventions de raccordement flexibles et en révisant les conditions financières de certaines demandes. Son champ dépasse les data centers. La loi publiée le 15 avril entre généralement en vigueur le 30 avril 2026, avec exceptions et dispositions transitoires applicables le 16 octobre. Pour les demandes concernées sur des réseaux de tension nominale supérieure à 1 kV : frais de dossier de 1 PLN/kW plafonnés à 100 000 PLN, acompte de 60 PLN/kW plafonné à 6 M PLN, et garantie d’exécution distincte de 30 PLN/kW jusqu’à 100 MW puis 60 PLN/kW pour la fraction supérieure, plafonnée à 12 M PLN, sous réserve des exceptions légales. Il s’agit d’une réforme générale du raccordement, non d’une taxe spécifique aux data centers. Le bilan PSE du 1er décembre documente le fonctionnement opérationnel de la réforme ; voir pl-uc84-six-month-review-2026. Aucune nouvelle règle spécifique aux data centers n'est introduite par ce bilan.",
     "sourceIds": [
       "eli-gov-pl-b742e4c1",
       "ure-gov-pl-bb1e66ab",
       "pl-grid-gov-fees-2026",
       "pl-grid-ure-law-2026",
-      "pl-grid-garrigues-2026"
+      "pl-grid-garrigues-2026",
+      "curebot16-20261207-44",
+      "curebot16-20261207-45"
     ],
     "actorIds": [
       "pl-ure"
@@ -1232,7 +1234,8 @@
     "sourceIds": [
       "gr-law-5356-2026",
       "gr-law-5356-zeya",
-      "curebot-20261124-13"
+      "curebot-20261124-13",
+      "gr-fek-190-20261117-registry"
     ],
     "impacts": {
       "operator": "Intégrer les garanties, les coûts de raccordement et de renforcement ainsi que la contribution locale et les contrats d’approvisionnement dans le modèle financier.",
@@ -1425,7 +1428,7 @@
     "date": "2026-02-05",
     "stage": "effective",
     "title": "Reifegradverfahren — sélection des demandes par maturité",
-    "summary": "Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires.",
+    "summary": "Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service.",
     "topics": [
       "grid",
       "power"
@@ -1434,7 +1437,8 @@
       "de-reifegrad-announce-2026",
       "de-reifegrad-operational-2026",
       "feb-20261125-22",
-      "avril-20261125-34"
+      "avril-20261125-34",
+      "curebot16-20261207-52"
     ],
     "effectiveFrom": "2026-04-01",
     "actorIds": [
@@ -1626,7 +1630,7 @@
     "date": "2026-03-25",
     "stage": "adopted",
     "title": "Proposition de loi David Ros — encadrement territorial des data centers",
-    "summary": "La commission des affaires économiques n’a pas adopté de texte le 25 février. Le Sénat adopte la proposition en première lecture le 25 mars puis la transmet à l’Assemblée nationale. Le texte prévoit notamment des orientations stratégiques d’implantation dans les documents de planification et un dispositif PINM. Distinguer les dispositions de la proposition non définitivement adoptées et le régime PINM devenu loi par la loi de simplification du 26 mai. Le dépôt initial remonte au 17 février 2025 ; ne pas attribuer automatiquement les dispositions fiscales et hydriques de cette version au texte adopté en 2026. Dans une publication personnelle, David Ros demande une stratégie nationale de déploiement et une meilleure concertation ; cette position ne modifie pas le stade parlementaire.",
+    "summary": "La commission des affaires économiques n’a pas adopté de texte le 25 février. Le Sénat adopte la proposition en première lecture le 25 mars puis la transmet à l’Assemblée nationale. Le texte prévoit notamment des orientations stratégiques d’implantation dans les documents de planification et un dispositif PINM. Distinguer les dispositions de la proposition non définitivement adoptées et le régime PINM devenu loi par la loi de simplification du 26 mai. Le dépôt initial remonte au 17 février 2025 ; ne pas attribuer automatiquement les dispositions fiscales et hydriques de cette version au texte adopté en 2026. Dans une publication personnelle, David Ros demande une stratégie nationale de déploiement et une meilleure concertation ; cette position ne modifie pas le stade parlementaire. Une publication personnelle collectée le 30 novembre annonce une lettre ouverte à la ministre déléguée demandant planification territoriale, autonomie stratégique et recherche nationale. Ce plaidoyer ne modifie pas le stade de la proposition de loi.",
     "topics": [
       "planning",
       "territory",
@@ -1642,7 +1646,8 @@
       "curebot8-20261125-97",
       "fr-ros-ppl-initial-2025",
       "curebot14-20261126-73",
-      "curebot15-20261127-30"
+      "curebot15-20261127-30",
+      "curebot16-20261207-65"
     ],
     "actorIds": [
       "fr-david-ros"
@@ -2693,6 +2698,35 @@
     "impacts": {
       "operator": "Perspective d’un cadre européen facilitant le développement des capacités cloud et IA ; les dispositions contraignantes dépendent de la procédure législative.",
       "grid": "Objectif susceptible d’accroître les besoins de capacité ; aucune conversion directe en MW électriques ou consommation n’est établie."
+    }
+  },
+  {
+    "id": "se-svk-large-load-pause-2026",
+    "scope": "national",
+    "countries": [
+      "SE"
+    ],
+    "date": "2026-12-03",
+    "stage": "temporary",
+    "topics": [
+      "grid",
+      "power"
+    ],
+    "title": "Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus",
+    "summary": "Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.",
+    "sourceIds": [
+      "se-svk-grid-pause-20261203",
+      "curebot16-20261207-15",
+      "curebot16-20261207-16"
+    ],
+    "actorIds": [
+      "se-svenska-kraftnat"
+    ],
+    "effectiveUntil": "2027-06-30",
+    "milestone": "Réévaluation à l’issue de la pause annoncée au 30 juin 2027 ; éventuelle prolongation à vérifier.",
+    "impacts": {
+      "operator": "Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.",
+      "grid": "Le GRT cherche à coordonner consommation, production, transport et flexibilité ; il poursuit les études de capacité."
     }
   }
 ]

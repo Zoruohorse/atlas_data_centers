@@ -1,6 +1,6 @@
 # Transparence
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -36,10 +36,11 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2024 | HU | Publication | Déclaration hongroise à la base européenne (`hu-dc-reporting-2024`) | [Loi modificative · Nemzeti Jogszabálytár](<https://njt.jog.gov.hu/jogszabaly/2024-87-00-00.0>) (primaire) |
 | 2023-09-20 | Union européenne | Publication | Directive européenne sur l’efficacité énergétique (`eu-efficiency-2023`) | [Directive 2023/1791 · EUR-Lex](<https://eur-lex.europa.eu/eli/dir/2023/1791/oj>) (primaire) |
 
-## Événements (29)
+## Événements (30)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-03 | FR | Contexte documenté | Data Center Bombs — nouvelle cartographie européenne des impacts potentiels (`fr-eu-datacenterbombs-launch-2026`) | [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) |
 | 2026-11-12 | FI | Contexte documenté | Fingrid — 126 GW de demandes indicatives liées aux data centers (`fi-fingrid-enquiries-nov2026`) | [Fingrid — demandes au 12 novembre 2026](<https://www.fingrid.fi/globalassets/dokumentit/fi/palvelut/kulutuksen-ja-tuotannon-liittaminen-kantaverkkoon/fingrid-liityntakyselyjen-maara-12.11.2026.pdf>) (primaire) |
 | 2026-11-06 | NL | Contexte documenté | Pays-Bas — lettre de la société civile demandant une planification (`nl-leitmotiv-plan-letter-2026`) | [Leitmotiv — lettre de mobilisation du 6 novembre](<https://leitmotiv.digital/publications/tijd-voor-een-plan>) (primaire) |
 | 2026-10-30 | SE, NO, BE, NL | Contexte documenté | Investigate Europe — enquête sur les conditions de travail des chantiers (`eu-construction-labour-investigation-2026`) | [Investigate Europe — enquête sur les conditions de travail](<https://www.investigate-europe.eu/posts/electrocutions-mental-terror-and-withheld-wages-the-exploited-workers-building-europes-data-centres>) (analyse) |
