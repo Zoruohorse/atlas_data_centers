@@ -1,6 +1,6 @@
 # Approvisionnement, additionnalité et flexibilité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -67,7 +67,7 @@ Le texte publié au Journal officiel le 17 novembre institue un dispositif spéc
 
 **Réseau :** Le nouveau cadre vise à qualifier les demandes et à réduire les réservations spéculatives ; les coûts de raccordement et de renforcement induits sont à la charge des investisseurs selon le dispositif.
 
-Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse) · [DCmag — nouveau dispositif grec](<https://dcmag.fr/la-grece-impose-aux-data-centers-une-contribution-annuelle-de-20-000-euros-par-mw/>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Journal officiel grec — référence FEK 190/2026](<https://search.et.gr/el/fek/?fekId=808529>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ### Exigences immédiates pour les grandes charges raccordées directement à Fingrid
 
@@ -160,11 +160,38 @@ Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11
 - Identifiant : `fr-ozans-2026` · 2026-11-02 · FR — Ozans, Indre · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis.
+Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie.
 
 **Réseau :** La concertation couvre aussi le raccordement électrique porté par RTE.
 
 Sources : [Concertation · RTE](<https://assets.rte-france.com/prod/public/2026-10/2026-10-12-cp-lancement-concertation-centre-donnees-ozans.pdf>) (primaire) · [ENGIE — communiqué du 13 novembre](<https://newsroom.engie.com/actualites/engie-et-google-s-associent-pour-developper-les-solutions-energetiques-d-un-projet-de-data-center-envisage-pres-de-chateauroux-en-france-07134-ff316.html>) (primaire) · [Presse · Le Monde](<https://www.lemonde.fr/economie/article/2026/10/16/dans-le-berry-un-vent-de-revolte-souffle-contre-le-projet-de-data-center-de-google_6795466_3234.html>) (analyse). Autres références : voir `fr-ozans-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Béthune — recours au gaz envisagé pour compléter le raccordement
+
+- Identifiant : `fr-bethune-nebius-gas-supply-2026` · 2026-12-04 · FR — Béthune, Pas-de-Calais · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Reporterre rapporte, à partir de pièces de consultation, le projet de quinze groupes au gaz en complément de l’alimentation réseau pour la première phase d’Azur Datacenter / Nebius sur l’ancienne usine Bridgestone. Le porteur vise 240 MW à terme selon Nord France Invest, avec une montée en charge par paliers. Une page préfectorale confirme l’existence du dossier de consultation et d’une pièce sur les émissions ; les documents techniques n’ont pas été relus intégralement. Les groupes, volumes de gaz et émissions restent des caractéristiques et estimations rapportées, non des résultats constatés. Aucun fonctionnement effectif au gaz ni autorisation définitive ne sont déduits.
+
+Sources : [Nord France Invest — projet Nebius / Azur Datacenter](<https://www.nordfranceinvest.fr/success-story/nebius-azur-datacenter-ia-bethune/>) (primaire) · [Préfecture du Pas-de-Calais — consultation SIG Reverse Industry à Béthune](<https://www.pas-de-calais.gouv.fr/layout/set/print/Publications/Consultation-du-public/Participation-du-public-par-voie-electronique/Societe-SIG-REVERSE-INDUSTRY-a-Bethune>) (primaire) · [Reporterre — enquête sur le gaz à Béthune](<https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des>) (analyse). Autres références : voir `fr-bethune-nebius-gas-supply-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### RTE — trajectoires de consommation des data centers dans les Futurs énergétiques
+
+- Identifiant : `fr-rte-fe2050-dc-scenarios-2026` · 2026-12-02 · FR · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le point d’étape indique que les variantes étudiées donnent 15 à 40 TWh de consommation annuelle des centres de données en France en 2035. RTE relève 16 GW supplémentaires de volumes de raccordement contractualisés depuis fin 2024, et souligne l’incertitude de la concrétisation et du taux d’utilisation (notamment la redondance). Les projections ne sont ni des prévisions certaines ni la somme des puissances réservées. Les trajectoires RTE sont distinctes des hypothèses du Shift Project du 26 novembre.
+
+Sources : [RTE — Futurs énergétiques 2050, point d’étape du 2 décembre, p. 19](<https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf>) (primaire) · [RTE — présentation du point d’étape](<https://www.rte-france.com/actualites/2026-12-02-actualisation-futurs-energetique-2050>) (primaire). Autres références : voir `fr-rte-fe2050-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Japon — demande électrique additionnelle projetée des data centers à 2035
+
+- Identifiant : `jp-occto-data-center-demand-2026` · 2026-01-21 · JP · Contexte documenté
+- Fiche cartographique : [JP](https://zoruohorse.github.io/atlas_data_centers/?view=world#JP)
+
+Le tableau de prévision OCCTO de janvier 2026 distingue les nouvelles installations et extensions de data centers des usines de semi-conducteurs. La contribution additionnelle des data centers atteint 49,4 TWh/an à l’exercice 2035. L’analyse du Renewable Energy Institute publiée en décembre souligne la concentration géographique et la nécessité d’adapter le réseau et la production. Ce chiffre est une prévision conditionnelle de demande additionnelle, non une consommation totale actuelle ni une puissance contractualisée.
+
+Sources : [OCCTO — prévisions nationales de demande, janvier 2026](<https://www.occto.or.jp/news/010743.html>) (primaire) · [OCCTO — tableau des demandes additionnelles des data centers et semi-conducteurs](<https://www.occto.or.jp/assets/rijikai/01272672/rijikai_549_gian7.pdf#page=77>) (primaire) · [Renewable Energy Institute — analyse de la demande électrique japonaise](<https://www.renewable-ei.org/en/activities/column/REupdate/20261201.php>) (analyse). Autres références : voir `jp-occto-data-center-demand-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

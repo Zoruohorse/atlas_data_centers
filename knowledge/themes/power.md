@@ -1,15 +1,16 @@
 # Système électrique
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
 Les documents multithématiques apparaissent dans plusieurs index. Les entrées sont classées par date documentaire ; un état absent signifie une information non renseignée.
 
-## Réglementation (31)
+## Réglementation (32)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-03 | SE | Mesure temporaire | Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus (`se-svk-large-load-pause-2026`) | [Svenska kraftnät — décision et FAQ du 3 décembre 2026](<https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/>) (primaire) |
 | 2026-11-24 | ES | Annonce officielle | Exigences techniques minimales de raccordement — annonce du 24 novembre (`es-grid-minimum-requirements-20261124`) | [MITECO — annonce des exigences minimales de raccordement](<https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-requisitos-minimos-para-las-instalaciones-qu.html>) (primaire) |
 | 2026-11-19 | US | Adoption | Bipartisan American Affordability and Jobs Act — vote du Sénat (`us-baaja-permitting-2026`) | [Commission sénatoriale EPW — état au 23 novembre](<https://www.epw.senate.gov/press/dem/whitehouse-urges-swift-house-passage-of-permitting-reform-data-center-accountability-bill/>) (primaire) |
 | 2026-11-12 | BE — Wallonie | Annonce officielle | Wallonie — cadre d’accueil des data centers (`be-wallonia-framework-2026`) | [Gouvernement wallon — cadre d’accueil](<https://www.wallonie.be/fr/acteurs-et-institutions/wallonie/gouvernement-de-wallonie/communiques-presse/2026-11-12>) (primaire) |
@@ -42,10 +43,15 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2025-10-23 | US | Consultation | DOE/FERC — ouverture du dossier fédéral sur les grandes charges (`us-ferc-rm26-4-2025`) | [DOE · directives section 403, 23 octobre 2025](<https://www.energy.gov/topics/2025-doe-403-orders>) (primaire) |
 | 2025 | IE | Annonce officielle | Private Wires — projet d’ouverture encadrée des liaisons privées (`ie-private-wires-bill`) | [Gouvernement irlandais — Private Wires Policy](<https://www.gov.ie/en/department-of-climate-energy-and-the-environment/press-releases/minister-obrien-secures-government-approval-for-new-private-wires-policy-to-unlock-private-sector-investment-in-electricity-infrastructure/>) (primaire) |
 
-## Événements (86)
+## Événements (93)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-04 | FR — Béthune, Pas-de-Calais | Projet ou infrastructure | Béthune — recours au gaz envisagé pour compléter le raccordement (`fr-bethune-nebius-gas-supply-2026`) | [Nord France Invest — projet Nebius / Azur Datacenter](<https://www.nordfranceinvest.fr/success-story/nebius-azur-datacenter-ia-bethune/>) (primaire) |
+| 2026-12-03 | FR | Contexte documenté | Data Center Bombs — nouvelle cartographie européenne des impacts potentiels (`fr-eu-datacenterbombs-launch-2026`) | [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) |
+| 2026-12-02 | FR | Contexte documenté | RTE — trajectoires de consommation des data centers dans les Futurs énergétiques (`fr-rte-fe2050-dc-scenarios-2026`) | [RTE — Futurs énergétiques 2050, point d’étape du 2 décembre, p. 19](<https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf>) (primaire) |
+| 2026-12-01 | DE | Contexte documenté | Allemagne — résultats du premier cycle de raccordement par maturité (`de-reifegrad-first-cycle-2026`) | [TransnetBW — bilan commun des quatre GRT, 1er décembre](<https://www.transnetbw.de/de/newsroom/news/abschluss-des-ersten-reifegradverfahrens-uenb-vergeben-bundesweit-54-neue-netzanschlusse-fur-grossverbraucher>) (primaire) |
+| 2026-12-01 | PL | Contexte documenté | Pologne — premier bilan opérationnel de la réforme UC84 (`pl-uc84-six-month-review-2026`) | [PSE — bilan des six premiers mois de la réforme UC84](<https://www.pse.pl/biuro-prasowe/aktualnosci/-/asset_publisher/fwWgbbtxcZUt/content/ustawa-sieciowa-przynosi-efekty-pse-podsumowuja-pol-roku-dzialania-uc84?safeargs=696e686572697452656469726563743d66616c7365>) (primaire) |
 | 2026-11-26 | FR | Contexte documenté | The Shift Project — scénarios français de consommation des data centers (`fr-shift-dc-scenarios-2026`) | [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) |
 | 2026-11-20 | ES | Contexte documenté | Approbation du plan de réseau électrique espagnol à horizon 2030 (`es-grid-plan-2030-2026`) | [MITECO — planification électrique 2030 approuvée](<https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-planificacion-electrica-en-el-horizonte-2.html>) (primaire) |
 | 2026-11-19 | Union européenne | Contexte documenté | AIE — World Energy Outlook 2026 : demande électrique des data centers (`eu-iea-weo2026-context`) | [AIE — World Energy Outlook 2026, principaux résultats](<https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings>) (primaire) |
@@ -63,6 +69,7 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026-09-30 | PL | Contexte documenté | Pologne — baisse rapportée des volumes de demandes après la réforme (`pl-grid-queue-20260930`) | [URE — loi du 13 mars, Dz.U. 2026 poz.516](<https://www.ure.gov.pl/download/9/16202/DzUz2026poz516.pdf>) (primaire) |
 | 2026-09-25 | Union européenne | Contexte documenté | Transparence des data centers — saisine du comité d’Aarhus (`eu-aarhus-dc-transparency-2026`) | [CEE-ONU — communication de Lighthouse Reports du 25 septembre](<https://unece.org/sites/default/files/2026-11/Communication_Lighthouse_Reports_EU_25.09.2026_redacted.pdf>) (primaire) |
 | 2026-09-25 | FR | Contexte documenté | Débat présidentiel sur l’IA — souveraineté et infrastructures (`fr-ia-energy-presidential-debate-2026`) | [Next — débat présidentiel sur l’IA du 25 septembre](<https://next.ink/258927/presidentielle-2027-un-debat-sur-lia-entre-souverainete-et-clivages-rejoues/>) (analyse) |
+| 2026-09-22 | GB | Contexte documenté | Grande-Bretagne — NESO révise les hypothèses de demande des data centers (`gb-neso-10yo-attrition-2026`) | [NESO — Electricity Markets Advisory Council, 22 septembre 2026](<https://www.neso.energy/document/388756/download>) (primaire) |
 | 2026-09-21 | NO | Contexte documenté | Elhub — consommation et profil de charge des data centers (`no-elhub-demand-2026`) | [Elhub — rapport sur la consommation électrique, 21 septembre](<https://frzq0sxltynr.objectstorage.eu-frankfurt-1.oci.customer-oci.com/n/frzq0sxltynr/b/insight-prod-open-data-osb/o/download/publications/elhub_analyse_hvordan_bruker_datasentre_strom_202609.pdf>) (primaire) |
 | 2026-09-18 | DE | Contexte documenté | Allemagne — bilan semestriel de la stratégie nationale des centres de données (`de-dc-strategy-2026`) | [Gouvernement fédéral — bilan du 18 septembre](<https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/rechenzentrumsstrategie-2412884>) (primaire) |
 | 2026-09-16 | FR | Contexte documenté | Rapport sénatorial sur l’empreinte environnementale de l’IA (`fr-senat-ai-footprint-report-2026`) | [Sénat — rapport d’information n° 949 du 16 septembre](<https://www.senat.fr/rap/r25-949/r25-949_mono.html>) (primaire) |
@@ -94,6 +101,7 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026-02-13 | GB | Contexte documenté | Ofgem — état initial de la file de grandes consommations (`gb-ofgem-demand-snapshot-2026`) | [Ofgem — Call for Input du 13 février](<https://www.ofgem.gov.uk/call-for-input/demand-connections-reform>) (primaire) |
 | 2026-02-13 | NL | Contexte documenté | Pays-Bas — estimation de l’empreinte de Microsoft par Leitmotiv (`nl-leitmotiv-ms-energy-estimate-2026`) | [Leitmotiv — estimation de l’empreinte électrique de Microsoft](<https://leitmotiv.digital/publications/estimating-microsoft-energy-footprint-in-the-netherlands>) (primaire) |
 | 2026-01-28 | DE | Contexte documenté | Allemagne — scénarios régionaux des GRD à 2045 (`de-distribution-regional-scenarios-2045`) | [BDEW — scénarios de distribution à 2045](<https://www.bdew.de/energie/stromverteilnetzbetreiber-veroeffentlichen-regionalszenarien/>) (primaire) |
+| 2026-01-21 | JP | Contexte documenté | Japon — demande électrique additionnelle projetée des data centers à 2035 (`jp-occto-data-center-demand-2026`) | [OCCTO — prévisions nationales de demande, janvier 2026](<https://www.occto.or.jp/news/010743.html>) (primaire) |
 | 2026-01-06 | FR | Contexte documenté | ADEME — cinq scénarios de consommation des centres de données à 2060 (`fr-ademe-dc-scenarios-2060`) | [ADEME — communiqué du 6 janvier](<https://www.ademe.fr/presse/communique-national/centres-de-donnees-numeriques-perspectives-devolution-de-leurs-consommations/>) (primaire) |
 | 2026 | BR | Contexte documenté | Brésil — options de valorisation de l’électricité renouvelable écrêtée (`br-engie-curtailment-options-2026`) | [Folha / Reuters — options Engie face à l’écrêtement](<https://www1.folha.uol.com.br/mercado/2026/02/engie-avalia-baterias-e-data-center-para-aliviar-cortes-em-parque-solar-no-brasil.shtml>) (analyse) |
 | 2026 | CA | Contexte documenté | Canada — articulation des investissements IA et du gaz (`ca-federal-gas-dc-debate-2026`) | [Radio-Canada — débouchés du gaz naturel](<https://ici.radio-canada.ca/nouvelle/2296792/ottawa-ia-gaz-centres-donnees>) (analyse) |

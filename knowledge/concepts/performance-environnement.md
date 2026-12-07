@@ -1,6 +1,6 @@
 # Performance environnementale, chaleur, eau et reporting
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -165,6 +165,15 @@ Sources : [Nature Sustainability — étude des hyperscales américains](<https:
 La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW en novembre 2025, 21 GW en octobre 2026. Les scénarios tendanciels détaillés atteignent 43 à 76 TWh en 2035 et 69 à 117 TWh en 2050 ; la page de présentation arrondit les valeurs hautes à 80 et 120 TWh. Il s’agit de scénarios dépendants de la concrétisation des projets, non de consommations constatées ni de capacités IT. La page officielle est datée du 26 novembre ; la note actualise le rapport d’octobre 2025. Les recommandations de planification et de priorisation sont des propositions du think tank.
 
 Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Data centers : leur consommation électrique pourrait atteindre celle de toute l’industrie française en 2050](<https://tecsol-quotidien.fr/data-centers-leur-consommation-electrique-pourrait-atteindre-celle-de-toute-lindustrie-francaise-en-2050/>) (analyse). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Data Center Bombs — nouvelle cartographie européenne des impacts potentiels
+
+- Identifiant : `fr-eu-datacenterbombs-launch-2026` · 2026-12-03 · FR · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen.
+
+Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [Investigate Europe — enquête Blackout](<https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains->) (analyse). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

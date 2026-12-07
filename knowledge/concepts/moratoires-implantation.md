@@ -1,6 +1,6 @@
 # Moratoires, urbanisme et autorisations
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -187,7 +187,7 @@ Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.
 - Identifiant : `fr-brebieres-corbehem-enquiry-2026` · 2026-11-18 · FR — Brebières, Corbehem et Noyelles-sous-Bellonne · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Le registre, encore en préparation lors de la collecte, annonce une enquête publique unique du 1er décembre 2026 au 15 janvier 2027 sur quatre bâtiments de data centers, le poste 225 kV Fond de Sailly et la liaison souterraine associée. Le projet réutilise une friche de 23 ha. L’ouverture reste à confirmer par l’arrêté et le registre définitif ; aucune autorisation n’est acquise. L’arrêté du 10 novembre 2026 prescrit l’enquête publique unique du 1er décembre 2026 au 15 janvier 2027. Les avis officiels des communes confirment le calendrier et les demandes de DUP relatives au poste et à la liaison 225 kV Fond de Sailly ; l’ouverture effective et les décisions finales restent à suivre.
+Le registre, encore en préparation lors de la collecte, annonce une enquête publique unique du 1er décembre 2026 au 15 janvier 2027 sur quatre bâtiments de data centers, le poste 225 kV Fond de Sailly et la liaison souterraine associée. Le projet réutilise une friche de 23 ha. L’ouverture reste à confirmer par l’arrêté et le registre définitif ; aucune autorisation n’est acquise. L’arrêté du 10 novembre 2026 prescrit l’enquête publique unique du 1er décembre 2026 au 15 janvier 2027. Les avis officiels des communes confirment le calendrier et les demandes de DUP relatives au poste et à la liaison 225 kV Fond de Sailly ; l’ouverture effective et les décisions finales restent à suivre. La presse du 30 novembre annonce l’ouverture le lendemain. Les 264 MW et 400 MW avec groupes cités ne sont pas repris comme puissances réservées ; le calendrier initial reste celui prescrit par l’arrêté.
 
 Sources : [Registre de l’enquête publique Brebières–Corbehem](<https://www.dc-brebieres-corbehem.fr/>) (primaire) · [Ville de Vitry-en-Artois — avis d’enquête publique](<https://www.vitryenartois.fr/actualites/ville/689-enquete-publique.html>) (primaire) · [Commune de Gouy-sous-Bellonne — avis d’enquête publique](<https://www.gouysousbellonne.fr/actualite/438/1751-avis-d-enquete-publique.htm>) (primaire). Autres références : voir `fr-brebieres-corbehem-enquiry-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -199,6 +199,39 @@ Sources : [Registre de l’enquête publique Brebières–Corbehem](<https://www
 Le comté de Loudoun annonce des mesures approuvées à l’unanimité en vue de retirer les usages data centers de l’ancien campus universitaire acquis par AWS et d’accélérer un autre aménagement. L’accord annoncé est préliminaire et limité au site ; il ne vaut ni interdiction générale dans le comté ni moratoire de Virginie.
 
 Sources : [Loudoun County — accord préliminaire avec Amazon](<https://www.loudoun.gov/m/NewsFlash/Home/Detail/10944>) (primaire) · [Des habitants font reculer Amazon qui abandonne quatre centres de données sur un terrain acheté 390 millions d'euros et laisse la place à des logements, un complexe sportif et un centre culturel](<https://www.lesnumeriques.com/intelligence-artificielle/des-habitants-font-reculer-amazon-qui-abandonne-quatre-centres-de-donnees-sur-un-terrain-achete-390-millions-d-euros-et-laisse-la-place-a-des-logements-un-complexe-sportif-et-un-centre-culturel-n267790.html>) (analyse). Autres références : voir `us-va-ashburn-potomac-promise-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus
+
+- Identifiant : `se-svk-large-load-pause-2026` · 2026-12-03 · SE · Mesure temporaire
+- Fiche cartographique : [SE](https://zoruohorse.github.io/atlas_data_centers/#SE)
+- Fin renseignée : 2027-06-30
+- Échéance : Réévaluation à l’issue de la pause annoncée au 30 juin 2027 ; éventuelle prolongation à vérifier.
+
+Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.
+
+**Opérateurs :** Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.
+
+**Réseau :** Le GRT cherche à coordonner consommation, production, transport et flexibilité ; il poursuit les études de capacité.
+
+Sources : [Svenska kraftnät — décision et FAQ du 3 décembre 2026](<https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/>) (primaire) · [Investing.com — pause suédoise](<https://fr.investing.com/news/world-news/la-suede-suspend-les-raccordements-des-grands-centres-de-donnees-jusquen-2027-3722260>) (analyse) · [Energynews — pause des décisions](<https://energynews.pro/en/svenska-kraftnat-temporarily-suspends-grid-connection-decisions-for-very-large-power-users>) (analyse). Autres références : voir `se-svk-large-load-pause-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Marseille Saint-André — refus du permis annoncé politiquement
+
+- Identifiant : `fr-segro-marseille-permit-refusal-announced-2026` · 2026-11-24 · FR — Saint-André, Marseille · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Gomet’ rapporte que le maire des 15e et 16e arrondissements a annoncé le 24 novembre que le permis du projet SEGRO ne serait pas délivré. Le même article précise que la Ville indiquait officiellement que l’instruction était encore en cours. Un refus notifié n’est pas établi ; distinguer la position municipale, l’autorisation environnementale préfectorale rapportée et le permis de construire.
+
+Sources : [Gomet’ — refus de permis annoncé par un élu](<https://gomet.net/data-center-segro-de-saint-andre-marseille-refuse-le-permis/>) (analyse). Autres références : voir `fr-segro-marseille-permit-refusal-announced-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Ballainvilliers — enquête publique unique sur PAR03
+
+- Identifiant : `fr-ballainvilliers-par03-enquiry-2026` · 2026-11-16 · FR — Ballainvilliers, Essonne · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+L’enquête publique concernant Data Serres (Goodman France) et le raccordement de RTE est ouverte le 16 novembre. Le calendrier initial publié fixe la clôture au 18 décembre 2026. Des résultats de recherche donnent une prolongation possible au 9 janvier 2027, non corroborée par le registre officiel consultable dans les résultats ; la date définitive doit être vérifiée. L’enquête ne vaut pas autorisation.
+
+Sources : [Registre officiel — projet PAR03 Ballainvilliers](<https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers/>) (primaire) · [Commune de Villiers-sur-Orge — avis d’enquête publique](<https://www.villiers-sur-orge.fr/projet-de-data-center-enquete-publique/>) (primaire) · [Mesinfos — enquête publique Data Serres](<https://mesinfos.fr/91160-ballainvilliers/ballainvilliers-enquete-sur-un-projet-de-construction-d-un-data-center-343854.html>) (analyse). Autres références : voir `fr-ballainvilliers-par03-enquiry-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Qualification de projet d’intérêt national majeur
 

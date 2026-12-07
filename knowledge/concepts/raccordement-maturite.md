@@ -1,6 +1,6 @@
 # Raccordement, maturité et réservation de capacité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -27,6 +27,7 @@ Les évaluations existantes sont reproduites sans créer de nouvelle qualificati
 | Maturité des demandes | DE | Application | Procédure | Évaluation commune par cycles, sur des critères vérifiables de maturité et probabilité de réalisation ; procédure des GRT, pas une priorité sectorielle inscrite dans la loi. | `de-reifegrad-procedure-2026` · [TransnetBW — annonce commune des quatre GRT du 5 février](<https://www.transnetbw.de/de/newsroom/news/uebertragungsnetzbetreiber-fuehren-reifegradverfahren-ein>) (primaire) |
 | Réservation de capacité | FR | Application | Obligation | Réévaluation de la puissance de raccordement en soutirage selon les modalités CRE ; option progressive jusqu’à dix ans. | `fr-uioli-2025` · [Code de l’énergie — article L.342-24](<https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047990582/2026-10-26>) (primaire) |
 | Réservation de capacité | ES | Application | Procédure | Concours de capacité à certains nœuds de transport en cas de sursouscription ; critères et garanties selon le texte applicable. | `es-demand-competition-framework` · [BOE — RD 1183/2020, version consolidée](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-17278>) (primaire) |
+| Réservation de capacité | SE | Mesure temporaire | Mesure temporaire | Pause des nouveaux avis et décisions et modifications substantielles à partir de 50 MW ; les réservations existantes sont préservées. Mécanisme distinct d'une suspension générale des réservations. | `se-svk-large-load-pause-2026` · [Svenska kraftnät — décision et FAQ du 3 décembre 2026](<https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/>) (primaire) |
 
 ## Cas documentés
 
@@ -144,7 +145,7 @@ Sources : [Décision B3027 · CREG](<https://www.creg.be/fr/publications/decisio
 - Fiche cartographique : [DE](https://zoruohorse.github.io/atlas_data_centers/#DE)
 - Date d'effet renseignée : 2026-04-01
 
-Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires.
+Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service.
 
 **Opérateurs :** Préparer les justificatifs et respecter les fenêtres de dépôt ; vérifier les modalités propres à chaque GRT.
 
@@ -250,6 +251,57 @@ La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW 
 
 Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Data centers : leur consommation électrique pourrait atteindre celle de toute l’industrie française en 2050](<https://tecsol-quotidien.fr/data-centers-leur-consommation-electrique-pourrait-atteindre-celle-de-toute-lindustrie-francaise-en-2050/>) (analyse). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
+### Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus
+
+- Identifiant : `se-svk-large-load-pause-2026` · 2026-12-03 · SE · Mesure temporaire
+- Fiche cartographique : [SE](https://zoruohorse.github.io/atlas_data_centers/#SE)
+- Fin renseignée : 2027-06-30
+- Échéance : Réévaluation à l’issue de la pause annoncée au 30 juin 2027 ; éventuelle prolongation à vérifier.
+
+Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.
+
+**Opérateurs :** Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.
+
+**Réseau :** Le GRT cherche à coordonner consommation, production, transport et flexibilité ; il poursuit les études de capacité.
+
+Sources : [Svenska kraftnät — décision et FAQ du 3 décembre 2026](<https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/>) (primaire) · [Investing.com — pause suédoise](<https://fr.investing.com/news/world-news/la-suede-suspend-les-raccordements-des-grands-centres-de-donnees-jusquen-2027-3722260>) (analyse) · [Energynews — pause des décisions](<https://energynews.pro/en/svenska-kraftnat-temporarily-suspends-grid-connection-decisions-for-very-large-power-users>) (analyse). Autres références : voir `se-svk-large-load-pause-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Allemagne — résultats du premier cycle de raccordement par maturité
+
+- Identifiant : `de-reifegrad-first-cycle-2026` · 2026-12-01 · DE · Contexte documenté
+- Fiche cartographique : [DE](https://zoruohorse.github.io/atlas_data_centers/#DE)
+
+Les quatre GRT publient le résultat du premier cycle : 346 demandes totalisant 156 GW ; 54 offres de raccordement pour 23,4 GW, dont 12 offres de data centers pour 5,6 GW et 35 offres de batteries pour 12,4 GW. Les autres offres concernent une installation industrielle et six projets de colocalisation. Les offres réservent de la capacité pour la poursuite du développement, et ne démontrent ni contrat final ni mise en service. Les GRT demandent un cadre législatif de contingentement par type d’installation avant le deuxième cycle ; aucun quota légal nouveau n’est établi.
+
+Sources : [TransnetBW — bilan commun des quatre GRT, 1er décembre](<https://www.transnetbw.de/de/newsroom/news/abschluss-des-ersten-reifegradverfahrens-uenb-vergeben-bundesweit-54-neue-netzanschlusse-fur-grossverbraucher>) (primaire). Autres références : voir `de-reifegrad-first-cycle-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Pologne — premier bilan opérationnel de la réforme UC84
+
+- Identifiant : `pl-uc84-six-month-review-2026` · 2026-12-01 · PL · Contexte documenté
+- Fiche cartographique : [PL](https://zoruohorse.github.io/atlas_data_centers/#PL)
+
+PSE annonce plus de 80 GW de capacité de raccordement libérée tous usages confondus. Sur les 582 demandes en attente au 30 avril, seules 125 (21,5 %) ont été confirmées par le versement requis. Le délai de traitement passe de 220–225 jours à moins de 150 jours ; objectif inférieur à 90 jours. Le bilan distingue notamment neuf contrats résiliés (environ 3 GW), et 322 conditions de raccordement expirées ou abandonnées (environ 65 GW). Parmi les conditions expirées faute de versement figurent près de 10 GW de consommateurs, dont des data centers, sans ventilation dédiée. Il ne faut pas assimiler les 80 GW à une capacité physique instantanément disponible ni à des data centers annulés.
+
+Sources : [PSE — bilan des six premiers mois de la réforme UC84](<https://www.pse.pl/biuro-prasowe/aktualnosci/-/asset_publisher/fwWgbbtxcZUt/content/ustawa-sieciowa-przynosi-efekty-pse-podsumowuja-pol-roku-dzialania-uc84?safeargs=696e686572697452656469726563743d66616c7365>) (primaire) · [PSE — modalités de raccordement après la réforme](<https://www.pse.pl/komunikaty-osp/-/asset_publisher/UORxdCP4f0LA/content/komunikat-dotyczacy-zmiany-przepisow-okreslajacych-zasady-przylaczania-do-sieci-elektroenergetycznej>) (primaire) · [WysokieNapiecie — demandes et projets polonais](<https://wysokienapiecie.pl/119087-po-fotowoltaice-i-magazynach-energii-sieciowi-spekulanci-pokochali-centra-danych/>) (analyse). Autres références : voir `pl-uc84-six-month-review-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Villedieu-sur-Indre — abandon rapporté du second site Google
+
+- Identifiant : `fr-villedieu-google-withdrawal-2026` · 2026-12-04 · FR — Villedieu-sur-Indre, Indre · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le maire de Villedieu-sur-Indre indique à deux médias avoir été informé par Google le 4 décembre que le groupe ne donnera pas suite à la piste étudiée dans la commune. La demande de 1 200 MW évoquée antérieurement n'est pas assimilée à une consommation ou à une restitution de capacité confirmée par RTE. Ce retrait rapporté ne concerne pas le projet distinct d’Ozans, dont la concertation reste en cours. Les deux publications sont exploitées à partir de l’export ; leur réouverture intégrale a échoué.
+
+Sources : [La Nouvelle République — déclaration du maire le 4 décembre](<https://www.lanouvellerepublique.fr/indre/commune/villedieu-sur-indre/google-renonce-a-son-projet-de-data-center-a-villedieu-sur-indre-1796379874>) (analyse) · [France 3 — abandon du second site annoncé à Villedieu](<https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/nouveau-data-center-dans-l-indre-le-projet-finalement-avorte-par-google-3461258.html>) (analyse). Autres références : voir `fr-villedieu-google-withdrawal-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Grande-Bretagne — NESO révise les hypothèses de demande des data centers
+
+- Identifiant : `gb-neso-10yo-attrition-2026` · 2026-09-22 · GB · Contexte documenté
+- Fiche cartographique : [GB](https://zoruohorse.github.io/atlas_data_centers/#GB)
+
+Les diapositives du conseil consultatif du 22 septembre collectées dans l’export expliquent la révision à la baisse de la demande 2035 par rapport à la prévision précédente, notamment par les hypothèses actualisées de taux d’utilisation et de non-réalisation des projets. Le document indique que la file brute surestime probablement la pointe future. Le PDF n'a pas pu être rouvert indépendamment ; aucun volume précis n’est repris. Ce sont des hypothèses de prospective, non une nouvelle règle de raccordement.
+
+Sources : [NESO — Electricity Markets Advisory Council, 22 septembre 2026](<https://www.neso.energy/document/388756/download>) (primaire). Autres références : voir `gb-neso-10yo-attrition-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
 ### Loi 5356/2026 — cadre spécifique de raccordement des data centers
 
 - Identifiant : `gr-law-5356-2026` · 2026-11-17 · GR · Publication
@@ -261,7 +313,7 @@ Le texte publié au Journal officiel le 17 novembre institue un dispositif spéc
 
 **Réseau :** Le nouveau cadre vise à qualifier les demandes et à réduire les réservations spéculatives ; les coûts de raccordement et de renforcement induits sont à la charge des investisseurs selon le dispositif.
 
-Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse) · [DCmag — nouveau dispositif grec](<https://dcmag.fr/la-grece-impose-aux-data-centers-une-contribution-annuelle-de-20-000-euros-par-mw/>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+Sources : [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) · [Journal officiel grec — référence FEK 190/2026](<https://search.et.gr/el/fek/?fekId=808529>) (primaire) · [Zepos & Yannopoulos — analyse juridique](<https://www.zeya.com/index.php/newsletters/data-centres-greece-new-dedicated-framework-grid-connection>) (analyse). Autres références : voir `gr-law-5356-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ### Concours de capacité d’accès de la demande — RD 1183/2020
 

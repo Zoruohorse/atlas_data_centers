@@ -5140,5 +5140,317 @@
     "label": "La stratégie française sur les centres de données",
     "url": "https://www.economie.gouv.fr/la-strategie-francaise-sur-les-centres-de-donnees",
     "type": "primary"
+  },
+  {
+    "id": "se-svk-grid-pause-20261203",
+    "label": "Svenska kraftnät — décision et FAQ du 3 décembre 2026",
+    "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-15",
+    "label": "Investing.com — pause suédoise",
+    "url": "https://fr.investing.com/news/world-news/la-suede-suspend-les-raccordements-des-grands-centres-de-donnees-jusquen-2027-3722260",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-16",
+    "label": "Energynews — pause des décisions",
+    "url": "https://energynews.pro/en/svenska-kraftnat-temporarily-suspends-grid-connection-decisions-for-very-large-power-users",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-52",
+    "label": "TransnetBW — bilan commun des quatre GRT, 1er décembre",
+    "url": "https://www.transnetbw.de/de/newsroom/news/abschluss-des-ersten-reifegradverfahrens-uenb-vergeben-bundesweit-54-neue-netzanschlusse-fur-grossverbraucher",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-44",
+    "label": "PSE — bilan des six premiers mois de la réforme UC84",
+    "url": "https://www.pse.pl/biuro-prasowe/aktualnosci/-/asset_publisher/fwWgbbtxcZUt/content/ustawa-sieciowa-przynosi-efekty-pse-podsumowuja-pol-roku-dzialania-uc84?safeargs=696e686572697452656469726563743d66616c7365",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-45",
+    "label": "PSE — modalités de raccordement après la réforme",
+    "url": "https://www.pse.pl/komunikaty-osp/-/asset_publisher/UORxdCP4f0LA/content/komunikat-dotyczacy-zmiany-przepisow-okreslajacych-zasady-przylaczania-do-sieci-elektroenergetycznej",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-46",
+    "label": "WysokieNapiecie — demandes et projets polonais",
+    "url": "https://wysokienapiecie.pl/119087-po-fotowoltaice-i-magazynach-energii-sieciowi-spekulanci-pokochali-centra-danych/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-6",
+    "label": "France 3 — abandon du second site annoncé à Villedieu",
+    "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/nouveau-data-center-dans-l-indre-le-projet-finalement-avorte-par-google-3461258.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-13",
+    "label": "La Nouvelle République — déclaration du maire le 4 décembre",
+    "url": "https://www.lanouvellerepublique.fr/indre/commune/villedieu-sur-indre/google-renonce-a-son-projet-de-data-center-a-villedieu-sur-indre-1796379874",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-4",
+    "label": "ici — réunion régionale de collectifs le 5 décembre",
+    "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/noyelles-sous-bellonne/data-center-une-vingtaine-de-collectifs-des-hauts-de-france-se-sont-reunis-a-noyelles-sous-bellonne-6959255",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-32",
+    "label": "ici Berry — demande de suspension de la concertation",
+    "url": "https://www.ici.fr/centre-val-de-loire/indre-36/etrechet/data-center-de-google-dans-l-indre-les-opposants-envisagent-une-action-en-justice-pour-suspendre-la-concertation-5823082",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-14",
+    "label": "HuffPost — reportage vidéo sur les oppositions à Ozans",
+    "url": "https://www.youtube.com/watch?v=vryet9vDnkA",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-19",
+    "label": "France Culture — témoignages sur le projet d’Étrechet",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/le-mega-datacenter-7241189",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-9",
+    "label": "Reporterre — enquête sur le gaz à Béthune",
+    "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-33",
+    "label": "Nord France Invest — projet Nebius / Azur Datacenter",
+    "url": "https://www.nordfranceinvest.fr/success-story/nebius-azur-datacenter-ia-bethune/",
+    "type": "primary"
+  },
+  {
+    "id": "fr-bethune-sig-public-consultation-2026",
+    "label": "Préfecture du Pas-de-Calais — consultation SIG Reverse Industry à Béthune",
+    "url": "https://www.pas-de-calais.gouv.fr/layout/set/print/Publications/Consultation-du-public/Participation-du-public-par-voie-electronique/Societe-SIG-REVERSE-INDUSTRY-a-Bethune",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-10",
+    "label": "L’Energeek — position d’Édouard Philippe lors du débat BFMTV",
+    "url": "https://lenergeek.com/2026/12/04/edouard-philippe-bfmtv-petits-data-centers-electricite-reseau/",
+    "type": "analysis"
+  },
+  {
+    "id": "fr-rte-fe2050-point-etape-20261202",
+    "label": "RTE — Futurs énergétiques 2050, point d’étape du 2 décembre, p. 19",
+    "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "fr-rte-fe2050-point-etape-page-20261202",
+    "label": "RTE — présentation du point d’étape",
+    "url": "https://www.rte-france.com/actualites/2026-12-02-actualisation-futurs-energetique-2050",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-26",
+    "label": "Data Center Bombs — inventaire européen",
+    "url": "https://datacenterbombs.org/",
+    "type": "primary"
+  },
+  {
+    "id": "eu-datacenterbombs-methodology-2026",
+    "label": "Data Center Bombs — méthodologie",
+    "url": "https://datacenterbombs.org/fr/methodologie/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-25",
+    "label": "Investigate Europe — enquête Blackout",
+    "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-27",
+    "label": "Le Monde — enquête sur les projets français",
+    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-8",
+    "label": "Clubic — estimations de Gauriaguet",
+    "url": "https://www.clubic.com/actualite-642889-un-data-center-en-projet-en-gironde-consommerait-autant-d-electricite-que-730-000-foyers.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-28",
+    "label": "Bon Pote — présentation du projet Data Center Bombs",
+    "url": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-29",
+    "label": "Mediapart — obstacles environnementaux du projet Tellos",
+    "url": "https://www.mediapart.fr/journal/ecologie/031226/le-plus-gros-data-center-de-france-menace-des-zones-humides",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-7",
+    "label": "La Montagne — enjeu du foncier à Bayet",
+    "url": "https://www.lamontagne.fr/bayet-03500/economie/sans-feu-vert-de-l-etat-sur-le-foncier-l-usine-d-ia-de-6-milliards-d-euros-de-l-allier-ne-verra-pas-le-jour_15100498/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-56",
+    "label": "Gomet’ — refus de permis annoncé par un élu",
+    "url": "https://gomet.net/data-center-segro-de-saint-andre-marseille-refuse-le-permis/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-66",
+    "label": "Mesinfos — enquête publique Data Serres",
+    "url": "https://mesinfos.fr/91160-ballainvilliers/ballainvilliers-enquete-sur-un-projet-de-construction-d-un-data-center-343854.html",
+    "type": "analysis"
+  },
+  {
+    "id": "fr-ballainvilliers-enquiry-register-2026",
+    "label": "Registre officiel — projet PAR03 Ballainvilliers",
+    "url": "https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers/",
+    "type": "primary"
+  },
+  {
+    "id": "fr-ballainvilliers-enquiry-municipal-2026",
+    "label": "Commune de Villiers-sur-Orge — avis d’enquête publique",
+    "url": "https://www.villiers-sur-orge.fr/projet-de-data-center-enquete-publique/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-58",
+    "label": "Paris-Normandie — annonce de cession foncière à Samfi",
+    "url": "https://www.paris-normandie.fr/id763367/article/2026-11-30/jusqua-150-emplois-un-vaste-projet-de-data-center-se-dessine-sur-la-zone",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-50",
+    "label": "People vs Big Tech — sondage YouGov publié le 1er décembre",
+    "url": "https://peoplevsbig.tech/homes-first-data-centres-last/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-21",
+    "label": "Renewable Energy Institute — analyse de la demande électrique japonaise",
+    "url": "https://www.renewable-ei.org/en/activities/column/REupdate/20261201.php",
+    "type": "analysis"
+  },
+  {
+    "id": "jp-occto-demand-forecast-20260121",
+    "label": "OCCTO — prévisions nationales de demande, janvier 2026",
+    "url": "https://www.occto.or.jp/news/010743.html",
+    "type": "primary"
+  },
+  {
+    "id": "jp-occto-demand-forecast-table-20260121",
+    "label": "OCCTO — tableau des demandes additionnelles des data centers et semi-conducteurs",
+    "url": "https://www.occto.or.jp/assets/rijikai/01272672/rijikai_549_gian7.pdf#page=77",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-48",
+    "label": "NESO — Electricity Markets Advisory Council, 22 septembre 2026",
+    "url": "https://www.neso.energy/document/388756/download",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-31",
+    "label": "JHM — appel à manifestation d’intérêt Parc’Innov",
+    "url": "https://jhm.fr/un-grand-projet-numerique-est-envisage-pres-de-saudron/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-30",
+    "label": "The Conversation — projet BEL1 à Belém et enjeux environnementaux",
+    "url": "https://theconversation.com/a-large-new-data-centre-in-the-heart-of-the-amazon-rainforest-speaks-to-ongoing-extractivist-pressure-on-brazil-297719",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-65",
+    "label": "David Ros — annonce de lettre ouverte",
+    "url": "https://fr.linkedin.com/posts/david-ros-a9038710a_centres-de-donn%C3%A9es-il-est-temps-dagir-activity-7531048863487545345-RTON",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-11",
+    "label": "JLL — étude du marché des data centers à l’ère de l’IA",
+    "url": "https://www.jll.com/fr-fr/insights/transformation-datacenters-ia",
+    "type": "primary"
+  },
+  {
+    "id": "curebot16-20261207-53",
+    "label": "Le Monde — enjeux franciliens",
+    "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-59",
+    "label": "Journal du Net — trajectoires franciliennes à 2040",
+    "url": "https://www.journaldunet.com/economie/industrie/1559285-la-puissance-electrique-des-data-centers-franciliens-pourrait-presque-sextupler-d-ici-a-2035/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-54",
+    "label": "La Relève et la Peste — enquête sur Campus IA",
+    "url": "https://lareleveetlapeste.fr/en-seine-et-marne-la-prefecture-autorise-la-construction-du-plus-gros-data-center-deurope/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-40",
+    "label": "France Culture — reportage au Bosquel",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-reportage-de-la-redaction/un-projet-de-mega-centre-de-donnees-dans-un-village-en-picardie-inquiete-les-riverains-2444363",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-70",
+    "label": "Basta! — reportage sur les mobilisations territoriales",
+    "url": "https://basta.media/IA-s-installe-chez-les-bouseux-quand-un-data-center-arrive-pres-de-chez-vous",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-63",
+    "label": "La Voix du Nord — ouverture annoncée de l’enquête",
+    "url": "https://www.lavoixdunord.fr/1759449/article/2026-11-30/data-center-de-brebieres-corbehem-l-enquete-publique-s-ouvre-mardi-les",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-71",
+    "label": "DNA — recours annoncé contre le projet Microsoft",
+    "url": "https://www.dna.fr/economie/2026/11/30/a-petit-landau-le-projet-d-hyper-data-center-avance-malgre-les-inquietudes-de-riverains-et-d-associations",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-68",
+    "label": "Le Journal de Saône-et-Loire — projets DataOne et contestations",
+    "url": "https://www.lejsl.com/economie/2026/11/30/datacenters-grenoble-drome-et-savoie-des-projets-d-envergure-et-des-contestations",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-41",
+    "label": "Le Dauphiné Libéré — projets et préoccupations à Grenoble",
+    "url": "https://www.ledauphine.com/economie/2026/12/01/c-est-un-peu-la-loi-de-la-jungle-grenoble-dans-la-course-aux-data-centers",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot16-20261207-57",
+    "label": "LeMagIT — scénarios du Shift Project",
+    "url": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
+    "type": "analysis"
+  },
+  {
+    "id": "gr-fek-190-20261117-registry",
+    "label": "Journal officiel grec — référence FEK 190/2026",
+    "url": "https://search.et.gr/el/fek/?fekId=808529",
+    "type": "primary"
   }
 ]

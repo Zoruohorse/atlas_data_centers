@@ -1,6 +1,6 @@
 # Acceptabilité, acteurs, coordination et souveraineté
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-11-27. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -27,7 +27,7 @@ Sélection de lecture, complétée automatiquement par les évaluations existant
 - Identifiant : `fr-ozans-2026` · 2026-11-02 · FR — Ozans, Indre · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis.
+Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie.
 
 **Réseau :** La concertation couvre aussi le raccordement électrique porté par RTE.
 
@@ -115,7 +115,7 @@ Sources : [La Quadrature du Net — appel du 1er avril](<https://www.laquadratur
 - Identifiant : `fr-dataone-isere-opposition-2025` · 2025-04-05 · FR — Grenoble et Villefontaine, Isère · Mobilisation
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-France 3 rapporte les inquiétudes écologistes liées au projet de calcul IA en Isère. Une pétition concernant Villefontaine est lancée le 5 avril selon Mesinfos, qui rapporte un échange le 14 avril entre son initiateur et DataOne. Le porteur affirme prévoir un refroidissement en boucle fermée et propose un dialogue local ; les performances annoncées ne sont pas des mesures vérifiées. Les sites de Grenoble et Villefontaine sont distincts ; aucune suspension administrative n’est établie.
+France 3 rapporte les inquiétudes écologistes liées au projet de calcul IA en Isère. Une pétition concernant Villefontaine est lancée le 5 avril selon Mesinfos, qui rapporte un échange le 14 avril entre son initiateur et DataOne. Le porteur affirme prévoir un refroidissement en boucle fermée et propose un dialogue local ; les performances annoncées ne sont pas des mesures vérifiées. Les sites de Grenoble et Villefontaine sont distincts ; aucune suspension administrative n’est établie. La presse du 30 novembre rapporte que les sites DataOne de Villefontaine et Eybens sont en activité, avec 15 MW chacun en juin et des trajectoires annoncées distinctes. Ces indications ne sont pas vérifiées auprès du gestionnaire réseau ; les projets Champagnier et Saint-Martin-d’Hères sont distincts.
 
 Sources : [Mesinfos — pétition et dialogue à Villefontaine](<https://mesinfos.fr/38090-villefontaine/villefontaine-la-polemique-autour-du-data-center-de-dataone-bientot-close-220634.html>) (analyse) · [France 3 — contestation en Isère](<https://france3-regions.francetvinfo.fr/auvergne-rhone-alpes/isere/grenoble/superordinateur-puissant-comme-un-reacteur-nucleaire-ce-mega-data-center-dedie-a-l-ia-inquiete-les-ecologistes-3133423.html>) (analyse) · [DCmag — annonce des deux sites isérois](<https://dcmag.fr/dataone-confirme-linstallation-dun-data-center-dia-en-isere/>) (analyse). Autres références : voir `fr-dataone-isere-opposition-2025` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -146,7 +146,7 @@ Sources : [Assemblée nord-irlandaise — suivi des retards, 16 septembre 2026](
 - Identifiant : `fr-villedieu-google-site-miroir-2026` · 2026-11-23 · FR — Villedieu-sur-Indre · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Mediapart et Lighthouse Reports évoquent une demande de raccordement de 1 200 MW en mai 2026 par Tricolore Computing ; la presse rapporte une réponse positive, non vérifiée indépendamment auprès de RTE. Le maire confirme l’intérêt foncier sans vente conclue. Les réactions locales incluent une mobilisation d’Ozans dire non. Il s’agit d’une piste étudiée, distincte d’Ozans, non d’un projet confirmé ou en chantier.
+Mediapart et Lighthouse Reports évoquent une demande de raccordement de 1 200 MW en mai 2026 par Tricolore Computing ; la presse rapporte une réponse positive, non vérifiée indépendamment auprès de RTE. Le maire confirme l’intérêt foncier sans vente conclue. Les réactions locales incluent une mobilisation d’Ozans dire non. Il s’agit d’une piste étudiée, distincte d’Ozans, non d’un projet confirmé ou en chantier. Le 4 décembre, le maire rapporte l'abandon de cette piste par Google ; voir fr-villedieu-google-withdrawal-2026. La restitution éventuelle de droits réseau n'est pas établie.
 
 Sources : [Data centers: encore un projet de Google caché au public](<https://www.mediapart.fr/journal/ecologie/231126/data-centers-encore-un-projet-de-google-cache-au-public>) (analyse) · [Un autre data center géant de Google en projet dans l'Indre ?](<https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/un-autre-data-center-geant-de-google-en-projet-dans-l-indre-3454697.html>) (analyse) · [Aussi puissant que celui d’Ozans, un deuxième projet de data center Google à Villedieu-sur-Indre ?](<https://www.lanouvellerepublique.fr/indre/commune/villedieu-sur-indre/aussi-puissant-que-celui-d-ozans-un-deuxieme-projet-de-data-center-google-a-villedieu-sur-indre-1795450089>) (analyse). Autres références : voir `fr-villedieu-google-site-miroir-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -167,6 +167,42 @@ Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.
 La coalition annonce plus de 100 organisations dans 15 pays ; 13 États sont identifiés dans les sources retenues. Revendication commune : moratoire sur les nouveaux grands centres et débat public. Les appels et annonces ne prouvent pas à eux seuls la réalisation de chaque action. Le Monde du 8 novembre rapporte des manifestations effectivement tenues dans une quinzaine de pays, notamment à Londres et Dublin. Ce complément ne valide pas individuellement chaque action du programme. Yle confirme les mobilisations du 7 novembre en Finlande dans six villes (Helsinki, Lahti, Tampere, Oulu, Jyväskylä et Turku), avec environ 1 300 personnes à Helsinki selon la police. Les chiffres ne mesurent pas l’adhésion de l’ensemble de la population.
 
 Sources : [Data for Good — appel à la mobilisation, LinkedIn](<https://fr.linkedin.com/posts/dataforgood_data-centers-partout-d%C3%A9mocratie-nulle-activity-7521850858582577152-qJ0v>) (primaire) · [Stop Dirty Data Centres — programme et soutiens](<https://stopdirtydatacentres.eu/en/>) (primaire) · [Euronews — mobilisation européenne](<https://www.euronews.com/2026/11/05/protesters-across-europe-to-call-for-freeze-on-energy-hungry-data-centres>) (analyse). Autres références : voir `sddc-campaign-expanded-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Hauts-de-France — réunion régionale de collectifs opposés aux data centers
+
+- Identifiant : `fr-hdf-collectives-federation-meeting-2026` · 2026-12-05 · FR — Noyelles-sous-Bellonne, Hauts-de-France · Mobilisation
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+ici rapporte la réunion le 5 décembre à Noyelles-sous-Bellonne de militants d'une vingtaine de collectifs et d'élus. Le but annoncé est de mutualiser les compétences et de se fédérer à l'échelle régionale puis nationale pour réclamer un moratoire. La constitution formelle de la fédération et ses membres ne sont pas établis ; le moratoire demeure une revendication. Article exploité à partir de l’export, sans réouverture intégrale.
+
+Sources : [ici — réunion régionale de collectifs le 5 décembre](<https://www.ici.fr/hauts-de-france/pas-de-calais-62/noyelles-sous-bellonne/data-center-une-vingtaine-de-collectifs-des-hauts-de-france-se-sont-reunis-a-noyelles-sous-bellonne-6959255>) (analyse). Autres références : voir `fr-hdf-collectives-federation-meeting-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Ozans — demande de suspension de la concertation par des opposants
+
+- Identifiant : `fr-ozans-concertation-suspension-request-2026` · 2026-12-02 · FR — Étrechet, Indre · Mobilisation
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+ici Berry rapporte le 2 décembre que sept citoyens ont mandaté un cabinet d’avocats afin de demander la suspension de la concertation Google–RTE. Il s’agit d’une démarche préalable à une éventuelle action judiciaire, non d’un recours dont le dépôt serait confirmé ni d’une suspension prononcée. Article exploité sur l’export ; réouverture intégrale impossible.
+
+Sources : [ici Berry — demande de suspension de la concertation](<https://www.ici.fr/centre-val-de-loire/indre-36/etrechet/data-center-de-google-dans-l-indre-les-opposants-envisagent-une-action-en-justice-pour-suspendre-la-concertation-5823082>) (analyse). Autres références : voir `fr-ozans-concertation-suspension-request-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Europe et Royaume-Uni — sondage YouGov sur les priorités de raccordement
+
+- Identifiant : `eu-uk-yougov-grid-priority-poll-2026` · 2026-12-01 · FR, DE, ES, IT, PL, IE, GB · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR) · [DE](https://zoruohorse.github.io/atlas_data_centers/#DE) · [ES](https://zoruohorse.github.io/atlas_data_centers/#ES) · [IT](https://zoruohorse.github.io/atlas_data_centers/#IT) · [PL](https://zoruohorse.github.io/atlas_data_centers/#PL) · [IE](https://zoruohorse.github.io/atlas_data_centers/#IE) · [GB](https://zoruohorse.github.io/atlas_data_centers/#GB)
+
+People vs Big Tech publie un sondage qu’il a commandé à YouGov dans sept pays : France, Allemagne, Espagne, Italie, Pologne, Irlande et Royaume-Uni. Parmi les répondants ayant classé les trois usages proposés, 74 à 88 % placent les data centers en dernier ; 65 à 81 % placent les ménages en premier, selon le pays. Ce sont des fourchettes nationales, non une moyenne européenne. Les questions et le commanditaire doivent être pris en compte ; aucun changement réglementaire n’est déduit du sondage.
+
+Sources : [People vs Big Tech — sondage YouGov publié le 1er décembre](<https://peoplevsbig.tech/homes-first-data-centres-last/>) (primaire). Autres références : voir `eu-uk-yougov-grid-priority-poll-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Data Center Bombs — nouvelle cartographie européenne des impacts potentiels
+
+- Identifiant : `fr-eu-datacenterbombs-launch-2026` · 2026-12-03 · FR · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen.
+
+Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [Investigate Europe — enquête Blackout](<https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains->) (analyse). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Relations et campagnes enregistrées
 

@@ -322,11 +322,13 @@
     "countries": [
       "FR"
     ],
-    "summary": "Appelle à une agora populaire à Paris et à un moratoire sur les grands data centers dans le cadre de Stop Dirty Data Centres.",
+    "summary": "Appelle à une agora populaire à Paris et à un moratoire sur les grands data centers dans le cadre de Stop Dirty Data Centres. Co-publie en décembre 2026 la cartographie Data Center Bombs avec Hubblo et Investigate Europe.",
     "sourceIds": [
       "curebot2-20261124-14",
       "sddc-november-programme",
-      "carto-20261125-74"
+      "carto-20261125-74",
+      "curebot16-20261207-26",
+      "eu-datacenterbombs-methodology-2026"
     ]
   },
   {
@@ -626,10 +628,11 @@
     "countries": [
       "FR"
     ],
-    "summary": "Porte la proposition de loi d’encadrement de l’implantation des centres de données ; défend la planification et l’association des collectivités.",
+    "summary": "Porte la proposition de loi d’encadrement de l’implantation des centres de données ; défend la planification et l’association des collectivités. Annonce une lettre ouverte appelant à une stratégie nationale de déploiement des data centers.",
     "sourceIds": [
       "curebot4-20261124-73",
-      "fr-ros-legislative-dossier-2026"
+      "fr-ros-legislative-dossier-2026",
+      "curebot16-20261207-65"
     ]
   },
   {
@@ -652,10 +655,12 @@
     "countries": [
       "PL"
     ],
-    "summary": "Gère les demandes de raccordement en Pologne ; données de son registre rapportées par la presse spécialisée.",
+    "summary": "Gère les demandes de raccordement en Pologne ; données de son registre rapportées par la presse spécialisée. Publie le 1er décembre 2026 un bilan à six mois de la réforme UC84.",
     "sourceIds": [
       "pl-grid-queue-forum-2026",
-      "pl-grid-ure-law-2026"
+      "pl-grid-ure-law-2026",
+      "curebot16-20261207-44",
+      "curebot16-20261207-45"
     ]
   },
   {
@@ -1523,6 +1528,18 @@
     "sourceIds": [
       "fr-lqdn-moratorium-20250401",
       "fr-lqdn-simplification-20250321"
+    ]
+  },
+  {
+    "id": "se-svenska-kraftnat",
+    "name": "Svenska kraftnät",
+    "type": "Gestionnaire de transport",
+    "countries": [
+      "SE"
+    ],
+    "summary": "Annonce le 3 décembre 2026 une suspension temporaire de certaines décisions de raccordement des consommateurs individuels de 50 MW ou plus.",
+    "sourceIds": [
+      "se-svk-grid-pause-20261203"
     ]
   }
 ]
