@@ -1,15 +1,17 @@
 # Transparence
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
 Les documents multithématiques apparaissent dans plusieurs index. Les entrées sont classées par date documentaire ; un état absent signifie une information non renseignée.
 
-## Réglementation (25)
+## Réglementation (27)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-10 | FR | Publication | Décret 2026-1142 — seuils énergétiques et hydriques du tarif réduit d’accise (`fr-accise-efficiency-decree-2026`) | [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) |
+| 2026-12-09 | US | Annonce officielle | S. 5889 — proposition fédérale de moratoire sur les data centers IA (`us-hawley-ai-moratorium-bill-2026`) | [Sénateur Josh Hawley — présentation du projet de loi du 9 décembre](<https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/>) (primaire) |
 | 2026-11-02 | RU | Application | Décret n°802 — réserve de capacité numérique (`ru-decree-reserve-802-2026`) | [Garant — texte du décret présidentiel n°802 publié le 2 novembre](<https://base.garant.ru/415210945/>) (primaire) |
 | 2026-10-29 | FI | Annonce officielle | Projet de registre national des data centers (`fi-data-centre-register-bill-2026`) | [Gouvernement finlandais — projet de registre, 29 octobre](<https://valtioneuvosto.fi/en/-/1410877/government-proposes-new-data-centre-register-to-improve-situational-awareness>) (primaire) |
 | 2026-10-02 | US — Texas — ERCOT | Publication | Texas — normes de raccordement des grandes charges §25.194 (`us-tx-25-194-2026`) | [Texas Register — règle adoptée §25.194](<https://www.sos.texas.gov/texreg/archive/October22026/Adopted%20Rules/16.ECONOMIC%20REGULATION.html>) (primaire) |
@@ -36,10 +38,13 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2024 | HU | Publication | Déclaration hongroise à la base européenne (`hu-dc-reporting-2024`) | [Loi modificative · Nemzeti Jogszabálytár](<https://njt.jog.gov.hu/jogszabaly/2024-87-00-00.0>) (primaire) |
 | 2023-09-20 | Union européenne | Publication | Directive européenne sur l’efficacité énergétique (`eu-efficiency-2023`) | [Directive 2023/1791 · EUR-Lex](<https://eur-lex.europa.eu/eli/dir/2023/1791/oj>) (primaire) |
 
-## Événements (30)
+## Événements (34)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-10 | US — Texas / ERCOT | Contexte documenté | Texas — enquête sur les impacts locaux des data centers (`us-tx-ercot-community-impact-report-2026`) | [ERCOT — Data Center State and Community Impact Report 2026](<https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf>) (primaire) |
+| 2026-12-09 | FR — Hauts-de-France | Mobilisation | Hauts-de-France — webinaire FNE annoncé sur les procédures et mobilisations (`fr-fne-hdf-webinar-announced-2026`) | [FNE — annonce du webinaire régional du 9 décembre](<https://fne.asso.fr/actualites/rencontre-visio-9-decembre-2026-16h-projets-de-data-centers-dans-les-hauts-de-france>) (primaire) |
+| 2026-12-09 | US | Contexte documenté | États-Unis — engagements de la Data Center Coalition (`us-dcc-community-commitments-2026`) | [Data Center Coalition — six engagements des membres](<https://www.datacentercoalition.org/cpages/commitments>) (primaire) |
 | 2026-12-03 | FR | Contexte documenté | Data Center Bombs — nouvelle cartographie européenne des impacts potentiels (`fr-eu-datacenterbombs-launch-2026`) | [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) |
 | 2026-11-12 | FI | Contexte documenté | Fingrid — 126 GW de demandes indicatives liées aux data centers (`fi-fingrid-enquiries-nov2026`) | [Fingrid — demandes au 12 novembre 2026](<https://www.fingrid.fi/globalassets/dokumentit/fi/palvelut/kulutuksen-ja-tuotannon-liittaminen-kantaverkkoon/fingrid-liityntakyselyjen-maara-12.11.2026.pdf>) (primaire) |
 | 2026-11-06 | NL | Contexte documenté | Pays-Bas — lettre de la société civile demandant une planification (`nl-leitmotiv-plan-letter-2026`) | [Leitmotiv — lettre de mobilisation du 6 novembre](<https://leitmotiv.digital/publications/tijd-voor-een-plan>) (primaire) |
@@ -60,6 +65,7 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026-03-25 | US | Contexte documenté | EIA — enquête pilote sur la consommation des centres (`us-eia-energy-survey-2026`) | [EIA — enquête pilote du 25 mars](<https://www.eia.gov/pressroom/releases/press585.php>) (primaire) |
 | 2026-02-13 | NL | Contexte documenté | Pays-Bas — estimation de l’empreinte de Microsoft par Leitmotiv (`nl-leitmotiv-ms-energy-estimate-2026`) | [Leitmotiv — estimation de l’empreinte électrique de Microsoft](<https://leitmotiv.digital/publications/estimating-microsoft-energy-footprint-in-the-netherlands>) (primaire) |
 | 2026 | FR | Contexte documenté | DCWatch — cartographie collaborative des centres de données (`fr-dcwatch-map-2026`) | [Hubblo — cartographie DCWatch](<https://datacenters.hubblo.org/>) (primaire) |
+| 2026 | FR | Contexte documenté | France Datacenter — contestation de la méthode Data Center Bombs (`fr-fdc-datacenterbombs-response-2026`) | [France Datacenter — réponse à l’enquête Data Center Bombs](<https://fr.linkedin.com/posts/francedatacenter_quand-le-sc%C3%A9nario-irr%C3%A9aliste-du-pire-activity-7534587163020296192-8Hbo>) (primaire) |
 | 2026 | US | Contexte documenté | États-Unis — engagements volontaires des opérateurs (`us-aws-local-commitments-2026`) | [Maison-Blanche · Ratepayer Protection Pledge signé le 4 mars](<https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/>) (primaire) |
 | 2025-12-17 | FR | Contexte documenté | Autorité de la concurrence — accès à l’énergie et frugalité de l’IA (`fr-adlc-ai-energy-2025`) | [Autorité de la concurrence — communiqué du 17 décembre](<https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/lautorite-rend-publique-son-etude-sur-les-enjeux-concurrentiels-lies-limpact>) (primaire) |
 | 2025-12-11 | FR | Contexte documenté | Le Nuage était sous nos pieds — cartographie participative (`fr-nuage-participatory-map-2025`) | [Le Nuage était sous nos pieds — carte participative](<https://lenuageetaitsousnospieds.org/articles/2025-12-11-carte-des-data-centers-des-projets-et-des-contestations-en-france.html>) (primaire) |

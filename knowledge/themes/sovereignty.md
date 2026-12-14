@@ -1,6 +1,6 @@
 # Souveraineté
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -22,10 +22,11 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2025 | NO | Publication | Enregistrement des exploitants auprès de Nkom (`no-nkom-registration-2025`) | [Démarche d’enregistrement · Nkom](<https://nkom.no/datasenter/registreringsplikt>) (primaire) |
 | 2025 | UA | Annonce officielle | Projet de loi sur le cloud et les services de centres de données (`ua-cloud-data-centres-bill`) | [Dossier du projet de loi · Gouvernement ukrainien](<https://www.kmu.gov.ua/bills/proyekt-zakonu-pro-vnesennia-zmin-do-deiakykh-zakoniv-ukrayiny-shchodo-nadannia-khmarnykh-posluh-ta-posluh-tsentru-obrobky-danykh>) (primaire) |
 
-## Événements (44)
+## Événements (45)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-10 | FR | Contexte documenté | France — livre blanc du CSF sur le couplage SMR et data centers (`fr-fdc-smr-white-paper-2026`) | [France Datacenter — livre blanc SMR et data centers](<https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/>) (primaire) |
 | 2026-11-13 | FR, IE | Contexte documenté | Réunion informelle de Dublin sur l’IA (`eu-dublin-ai-2026`) | [Next — réunion de Dublin et positions françaises](<https://next.ink/267792/emmanuel-macron-revient-sur-sa-semaine-tres-chargee-sur-lia/>) (analyse) |
 | 2026-11-11 | FR | Contexte documenté | Eclairion — autorisation européenne du contrôle conjoint (`fr-eclairion-merger-2026`) | [Commission européenne — décision M.12581 du 11 novembre](<https://op.europa.eu/fr/publication-detail/-/publication/76508ca2-de7b-11f1-ba80-01aa75ed71a1/language-fr>) (primaire) |
 | 2026-11-10 | RU | Contexte documenté | Russie — discussion sur la mise en œuvre de la réserve numérique (`ru-decree-implementation-discussion-2026`) | [Garant — texte du décret présidentiel n°802 publié le 2 novembre](<https://base.garant.ru/415210945/>) (primaire) |

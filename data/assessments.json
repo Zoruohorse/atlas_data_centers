@@ -187,5 +187,33 @@
     "kind": "temporary",
     "mechanism": "connection-decision-pause",
     "detail": "Pause des nouveaux avis et décisions et modifications substantielles à partir de 50 MW ; les réservations existantes sont préservées. Mécanisme distinct d'une suspension générale des réservations."
+  },
+  {
+    "criterionId": "pue",
+    "regulationId": "fr-accise-efficiency-decree-2026",
+    "kind": "incentive",
+    "mechanism": "tax-eligibility-efficiency",
+    "detail": "Plafonds progressifs du ratio énergie totale/énergie IT selon la surface, condition du tarif réduit."
+  },
+  {
+    "criterionId": "water",
+    "regulationId": "fr-accise-efficiency-decree-2026",
+    "kind": "incentive",
+    "mechanism": "tax-eligibility-water",
+    "detail": "Plafond de 0,40, 0,35 puis 0,30 L/kWh IT pour l'eau de refroidissement entrant depuis le réseau public ou le milieu naturel."
+  },
+  {
+    "criterionId": "tax",
+    "regulationId": "fr-accise-efficiency-decree-2026",
+    "kind": "incentive",
+    "mechanism": "conditional-reduced-electricity-excise",
+    "detail": "Conditions d'éligibilité au tarif réduit, non obligation universelle."
+  },
+  {
+    "criterionId": "guarantees",
+    "regulationId": "us-baaja-permitting-2026",
+    "kind": "mandatory",
+    "mechanism": "retail-incremental-cost-financial-assurance",
+    "detail": "Section 2107(b) : garanties/contributions raisonnables avant travaux et recouvrement des coûts incrémentaux pour les sites concernés ; dispositions transitoires."
   }
 ]

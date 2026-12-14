@@ -234,12 +234,15 @@
     "countries": [
       "FR"
     ],
-    "summary": "Porte les demandes d’accélération et de réduction des délais de raccordement de la filière française.",
+    "summary": "Porte les demandes d’accélération et de réduction des délais de raccordement de la filière française. Publie une synthèse SMR en décembre et conteste les hypothèses maximales de Data Center Bombs.",
     "sourceIds": [
       "curebot-20261124-26",
       "curebot-20261124-23",
       "carto-20261125-89",
-      "carto-20261125-86"
+      "carto-20261125-86",
+      "fr-fdc-smr-report-20261210",
+      "fr-fdc-smr-press-20261210",
+      "curebot17-20261214-87"
     ]
   },
   {
@@ -478,9 +481,10 @@
     "countries": [
       "FR"
     ],
-    "summary": "Le reportage de RFI donne la parole à un membre du collectif opposé au projet Google à Ozans.",
+    "summary": "Le reportage de RFI donne la parole à un membre du collectif opposé au projet Google à Ozans. Publie le 12 décembre une critique des retombées et de la consistance du projet industriel.",
     "sourceIds": [
-      "curebot3-20261124-34"
+      "curebot3-20261124-34",
+      "curebot17-20261214-8"
     ]
   },
   {
@@ -868,11 +872,13 @@
     "countries": [
       "FR"
     ],
-    "summary": "Publie une prise de position sur Fouju et un programme politique en juillet 2026, commenté par DCmag.",
+    "summary": "Publie une prise de position sur Fouju et un programme politique en juillet 2026, commenté par DCmag. Des responsables nationaux et européens soutiennent le 11 décembre la mobilisation contre le projet de Rantigny.",
     "sourceIds": [
       "carto-20261125-69",
       "carto-20261125-93",
-      "carto-20261125-98"
+      "carto-20261125-98",
+      "curebot17-20261214-3",
+      "curebot17-20261214-11"
     ]
   },
   {
@@ -1410,10 +1416,13 @@
     "countries": [
       "US"
     ],
-    "summary": "Met en œuvre les études groupées et la vérification des grandes charges au Texas.",
+    "summary": "Met en œuvre les études groupées et la vérification des grandes charges au Texas. Publie le 10 décembre les résultats Batch Zero et un rapport d’impact local distinct.",
     "sourceIds": [
       "us-curebot12-86",
-      "us-tx-ercot-large-load-integration"
+      "us-tx-ercot-large-load-integration",
+      "us-ercot-batch-zero-audit-20261210",
+      "us-ercot-reports-notice-20261210",
+      "us-ercot-community-impact-20261210"
     ]
   },
   {
@@ -1540,6 +1549,20 @@
     "summary": "Annonce le 3 décembre 2026 une suspension temporaire de certaines décisions de raccordement des consommateurs individuels de 50 MW ou plus.",
     "sourceIds": [
       "se-svk-grid-pause-20261203"
+    ]
+  },
+  {
+    "id": "us-data-center-coalition",
+    "name": "Data Center Coalition",
+    "type": "Fédération professionnelle",
+    "countries": [
+      "US"
+    ],
+    "summary": "Adopte des engagements communs relatifs aux impacts locaux, à l’énergie, à l’eau et à la transparence ; conditions d’adhésion rapportées par la presse.",
+    "sourceIds": [
+      "us-dcc-community-commitments-2026",
+      "curebot17-20261214-68",
+      "us-dcc-membership-dcd-20261209"
     ]
   }
 ]

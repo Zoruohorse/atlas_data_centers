@@ -1,6 +1,6 @@
 # Acceptabilité, acteurs, coordination et souveraineté
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -27,11 +27,11 @@ Sélection de lecture, complétée automatiquement par les évaluations existant
 - Identifiant : `fr-ozans-2026` · 2026-11-02 · FR — Ozans, Indre · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie.
+Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie. La réunion du 10 décembre documente des positions institutionnelles et des critiques persistantes. Google ne garantit pas la valorisation de toute la chaleur ; aucune décision de suspension n’est établie.
 
 **Réseau :** La concertation couvre aussi le raccordement électrique porté par RTE.
 
-Sources : [Concertation · RTE](<https://assets.rte-france.com/prod/public/2026-10/2026-10-12-cp-lancement-concertation-centre-donnees-ozans.pdf>) (primaire) · [ENGIE — communiqué du 13 novembre](<https://newsroom.engie.com/actualites/engie-et-google-s-associent-pour-developper-les-solutions-energetiques-d-un-projet-de-data-center-envisage-pres-de-chateauroux-en-france-07134-ff316.html>) (primaire) · [Presse · Le Monde](<https://www.lemonde.fr/economie/article/2026/10/16/dans-le-berry-un-vent-de-revolte-souffle-contre-le-projet-de-data-center-de-google_6795466_3234.html>) (analyse). Autres références : voir `fr-ozans-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Concertation · RTE](<https://assets.rte-france.com/prod/public/2026-10/2026-10-12-cp-lancement-concertation-centre-donnees-ozans.pdf>) (primaire) · [ENGIE — communiqué du 13 novembre](<https://newsroom.engie.com/actualites/engie-et-google-s-associent-pour-developper-les-solutions-energetiques-d-un-projet-de-data-center-envisage-pres-de-chateauroux-en-france-07134-ff316.html>) (primaire) · [Ozans dire non — critique des annonces industrielles](<https://blogs.mediapart.fr/collectif-ozans-dire-non/blog/121226/data-center-google-dans-lindre-derriere-les-annonces-quelle-realite-industrielle>) (primaire). Autres références : voir `fr-ozans-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Annonce des journées européennes de mobilisation
 
@@ -155,9 +155,9 @@ Sources : [Data centers: encore un projet de Google caché au public](<https://w
 - Identifiant : `be-farciennes-greenpeace-stop-request-2026` · 2026-11-23 · BE — Farciennes, Wallonie · Mobilisation
 - Fiche cartographique : [BE](https://zoruohorse.github.io/atlas_data_centers/#BE)
 
-Greenpeace indique avoir demandé à l’administration wallonne l’arrêt des travaux le 23 novembre après l’annulation du permis modificatif en août rapportée par l’association. Elle rapporte un recours de Google le 17 octobre et une audience prévue le 7 janvier 2027. Il s’agit de déclarations d’une partie au dossier ; l’état exact des autorisations et l’issue des recours restent à vérifier auprès de l’autorité.
+Greenpeace indique avoir demandé à l’administration wallonne l’arrêt des travaux le 23 novembre après l’annulation du permis modificatif en août rapportée par l’association. Elle rapporte un recours de Google le 17 octobre et une audience prévue le 7 janvier 2027. Il s’agit de déclarations d’une partie au dossier ; l’état exact des autorisations et l’issue des recours restent à vérifier auprès de l’autorité. L’arrêt des travaux fin novembre est confirmé en séance parlementaire le 2 décembre ; voir be-farciennes-work-stop-2026.
 
-Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.greenpeace.org/belgium/fr/communique-de-presse/82978/google-poursuit-ses-travaux-sans-permis-a-farciennes-greenpeace-lance-une-procedure-durgence/>) (primaire) · [Farciennes : Google poursuit les travaux d'un data center sans permis, dénonce Greenpeace](<https://www.rtbf.be/article/farciennes-google-poursuit-les-travaux-d-un-data-center-sans-permis-denonce-greenpeace-11820807>) (analyse). Autres références : voir `be-farciennes-greenpeace-stop-request-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.greenpeace.org/belgium/fr/communique-de-presse/82978/google-poursuit-ses-travaux-sans-permis-a-farciennes-greenpeace-lance-une-procedure-durgence/>) (primaire) · [Parlement de Wallonie — réponse sur le recours de Google](<https://www.parlement-wallonie.be/pwpages?iddoc=152121&p=interp-questions-voir>) (primaire) · [Parlement de Wallonie — séance du 2 décembre, arrêt du chantier](<https://nautilus.parlement-wallon.be/Archives/2026_2027/CRA/cra7.pdf>) (primaire). Autres références : voir `be-farciennes-greenpeace-stop-request-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Stop Dirty Data Centres — extension des soutiens et actions annoncées
 
@@ -173,9 +173,9 @@ Sources : [Data for Good — appel à la mobilisation, LinkedIn](<https://fr.lin
 - Identifiant : `fr-hdf-collectives-federation-meeting-2026` · 2026-12-05 · FR — Noyelles-sous-Bellonne, Hauts-de-France · Mobilisation
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-ici rapporte la réunion le 5 décembre à Noyelles-sous-Bellonne de militants d'une vingtaine de collectifs et d'élus. Le but annoncé est de mutualiser les compétences et de se fédérer à l'échelle régionale puis nationale pour réclamer un moratoire. La constitution formelle de la fédération et ses membres ne sont pas établis ; le moratoire demeure une revendication. Article exploité à partir de l’export, sans réouverture intégrale.
+ici rapporte la réunion le 5 décembre à Noyelles-sous-Bellonne de militants d'une vingtaine de collectifs et d'élus. Le but annoncé est de mutualiser les compétences et de se fédérer à l'échelle régionale puis nationale pour réclamer un moratoire. La constitution formelle de la fédération et ses membres ne sont pas établis ; le moratoire demeure une revendication. Article exploité à partir de l’export, sans réouverture intégrale. Le reportage de Reporterre complète les positions exprimées le 5 décembre. Son chiffre de « 400 centres » est incohérent avec le dossier Brebières et n’est pas repris.
 
-Sources : [ici — réunion régionale de collectifs le 5 décembre](<https://www.ici.fr/hauts-de-france/pas-de-calais-62/noyelles-sous-bellonne/data-center-une-vingtaine-de-collectifs-des-hauts-de-france-se-sont-reunis-a-noyelles-sous-bellonne-6959255>) (analyse). Autres références : voir `fr-hdf-collectives-federation-meeting-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [ici — réunion régionale de collectifs le 5 décembre](<https://www.ici.fr/hauts-de-france/pas-de-calais-62/noyelles-sous-bellonne/data-center-une-vingtaine-de-collectifs-des-hauts-de-france-se-sont-reunis-a-noyelles-sous-bellonne-6959255>) (analyse) · [Reporterre — reportage sur la réunion des collectifs du 5 décembre](<https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les>) (analyse). Autres références : voir `fr-hdf-collectives-federation-meeting-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Ozans — demande de suspension de la concertation par des opposants
 
@@ -200,9 +200,63 @@ Sources : [People vs Big Tech — sondage YouGov publié le 1er décembre](<http
 - Identifiant : `fr-eu-datacenterbombs-launch-2026` · 2026-12-03 · FR · Contexte documenté
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen.
+Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen. France Datacenter conteste publiquement les hypothèses maximales et les périmètres hydriques ; voir fr-fdc-datacenterbombs-response-2026.
 
-Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [Investigate Europe — enquête Blackout](<https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains->) (analyse). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [France Datacenter — réponse à l’enquête Data Center Bombs](<https://fr.linkedin.com/posts/francedatacenter_quand-le-sc%C3%A9nario-irr%C3%A9aliste-du-pire-activity-7534587163020296192-8Hbo>) (primaire). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Rantigny — soutien des Écologistes à la mobilisation locale
+
+- Identifiant : `fr-rantigny-ecologistes-visit-2026` · 2026-12-11 · FR — Rantigny, Oise · Mobilisation
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+La presse locale rapporte le déplacement de Marine Tondelier et de David Cormand le 11 décembre, en soutien aux opposants au projet. La délégation demande au préfet de ne pas délivrer l’autorisation environnementale, invoquant notamment les terres agricoles, les nuisances et les retombées contestées. Cette prise de position ne constitue pas un refus d’autorisation.
+
+Sources : [Actu Oise — visite annoncée des Écologistes à Rantigny](<https://actu.fr/hauts-de-france/rantigny_60524/projet-de-data-center-conteste-dans-l-oise-marine-tondelier-rejoint-le-combat-des-opposants_65158051.html>) (analyse) · [Courrier picard — manifestation du 11 décembre](<https://www.courrier-picard.fr/id765952/article/2026-12-11/dans-loise-marine-tondelier-et-leon-ont-marche-contre-le-projet-de-data-center>) (analyse) · [Oise Hebdo — annonce du déplacement](<https://www.oisehebdo.fr/2026/12/09/la-secretaire-nationale-des-ecologistes-marine-tondelier-attendue-a-rantigny-vendredi-pour-sopposer-au-projet-de-data-center/>) (analyse). Autres références : voir `fr-rantigny-ecologistes-visit-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Hauts-de-France — webinaire FNE annoncé sur les procédures et mobilisations
+
+- Identifiant : `fr-fne-hdf-webinar-announced-2026` · 2026-12-09 · FR — Hauts-de-France · Mobilisation
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+FNE Hauts-de-France annonce une rencontre d’information consacrée aux étapes réglementaires, aux moyens de participation du public et au retour d’expérience du Bosquel. L’annonce montre une démarche de partage de compétences ; la réalisation de la rencontre et la participation ne sont pas attestées par la seule annonce.
+
+Sources : [FNE — annonce du webinaire régional du 9 décembre](<https://fne.asso.fr/actualites/rencontre-visio-9-decembre-2026-16h-projets-de-data-centers-dans-les-hauts-de-france>) (primaire). Autres références : voir `fr-fne-hdf-webinar-announced-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Petit-Landau — annonce d’un recours de la commune allemande de Bad Bellingen
+
+- Identifiant : `fr-de-bad-bellingen-recourse-announcement-2026` · 2026-12-10 · FR, DE — Petit-Landau / Bad Bellingen · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR) · [DE](https://zoruohorse.github.io/atlas_data_centers/#DE)
+
+L’Alsace rapporte que la commune allemande décide de contester l’autorisation environnementale du projet Microsoft en France, en invoquant notamment le bruit et les températures. Le dépôt effectif, ses moyens juridiques et son effet suspensif ne sont pas confirmés par un acte original. Cette annonce constitue un signal d’acceptabilité transfrontalière et doit rester distincte de la piste de valorisation de chaleur.
+
+Sources : [L’Alsace — recours annoncé par Bad Bellingen](<https://www.lalsace.fr/economie/2026/12/10/centre-de-donnees-la-commune-allemande-de-bad-bellingen-va-egalement-deposer-un-recours>) (analyse). Autres références : voir `fr-de-bad-bellingen-recourse-announcement-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### États-Unis — engagements de la Data Center Coalition
+
+- Identifiant : `us-dcc-community-commitments-2026` · 2026-12-09 · US · Contexte documenté
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+La fédération publie six engagements de ses membres, notamment pour l’approvisionnement électrique, la gestion et la déclaration de l’eau, les relations avec les collectivités et la réduction des nuisances. DCD rapporte qu’ils deviennent des conditions d’adhésion. Ce cadre privé ne vaut pas règlement fédéral, ne garantit pas de résultats chiffrés et ne remplace pas la loi BAAJA.
+
+Sources : [Data Center Coalition — six engagements des membres](<https://www.datacentercoalition.org/cpages/commitments>) (primaire) · [DCmag — engagements de la coalition](<https://dcmag.fr/la-coalition-americaine-des-data-centers-sengage-sur-leau-et-lelectricite-sous-conditions/>) (analyse) · [DCD — conditions d’adhésion](<https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/>) (analyse). Autres références : voir `us-dcc-community-commitments-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### France Datacenter — contestation de la méthode Data Center Bombs
+
+- Identifiant : `fr-fdc-datacenterbombs-response-2026` · 2026 · FR · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Dans une publication collectée le 7 décembre, la fédération critique l’hypothèse de réalisation et d’utilisation maximales de tous les projets, et demande de distinguer prélèvements directs, consommation indirecte et scénarios. Elle oppose des estimations de son baromètre aux volumes de demandes de raccordement. Ces éléments constituent une position de filière et non une réfutation indépendante de toutes les estimations. La date exacte de publication n’est pas établie.
+
+Sources : [France Datacenter — réponse à l’enquête Data Center Bombs](<https://fr.linkedin.com/posts/francedatacenter_quand-le-sc%C3%A9nario-irr%C3%A9aliste-du-pire-activity-7534587163020296192-8Hbo>) (primaire). Autres références : voir `fr-fdc-datacenterbombs-response-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Cagny / Frénouville — réunion d’information sur le projet Sepia
+
+- Identifiant : `fr-cagny-sepia-public-meeting-2026` · 2026-12-10 · FR — Cagny / Frénouville, Calvados · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+La communauté de communes annonce une réunion le 10 décembre sur le parc technologique et centre de données envisagés sur l’ancienne sucrerie. La presse rapporte des inquiétudes portant sur le bruit, la valeur immobilière et l’eau ; L’Agriculteur normand indique au moins 230 participants. Le promoteur présente un objectif de refroidissement sans consommation d’eau, qui reste une déclaration de conception à vérifier. Les 240 MW annoncés et les emplois envisagés ne constituent pas des droits fermes ni des résultats constatés.
+
+Sources : [Val ès dunes — annonce officielle de la réunion du 10 décembre](<https://www.valesdunes.fr/agenda/parc-technologique-de-frenouville-cagny-reunion-dinformation/>) (primaire) · [L’Agriculteur normand — réunion publique à Cagny](<https://www.agriculteur-normand.com/data-center-cagny-des-reponses-au-compte-goutte>) (analyse) · [ici Normandie — inquiétudes après la réunion publique](<https://www.ici.fr/emissions/ici-matin-info-ici-normandie-calvados-orne/il-y-a-plein-de-zones-d-ombres-apres-une-reunion-publique-des-habitants-toujours-inquiets-du-data-center-de-cagny-2134138>) (analyse). Autres références : voir `fr-cagny-sepia-public-meeting-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Relations et campagnes enregistrées
 

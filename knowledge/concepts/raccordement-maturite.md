@@ -1,6 +1,6 @@
 # Raccordement, maturité et réservation de capacité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -158,7 +158,7 @@ Sources : [TransnetBW — annonce commune des quatre GRT du 5 février](<https:/
 - Identifiant : `us-tx-batch-zero-2026` · 2026-06-18 · US — Texas — ERCOT · Application
 - Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
 
-La PUCT approuve le 18 juin une procédure d’étude groupée des projets éligibles de 75 MW ou plus. ERCOT indique alors plus de 438 GW de demandes de grandes charges, dont près de 89 % de data centers. Ce sont des demandes, non de la consommation ferme. La procédure étudie la maturité et les effets cumulés ; le classement conditionnel de septembre n’est pas une autorisation définitive.
+La PUCT approuve le 18 juin une procédure d’étude groupée des projets éligibles de 75 MW ou plus. ERCOT indique alors plus de 438 GW de demandes de grandes charges, dont près de 89 % de data centers. Ce sont des demandes, non de la consommation ferme. La procédure étudie la maturité et les effets cumulés ; le classement conditionnel de septembre n’est pas une autorisation définitive. Le rapport du 10 décembre publie les résultats d’éligibilité, documentés dans us-tx-batch-zero-audit-results-2026.
 
 Sources : [ERCOT — approbation Batch Zero](<https://www.ercot.com/news/release/06182026-puct-approves-ercots>) (primaire) · [ERCOT — classifications conditionnelles](<https://www.ercot.com/services/comm/mkt_notices/M-A080326-04>) (primaire) · [ERCOT — suivi grandes charges](<https://www.ercot.com/services/rq/large-load-integration>) (primaire). Autres références : voir `us-tx-batch-zero-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
@@ -247,9 +247,9 @@ Sources : [Gouvernement finlandais — consultation du 18 septembre](<https://va
 - Identifiant : `fr-shift-dc-scenarios-2026` · 2026-11-26 · FR · Contexte documenté
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW en novembre 2025, 21 GW en octobre 2026. Les scénarios tendanciels détaillés atteignent 43 à 76 TWh en 2035 et 69 à 117 TWh en 2050 ; la page de présentation arrondit les valeurs hautes à 80 et 120 TWh. Il s’agit de scénarios dépendants de la concrétisation des projets, non de consommations constatées ni de capacités IT. La page officielle est datée du 26 novembre ; la note actualise le rapport d’octobre 2025. Les recommandations de planification et de priorisation sont des propositions du think tank.
+La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW en novembre 2025, 21 GW en octobre 2026. Les scénarios tendanciels détaillés atteignent 43 à 76 TWh en 2035 et 69 à 117 TWh en 2050 ; la page de présentation arrondit les valeurs hautes à 80 et 120 TWh. Il s’agit de scénarios dépendants de la concrétisation des projets, non de consommations constatées ni de capacités IT. La page officielle est datée du 26 novembre ; la note actualise le rapport d’octobre 2025. Les recommandations de planification et de priorisation sont des propositions du think tank. Une critique individuelle de décembre conteste le cadrage méthodologique de la note ; il s’agit d’une opinion, non d’une invalidation scientifique des scénarios.
 
-Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Data centers : leur consommation électrique pourrait atteindre celle de toute l’industrie française en 2050](<https://tecsol-quotidien.fr/data-centers-leur-consommation-electrique-pourrait-atteindre-celle-de-toute-lindustrie-francaise-en-2050/>) (analyse). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Joël Vormus — critique méthodologique de la note Shift](<https://fr.linkedin.com/pulse/data-centers-amp-shift-project-quand-le-biais-de-sinvite-jo%C3%ABl-vormus-bdave>) (primaire). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus
 
@@ -258,7 +258,7 @@ Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11
 - Fin renseignée : 2027-06-30
 - Échéance : Réévaluation à l’issue de la pause annoncée au 30 juin 2027 ; éventuelle prolongation à vérifier.
 
-Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.
+Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers. La presse évoque un risque de retard pour Google ; aucun refus individualisé ou nouvelle extension de la pause n’est établi.
 
 **Opérateurs :** Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.
 
@@ -301,6 +301,42 @@ Sources : [La Nouvelle République — déclaration du maire le 4 décembre](<ht
 Les diapositives du conseil consultatif du 22 septembre collectées dans l’export expliquent la révision à la baisse de la demande 2035 par rapport à la prévision précédente, notamment par les hypothèses actualisées de taux d’utilisation et de non-réalisation des projets. Le document indique que la file brute surestime probablement la pointe future. Le PDF n'a pas pu être rouvert indépendamment ; aucun volume précis n’est repris. Ce sont des hypothèses de prospective, non une nouvelle règle de raccordement.
 
 Sources : [NESO — Electricity Markets Advisory Council, 22 septembre 2026](<https://www.neso.energy/document/388756/download>) (primaire). Autres références : voir `gb-neso-10yo-attrition-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Texas — résultats de la vérification d’éligibilité Batch Zero
+
+- Identifiant : `us-tx-batch-zero-audit-results-2026` · 2026-12-10 · US — Texas / ERCOT · Contexte documenté
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+Sur 362 grandes charges initialement classées à titre conditionnel, 344 restent éligibles (180 072 MW) et 18 sont exclues (11 237 MW). Les 344 incluent 110 charges déjà mises sous tension, dispensées de vérification ; 234 des 252 autres charges passent le contrôle. Le contrôle porte notamment sur le foncier, les équipements, les engagements contractuels et financiers. Les résultats concernent les grandes charges Batch Zero, pas exclusivement les data centers ; une qualification n'est ni une attribution ferme de capacité ni une autorisation de mise sous tension. Des contestations ou retraits peuvent modifier ces résultats. La publication du rapport ne démontre pas à elle seule une levée de toutes les suspensions administratives.
+
+Sources : [ERCOT — rapport de vérification Batch Zero, tableau 1](<https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf>) (primaire) · [ERCOT — publication officielle des deux rapports](<https://www.ercot.com/services/comm/mkt_notices/M-A121026-01>) (primaire) · [Texas — directive audit du 3 août](<https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit>) (primaire). Autres références : voir `us-tx-batch-zero-audit-results-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Hornaing — reconversion envisagée de l’ancienne centrale thermique
+
+- Identifiant : `fr-hornaing-gazelenergie-project-2026` · 2026-11-27 · FR — Hornaing, Nord · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le point presse du 27 novembre de GazelEnergie décrit un projet sur environ 30 hectares déjà industrialisés, un appel à partenaires et une proposition de raccordement de RTE pouvant atteindre 320 MW selon l’article. L’opérateur-investisseur n’est pas confirmé ; la proposition rapportée n’est ni un contrat vérifié ni une capacité mise à disposition.
+
+Sources : [L’Observateur — point presse sur la reconversion d’Hornaing](<https://www.lobservateur.fr/hornaing-le-projet-de-data-center-se-confirme-sur-le-site-de-lancienne-centrale-thermique/>) (analyse). Autres références : voir `fr-hornaing-gazelenergie-project-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Poulainville — présentation du projet de calcul intensif Éclairion
+
+- Identifiant : `fr-poulainville-eclairion-presentation-2026` · 2026-12-10 · FR — Poulainville, Somme · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+La préfecture et la Banque des Territoires présentent le projet Éclairion de reconversion de l’ancienne usine Ÿnsect. Le préfet confirme la présentation dans sa publication. Une première phase est annoncée en 2027, puis des extensions vers 2029–2030. La pré-réservation fast-track de 700 MW documentée en juillet ne vaut pas raccordement définitif. La présence de Mistral AI est évoquée mais aucun contrat n’est confirmé.
+
+Sources : [Préfet de la Somme — présentation Éclairion / Banque des Territoires](<https://fr.linkedin.com/posts/rollon-mouchel-blaisot-3b0900159_jai-particip%C3%A9-ce-jeudi-%C3%A0-la-pr%C3%A9sentation-activity-7537538903927324672-Dcxs>) (primaire) · [France 3 — présentation du projet Éclairion](<https://france3-regions.franceinfo.fr/hauts-de-france/somme/ce-qui-a-ete-depense-doit-trouver-un-autre-chemin-un-supercalculateur-va-voir-le-jour-sur-l-ex-site-d-ynsect-a-poulainville-3464222.html>) (analyse) · [Courrier picard — présentation du projet de supercalculateur](<https://www.courrier-picard.fr/id765734/article/2026-12-10/le-projet-de-super-calculateur-se-devoile-sur-lancien-site-dynsect-pres-damiens>) (analyse). Autres références : voir `fr-poulainville-eclairion-presentation-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Virginie-Occidentale — pause du chantier Monarch de Nscale
+
+- Identifiant : `us-wv-nscale-monarch-pause-2026` · 2026-12-09 · US — Virginie-Occidentale · Projet ou infrastructure
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+Nscale annonce une réduction progressive puis une pause temporaire des travaux de son campus destiné notamment à Anthropic, faute de financement intégral finalisé. L’entreprise vise une reprise après clôture du financement, espérée au premier trimestre 2027. Il s’agit d’un risque de concrétisation économique, non d’un retrait réglementaire ni d’un abandon définitif du site.
+
+Sources : [The Guardian — suspension temporaire du campus Monarch](<https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing>) (analyse) · [Reuters — suspension temporaire liée au financement](<https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/>) (analyse). Autres références : voir `us-wv-nscale-monarch-pause-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Loi 5356/2026 — cadre spécifique de raccordement des data centers
 
