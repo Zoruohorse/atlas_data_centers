@@ -1,6 +1,6 @@
 # Garanties financières, attribution des coûts et fiscalité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -25,6 +25,8 @@ Les évaluations existantes sont reproduites sans créer de nouvelle qualificati
 | Garanties financières | GR | Publication | Obligation | Garantie de 200 000 €/MW de puissance maximale, modalités de réduction et de restitution prévues par la loi. | `gr-law-5356-2026` · [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) |
 | Fiscalité spécifique | GR | Publication | Obligation | Contribution locale annuelle de 20 000 €/MW de capacité maximale. | `gr-law-5356-2026` · [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) |
 | Garanties financières | PL | Application | Obligation | Frais de dossier, acompte et garantie d’exécution distincts, sous conditions légales ; réforme générale des raccordements >1 kV, non garantie bancaire spécifique aux centres de données. | `pl-energy-law-2026` · [Loi Dz.U. 2026, poz. 516 · Journal officiel polonais](<https://eli.gov.pl/eli/DU/2026/516/ogl>) (primaire) |
+| Fiscalité spécifique | FR | Publication | Incitation | Conditions d'éligibilité au tarif réduit, non obligation universelle. | `fr-accise-efficiency-decree-2026` · [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) |
+| Garanties financières | US | Application | Obligation | Section 2107(b) : garanties/contributions raisonnables avant travaux et recouvrement des coûts incrémentaux pour les sites concernés ; dispositions transitoires. | `us-baaja-permitting-2026` · [Commission sénatoriale EPW — état au 23 novembre](<https://www.epw.senate.gov/press/dem/whitehouse-urges-swift-house-passage-of-permitting-reform-data-center-accountability-bill/>) (primaire) |
 
 ## Cas documentés
 
@@ -106,7 +108,7 @@ Sources : [Sénat · présentation du Power for the People Act](<https://www.van
 - Identifiant : `us-ratepayer-pledge-2026` · 2026-03-04 · US · Contexte documenté
 - Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
 
-Après l’annonce présidentielle de février, sept entreprises technologiques adhèrent le 4 mars à un engagement de financer les besoins de production et de réseau liés à leurs centres, négocier des structures tarifaires distinctes et soutenir la fiabilité. L’élargissement annoncé le 23 juillet est documenté par la Maison-Blanche. L’engagement reste volontaire : il ne vaut ni loi fédérale, ni preuve de l’exécution des engagements ou d’une baisse effective des factures.
+Après l’annonce présidentielle de février, sept entreprises technologiques adhèrent le 4 mars à un engagement de financer les besoins de production et de réseau liés à leurs centres, négocier des structures tarifaires distinctes et soutenir la fiabilité. L’élargissement annoncé le 23 juillet est documenté par la Maison-Blanche. L’engagement reste volontaire : il ne vaut ni loi fédérale, ni preuve de l’exécution des engagements ou d’une baisse effective des factures. La loi BAAJA du 3 décembre crée un cadre légal distinct de l’engagement volontaire initial ; voir us-baaja-permitting-2026.
 
 Sources : [Maison-Blanche · Ratepayer Protection Pledge signé le 4 mars](<https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/>) (primaire) · [Maison-Blanche · modalités de l’engagement](<https://www.whitehouse.gov/fact-sheets/2026/03/fact-sheet-president-donald-j-trump-advances-energy-affordability-with-the-ratepayer-protection-pledge/>) (primaire) · [Maison-Blanche · élargissement du 23 juillet](<https://www.whitehouse.gov/releases/2026/07/president-trumps-ratepayer-protection-pledge-secures-american-ai-dominance-protects-consumers/>) (primaire). Autres références : voir `us-ratepayer-pledge-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -156,6 +158,32 @@ Depuis le 1ᵉʳ juillet 2023, les data centers ne peuvent plus bénéficier de 
 **Opérateurs :** Prévoir le coût de l’électricité sans l’ancien allègement sectoriel.
 
 Sources : [Règle fiscale · Skatteverket](<https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter.4.18e1b10334ebe8bc8000843.html>) (primaire) · [Historique de la décision · Riksdag](<https://data.riksdagen.se/dokumentstatus/ha01nu11.html>) (primaire). Autres références : voir `se-electricity-tax-2023` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Décret 2026-1142 — seuils énergétiques et hydriques du tarif réduit d’accise
+
+- Identifiant : `fr-accise-efficiency-decree-2026` · 2026-12-10 · FR · Publication
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+- Date d'effet renseignée : 2027-01-01
+- Échéance : Premier exercice de consommation concerné à partir du 1er janvier 2027 ; normes de mesure à préciser par arrêté.
+
+Décret du 9 décembre publié le 10 décembre et entré en vigueur le 11 décembre 2026. Ses critères s’appliquent aux consommations dont l’accise devient exigible à compter du 1er janvier 2027. Pour les salles informatiques de 10 000 m² ou moins, le plafond du ratio électricité totale/électricité IT est de 1,45 en 2027–2029, 1,40 en 2030–2034, puis 1,35 à partir de 2035 ; au-delà de 10 000 m², 1,40 puis 1,20 et 1,20. L’indicateur hydrique plafonne à 0,40 puis 0,35 puis 0,30 L/kWh IT ; il compte l’eau entrante de refroidissement issue du réseau public ou d’un prélèvement naturel. Les mesures sont continues et les ratios annuels arrondis au centième. L’article L. 312-70 vise le tarif réduit pour la fraction excédant 1 GWh annuel, sous conditions cumulatives. Ce décret fixe des conditions fiscales et non des plafonds universels d’exploitation.
+
+**Opérateurs :** Le bénéfice du tarif réduit est conditionné à des performances mesurées et à l’ensemble des autres conditions légales ; durcissement progressif.
+
+**Réseau :** Incitation fiscale à l’efficacité ; aucune restriction directe de puissance de raccordement.
+
+Sources : [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) · [CIBS — article L. 312-70, version du 1er juillet 2026](<https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051204903/2026-07-01>) (primaire) · [L’Usine Digitale — nouvelles conditions de l’accise](<https://www.usine-digitale.fr/secteur-public/gouvernement/data-centers-la-france-conditionne-son-avantage-fiscal-a-des-criteres-defficacite-energetique-et-hydrique.NPSUAQIXLBED7OPAV6W3YOYPU4.html>) (analyse). Autres références : voir `fr-accise-efficiency-decree-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Bipartisan American Affordability and Jobs Act — loi promulguée
+
+- Identifiant : `us-baaja-permitting-2026` · 2026-11-19 · US · Application
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+- Date d'effet renseignée : 2026-12-03
+- Échéance : La section 2107(a) prévoit une révision de la politique tarifaire de transport et une proposition de règle FERC sous 90 jours, puis une règle finale dans l’année suivant la proposition.
+
+Le Sénat adopte le texte par 62 voix contre 33 le 19 novembre (AFP du 20). Il combine réforme des autorisations énergétiques et protection tarifaire face aux grandes consommations. Le 23 novembre, le sénateur Whitehouse appelle encore la Chambre à l’adopter. Au 25 novembre la promulgation n’était pas confirmée. La loi H.R. 2347 est promulguée le 3 décembre 2026. La section 2107(b), nouvelle section 229 du Federal Power Act, exclut le report des coûts incrémentaux de fourniture sur les autres clients et prévoit leur recouvrement même en cas de sortie, ainsi que des garanties financières avant les travaux. Les États peuvent différencier les tarifs et les priorités, organiser des appels compétitifs ou conditionner l’accès à de nouvelles capacités de production ou à un service non ferme. Application prospective aux sites raccordés à compter de la promulgation, avec préservation des arrangements antérieurs sous réserve des révisions permises. La section 2107(a) organise le futur cadre FERC de transport ; le seuil général de 20 MW rapporté dans la presse n’apparaît pas dans la définition finale de la section 2107. La mise en œuvre tarifaire reste à suivre.
+
+Sources : [Commission sénatoriale EPW — état au 23 novembre](<https://www.epw.senate.gov/press/dem/whitehouse-urges-swift-house-passage-of-permitting-reform-data-center-accountability-bill/>) (primaire) · [GovInfo — H.R. 2347, texte définitif, section 2107](<https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html>) (primaire) · [Maison-Blanche — promulgation du 3 décembre 2026](<https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/>) (primaire). Autres références : voir `us-baaja-permitting-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

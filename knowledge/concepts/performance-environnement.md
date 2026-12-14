@@ -1,6 +1,6 @@
 # Performance environnementale, chaleur, eau et reporting
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -27,6 +27,8 @@ Les évaluations existantes sont reproduites sans créer de nouvelle qualificati
 | Reporting de performance | Union européenne | Application | Obligation | Déclaration harmonisée à partir de 500 kW de puissance informatique installée. | `eu-reporting-2024` · [Texte officiel · EUR-Lex](<https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj>) (primaire) |
 | Réutilisation de chaleur | FR | Publication | Obligation | Principe de valorisation à partir de 1 MW de puissance installée, avec modalités et dérogations réglementaires. | `fr-heat-2025` · [Code de l’énergie · Légifrance](<https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051560826/2026-05-25>) (primaire) |
 | Réutilisation de chaleur | FR | Application | Obligation | À partir de 1 MW installé par SIRET, ERF d’au moins 0,20 pour satisfaire le critère, hors dérogation. | `fr-heat-decree-2025` · [Article R.237-4 · Légifrance](<https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053214974/2026-03-08>) (primaire) |
+| Plafond de PUE | FR | Publication | Incitation | Plafonds progressifs du ratio énergie totale/énergie IT selon la surface, condition du tarif réduit. | `fr-accise-efficiency-decree-2026` · [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) |
+| Efficacité hydrique | FR | Publication | Incitation | Plafond de 0,40, 0,35 puis 0,30 L/kWh IT pour l'eau de refroidissement entrant depuis le réseau public ou le milieu naturel. | `fr-accise-efficiency-decree-2026` · [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) |
 
 ## Cas documentés
 
@@ -162,18 +164,60 @@ Sources : [Nature Sustainability — étude des hyperscales américains](<https:
 - Identifiant : `fr-shift-dc-scenarios-2026` · 2026-11-26 · FR · Contexte documenté
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW en novembre 2025, 21 GW en octobre 2026. Les scénarios tendanciels détaillés atteignent 43 à 76 TWh en 2035 et 69 à 117 TWh en 2050 ; la page de présentation arrondit les valeurs hautes à 80 et 120 TWh. Il s’agit de scénarios dépendants de la concrétisation des projets, non de consommations constatées ni de capacités IT. La page officielle est datée du 26 novembre ; la note actualise le rapport d’octobre 2025. Les recommandations de planification et de priorisation sont des propositions du think tank.
+La note collectée indique 5 GW de droits d’accès au réseau fin 2024, 14 GW en novembre 2025, 21 GW en octobre 2026. Les scénarios tendanciels détaillés atteignent 43 à 76 TWh en 2035 et 69 à 117 TWh en 2050 ; la page de présentation arrondit les valeurs hautes à 80 et 120 TWh. Il s’agit de scénarios dépendants de la concrétisation des projets, non de consommations constatées ni de capacités IT. La page officielle est datée du 26 novembre ; la note actualise le rapport d’octobre 2025. Les recommandations de planification et de priorisation sont des propositions du think tank. Une critique individuelle de décembre conteste le cadrage méthodologique de la note ; il s’agit d’une opinion, non d’une invalidation scientifique des scénarios.
 
-Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Data centers : leur consommation électrique pourrait atteindre celle de toute l’industrie française en 2050](<https://tecsol-quotidien.fr/data-centers-leur-consommation-electrique-pourrait-atteindre-celle-de-toute-lindustrie-francaise-en-2050/>) (analyse). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Note-DC-France-2026](<https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf>) (primaire) · [Déploiement actuel et à venir des centres de données en France](<https://theshiftproject.org/publications/deploiement-actuel-et-a-venir-des-centres-de-donnees-en-france/>) (primaire) · [Joël Vormus — critique méthodologique de la note Shift](<https://fr.linkedin.com/pulse/data-centers-amp-shift-project-quand-le-biais-de-sinvite-jo%C3%ABl-vormus-bdave>) (primaire). Autres références : voir `fr-shift-dc-scenarios-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Data Center Bombs — nouvelle cartographie européenne des impacts potentiels
 
 - Identifiant : `fr-eu-datacenterbombs-launch-2026` · 2026-12-03 · FR · Contexte documenté
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen.
+Data for Good, Hubblo et Investigate Europe publient une cartographie qui affiche 2 987 sites recensés à la date de consultation, incluant des sites existants et des projets. La méthodologie combine registres, données ouvertes, contrôles et estimations des impacts lorsque les données manquent. Les articles de l’enquête Blackout documentent notamment les inquiétudes en France et les scénarios européens. Les estimations de consommation, d’eau et d’émissions dépendent de la réalisation des projets, de leur utilisation et des hypothèses de calcul ; elles ne sont pas des mesures d’exploitation ni une liste d’autorisations. Rattachement à la France pour l’acteur et le volet français, périmètre de l’étude européen. France Datacenter conteste publiquement les hypothèses maximales et les périmètres hydriques ; voir fr-fdc-datacenterbombs-response-2026.
 
-Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [Investigate Europe — enquête Blackout](<https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains->) (analyse). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Data Center Bombs — inventaire européen](<https://datacenterbombs.org/>) (primaire) · [Data Center Bombs — méthodologie](<https://datacenterbombs.org/fr/methodologie/>) (primaire) · [France Datacenter — réponse à l’enquête Data Center Bombs](<https://fr.linkedin.com/posts/francedatacenter_quand-le-sc%C3%A9nario-irr%C3%A9aliste-du-pire-activity-7534587163020296192-8Hbo>) (primaire). Autres références : voir `fr-eu-datacenterbombs-launch-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Décret 2026-1142 — seuils énergétiques et hydriques du tarif réduit d’accise
+
+- Identifiant : `fr-accise-efficiency-decree-2026` · 2026-12-10 · FR · Publication
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+- Date d'effet renseignée : 2027-01-01
+- Échéance : Premier exercice de consommation concerné à partir du 1er janvier 2027 ; normes de mesure à préciser par arrêté.
+
+Décret du 9 décembre publié le 10 décembre et entré en vigueur le 11 décembre 2026. Ses critères s’appliquent aux consommations dont l’accise devient exigible à compter du 1er janvier 2027. Pour les salles informatiques de 10 000 m² ou moins, le plafond du ratio électricité totale/électricité IT est de 1,45 en 2027–2029, 1,40 en 2030–2034, puis 1,35 à partir de 2035 ; au-delà de 10 000 m², 1,40 puis 1,20 et 1,20. L’indicateur hydrique plafonne à 0,40 puis 0,35 puis 0,30 L/kWh IT ; il compte l’eau entrante de refroidissement issue du réseau public ou d’un prélèvement naturel. Les mesures sont continues et les ratios annuels arrondis au centième. L’article L. 312-70 vise le tarif réduit pour la fraction excédant 1 GWh annuel, sous conditions cumulatives. Ce décret fixe des conditions fiscales et non des plafonds universels d’exploitation.
+
+**Opérateurs :** Le bénéfice du tarif réduit est conditionné à des performances mesurées et à l’ensemble des autres conditions légales ; durcissement progressif.
+
+**Réseau :** Incitation fiscale à l’efficacité ; aucune restriction directe de puissance de raccordement.
+
+Sources : [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) · [CIBS — article L. 312-70, version du 1er juillet 2026](<https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051204903/2026-07-01>) (primaire) · [L’Usine Digitale — nouvelles conditions de l’accise](<https://www.usine-digitale.fr/secteur-public/gouvernement/data-centers-la-france-conditionne-son-avantage-fiscal-a-des-criteres-defficacite-energetique-et-hydrique.NPSUAQIXLBED7OPAV6W3YOYPU4.html>) (analyse). Autres références : voir `fr-accise-efficiency-decree-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Marcoussis — expérimentation de récupération de chaleur pour produire de l’eau
+
+- Identifiant : `fr-marcoussis-data4-heat-water-pilot-2026` · 2026 · FR — Marcoussis, Essonne · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Data4 annonce le déploiement d’un dispositif AirJoule utilisant la chaleur résiduelle pour condenser l’humidité atmosphérique sur son campus PAR01. La capacité nominale annoncée est jusqu’à 2 000 litres par jour et par module ; le dispositif est en phase de mise en service avec douze mois d’évaluation prévus. Il ne s’agit pas d’un rendement mesuré ni d’une preuve d’autonomie hydrique ou de conformité fiscale. La date exacte de publication n’est pas établie dans l’export (collecte le 11 décembre).
+
+Sources : [Data4 — expérimentation AirJoule à Marcoussis](<https://www.data4group.com/rse/lancement-dune-experimentation-a-marcoussis-pour-transformer-la-chaleur-des-data-centers-en-eau/>) (primaire). Autres références : voir `fr-marcoussis-data4-heat-water-pilot-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Mississippi — étude satellitaire des émissions de la centrale de Colossus 2
+
+- Identifiant : `us-ms-colossus2-nox-study-2026` · 2026-12-09 · US — Southaven, Mississippi · Contexte documenté
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+L’étude MIT/Carbon Mapper estime les émissions de NOx de la centrale alimentant Colossus 2 à Southaven à 870 ± 165 kg/h en moyenne après février 2026 jusqu’en août, soit environ 19 ± 4 fois le niveau attendu d’après les conditions du permis de mars. Comparaison issue de mesures satellitaires et d’une estimation du scénario réglementaire, non constat de manquement par une juridiction.
+
+Sources : [MIT — étude PNAS, DOI 10.1073/pnas.2629795123](<https://cs3.mit.edu/publication/119034>) (primaire) · [Le Monde Informatique — étude des émissions de NOx](<https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus>) (analyse). Autres références : voir `us-ms-colossus2-nox-study-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### États-Unis — modélisation des impacts sanitaires de l’électricité des data centers
+
+- Identifiant : `us-mit-grid-air-quality-health-study-2026` · 2026-11-19 · US · Contexte documenté
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+Une étude modélise les émissions supplémentaires de production électrique attribuables aux centres de données en 2023 et estime environ 650 décès prématurés attribuables (intervalle 95 % : 559–740). Il s’agit d’une estimation épidémiologique et de dispersion à l’échelle nationale, non d’un décompte de décès individuels constatés ni de la seule pollution sur site. L’article de décembre relaie la publication de novembre.
+
+Sources : [Environmental Research Letters — étude du 19 novembre](<https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4/meta>) (primaire) · [MIT News — présentation de l’étude](<https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119>) (primaire) · [Euronews — étude de mortalité attribuable](<https://fr.euronews.com/2026/12/09/etude-du-mit-la-pollution-liee-aux-centres-de-donnees-a-contribue-a-650-morts-aux-etats-un>) (analyse). Autres références : voir `us-mit-grid-air-quality-health-study-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

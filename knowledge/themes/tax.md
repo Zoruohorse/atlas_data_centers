@@ -1,15 +1,16 @@
 # Fiscalité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
 Les documents multithématiques apparaissent dans plusieurs index. Les entrées sont classées par date documentaire ; un état absent signifie une information non renseignée.
 
-## Réglementation (6)
+## Réglementation (7)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-10 | FR | Publication | Décret 2026-1142 — seuils énergétiques et hydriques du tarif réduit d’accise (`fr-accise-efficiency-decree-2026`) | [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394>) (primaire) |
 | 2026-11-17 | GR | Publication | Loi 5356/2026 — cadre spécifique de raccordement des data centers (`gr-law-5356-2026`) | [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) |
 | 2026-09-15 | BR | Application | REDATA — loi 15.504 du 15 septembre 2026 (`br-redata-law-2026`) | [Loi fédérale 15.504 du 15 septembre](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm>) (primaire) |
 | 2026-07-01 | FI | Application | Fin du taux réduit d’accise sur l’électricité (`fi-electricity-tax-2026`) | [Loi 1352/2025 · Finlex](<https://www.finlex.fi/api/media/statute/898552/mainPdf/main.pdf?timestamp=2025-12-29T07%3A54%3A55.090Z>) (primaire) |

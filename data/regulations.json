@@ -1259,10 +1259,12 @@
       "territory"
     ],
     "title": "Wallonie — cadre d’accueil des data centers",
-    "summary": "Le gouvernement régional annonce des conditions de localisation et de préservation des ressources, ainsi qu’un partenariat préalable pour les projets d’au moins 25 MW, hors infrastructures exclusivement internes. Les sites économiques stratégiques sont en principe exclus, avec exceptions. Les modalités juridiques et opérationnelles doivent encore être précisées ; le cadre ne crée pas de nouvelle procédure d’autorisation.",
+    "summary": "Le gouvernement régional annonce des conditions de localisation et de préservation des ressources, ainsi qu’un partenariat préalable pour les projets d’au moins 25 MW, hors infrastructures exclusivement internes. Les sites économiques stratégiques sont en principe exclus, avec exceptions. Les modalités juridiques et opérationnelles doivent encore être précisées ; le cadre ne crée pas de nouvelle procédure d’autorisation. Le refus du projet remanié d’Écaussinnes, notifié en décembre, illustre le rôle du cadre d’accueil, sans établir à lui seul un nouveau régime d’autorisation générale.",
     "sourceIds": [
       "curebot-20261124-21",
-      "curebot4-20261124-71"
+      "curebot4-20261124-71",
+      "curebot17-20261214-70",
+      "be-ecaussinnes-spw-statement-20261209"
     ],
     "impacts": {
       "operator": "Documenter la montée en charge, le foncier, l’eau, la récupération de chaleur et les retombées territoriales ; anticiper un contrat de partenariat lorsque le seuil est atteint.",
@@ -1285,14 +1287,15 @@
       "environment"
     ],
     "title": "Cloud and AI Development Act (CADA) — projet de rapport parlementaire",
-    "summary": "La Commission a proposé le règlement COM(2026) 502 le 3 juin 2026. Un projet de rapport des commissions du Parlement est daté du 17 novembre (présentation politique rapportée le 11 novembre). Le dossier vise le renforcement de l’écosystème cloud et IA européen, dont l’accélération de l’implantation des data centers ; il n’est pas adopté. Le plan d’action du 9 avril 2025 annonçait déjà ce futur cadre ; ce jalon historique est documenté séparément.",
+    "summary": "La Commission a proposé le règlement COM(2026) 502 le 3 juin 2026. Un projet de rapport des commissions du Parlement est daté du 17 novembre (présentation politique rapportée le 11 novembre). Le dossier vise le renforcement de l’écosystème cloud et IA européen, dont l’accélération de l’implantation des data centers ; il n’est pas adopté. Le plan d’action du 9 avril 2025 annonçait déjà ce futur cadre ; ce jalon historique est documenté séparément. Une analyse du 8 décembre relève des amendements proposés par les rapporteurs, notamment sur l’orientation des centres d’expérience et d’accélération vers les besoins humains. Il s’agit de propositions et d’une lecture éditoriale ; aucune adoption nouvelle établie.",
     "sourceIds": [
       "eu-cada-oeil-2026",
       "eu-cada-proposal-2026",
       "eu-cada-euronews-2026",
       "curebot-20261124-15",
       "eu-ai-continent-plan-2025",
-      "eu-ai-continent-plan-qa-2025"
+      "eu-ai-continent-plan-qa-2025",
+      "curebot17-20261214-78"
     ],
     "impacts": {
       "operator": "Suivre les futurs critères de souveraineté, d’autorisation et de durabilité.",
@@ -2090,7 +2093,7 @@
     "date": "2026-06-18",
     "stage": "effective",
     "title": "Texas — procédure groupée Batch Zero pour les grandes charges",
-    "summary": "La PUCT approuve le 18 juin une procédure d’étude groupée des projets éligibles de 75 MW ou plus. ERCOT indique alors plus de 438 GW de demandes de grandes charges, dont près de 89 % de data centers. Ce sont des demandes, non de la consommation ferme. La procédure étudie la maturité et les effets cumulés ; le classement conditionnel de septembre n’est pas une autorisation définitive.",
+    "summary": "La PUCT approuve le 18 juin une procédure d’étude groupée des projets éligibles de 75 MW ou plus. ERCOT indique alors plus de 438 GW de demandes de grandes charges, dont près de 89 % de data centers. Ce sont des demandes, non de la consommation ferme. La procédure étudie la maturité et les effets cumulés ; le classement conditionnel de septembre n’est pas une autorisation définitive. Le rapport du 10 décembre publie les résultats d’éligibilité, documentés dans us-tx-batch-zero-audit-results-2026.",
     "topics": [
       "grid",
       "power"
@@ -2098,7 +2101,9 @@
     "sourceIds": [
       "us-curebot12-86",
       "us-tx-batch-classification-20260903",
-      "us-tx-ercot-large-load-integration"
+      "us-tx-ercot-large-load-integration",
+      "us-ercot-batch-zero-audit-20261210",
+      "us-ercot-reports-notice-20261210"
     ],
     "territory": "Texas — ERCOT",
     "actorIds": [
@@ -2142,7 +2147,7 @@
     "date": "2026-08-03",
     "stage": "temporary",
     "title": "Texas — audit préalable à la poursuite des raccordements",
-    "summary": "Le gouverneur demande à PUCT et ERCOT de vérifier tous les projets de data centers avançant dans le processus avant leur poursuite. Le classement initialement prévu le 7 août est différé ; les classifications conditionnelles sont communiquées en septembre avec vérifications complémentaires. ERCOT publie des procédures de collecte et d’audit. La clôture générale de l’audit n’est pas confirmée ; ne pas assimiler la pause à un refus définitif ou à une interdiction de tous les raccordements de consommation.",
+    "summary": "Le gouverneur demande à PUCT et ERCOT de vérifier tous les projets de data centers avançant dans le processus avant leur poursuite. Le classement initialement prévu le 7 août est différé ; les classifications conditionnelles sont communiquées en septembre avec vérifications complémentaires. ERCOT publie des procédures de collecte et d’audit. Les résultats de la vérification Batch Zero sont publiés le 10 décembre 2026 ; la levée de toutes les restrictions administratives n’est pas établie ; ne pas assimiler la pause à un refus définitif ou à une interdiction de tous les raccordements de consommation. Voir le jalon du 10 décembre et le rapport d’impact distinct.",
     "topics": [
       "grid",
       "transparency"
@@ -2151,7 +2156,9 @@
       "us-tx-audit-20260803",
       "us-tx-batch-classification-20260903",
       "us-tx-ercot-large-load-integration",
-      "us-curebot12-39"
+      "us-curebot12-39",
+      "us-ercot-batch-zero-audit-20261210",
+      "us-ercot-reports-notice-20261210"
     ],
     "territory": "Texas — ERCOT",
     "actorIds": [
@@ -2170,7 +2177,7 @@
     "date": "2026-09-21",
     "stage": "temporary",
     "title": "Texas — suspension des permis TCEQ pendant l’audit",
-    "summary": "Le gouverneur ordonne à la TCEQ de suspendre les permis demandés par les data centers jusqu’à l’achèvement de l’audit ERCOT. La directive du 14 septembre charge aussi le TWDB d’exiger le respect du reporting hydrique existant. Les futures dispositions fiscales et de refroidissement évoquées par le gouverneur ne sont pas des lois déjà adoptées. La levée de la suspension n’est pas confirmée.",
+    "summary": "Le gouverneur ordonne à la TCEQ de suspendre les permis demandés par les data centers jusqu’à l’achèvement de l’audit ERCOT. La directive du 14 septembre charge aussi le TWDB d’exiger le respect du reporting hydrique existant. Les futures dispositions fiscales et de refroidissement évoquées par le gouverneur ne sont pas des lois déjà adoptées. La levée de la suspension n’est pas confirmée. Les deux rapports ERCOT ont été publiés le 10 décembre ; aucune décision TCEQ de reprise générale des permis n’est établie.",
     "topics": [
       "planning",
       "environment",
@@ -2179,7 +2186,8 @@
     ],
     "sourceIds": [
       "us-tx-permit-directive-20260921",
-      "us-tx-water-reporting-2026"
+      "us-tx-water-reporting-2026",
+      "us-ercot-reports-notice-20261210"
     ],
     "territory": "Texas",
     "actorIds": [
@@ -2451,9 +2459,9 @@
     ],
     "scope": "national",
     "date": "2026-11-19",
-    "stage": "adopted",
-    "title": "Bipartisan American Affordability and Jobs Act — vote du Sénat",
-    "summary": "Le Sénat adopte le texte par 62 voix contre 33 le 19 novembre (AFP du 20). Il combine réforme des autorisations énergétiques et protection tarifaire face aux grandes consommations. Le 23 novembre, le sénateur Whitehouse appelle encore la Chambre à l’adopter. La promulgation n’est pas confirmée au 25 novembre ; ne pas présenter les propositions comme applicables.",
+    "stage": "effective",
+    "title": "Bipartisan American Affordability and Jobs Act — loi promulguée",
+    "summary": "Le Sénat adopte le texte par 62 voix contre 33 le 19 novembre (AFP du 20). Il combine réforme des autorisations énergétiques et protection tarifaire face aux grandes consommations. Le 23 novembre, le sénateur Whitehouse appelle encore la Chambre à l’adopter. Au 25 novembre la promulgation n’était pas confirmée. La loi H.R. 2347 est promulguée le 3 décembre 2026. La section 2107(b), nouvelle section 229 du Federal Power Act, exclut le report des coûts incrémentaux de fourniture sur les autres clients et prévoit leur recouvrement même en cas de sortie, ainsi que des garanties financières avant les travaux. Les États peuvent différencier les tarifs et les priorités, organiser des appels compétitifs ou conditionner l’accès à de nouvelles capacités de production ou à un service non ferme. Application prospective aux sites raccordés à compter de la promulgation, avec préservation des arrangements antérieurs sous réserve des révisions permises. La section 2107(a) organise le futur cadre FERC de transport ; le seuil général de 20 MW rapporté dans la presse n’apparaît pas dans la définition finale de la section 2107. La mise en œuvre tarifaire reste à suivre.",
     "topics": [
       "planning",
       "grid",
@@ -2462,8 +2470,13 @@
     "sourceIds": [
       "us-curebot12-3",
       "us-curebot12-18",
-      "us-baaja-20261123"
-    ]
+      "us-baaja-20261123",
+      "us-baaja-enrolled-20261203",
+      "us-baaja-signature-20261203",
+      "us-baaja-senate-law-20261203"
+    ],
+    "effectiveFrom": "2026-12-03",
+    "milestone": "La section 2107(a) prévoit une révision de la politique tarifaire de transport et une proposition de règle FERC sous 90 jours, puis une règle finale dans l’année suivant la proposition."
   },
   {
     "id": "us-pjm-emergency-backup-2026",
@@ -2713,11 +2726,12 @@
       "power"
     ],
     "title": "Svenska kraftnät — pause temporaire des décisions pour les consommateurs de 50 MW ou plus",
-    "summary": "Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.",
+    "summary": "Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers. La presse évoque un risque de retard pour Google ; aucun refus individualisé ou nouvelle extension de la pause n’est établi.",
     "sourceIds": [
       "se-svk-grid-pause-20261203",
       "curebot16-20261207-15",
-      "curebot16-20261207-16"
+      "curebot16-20261207-16",
+      "curebot17-20261214-76"
     ],
     "actorIds": [
       "se-svenska-kraftnat"
@@ -2727,6 +2741,59 @@
     "impacts": {
       "operator": "Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.",
       "grid": "Le GRT cherche à coordonner consommation, production, transport et flexibilité ; il poursuit les études de capacité."
+    }
+  },
+  {
+    "id": "fr-accise-efficiency-decree-2026",
+    "scope": "national",
+    "countries": [
+      "FR"
+    ],
+    "date": "2026-12-10",
+    "stage": "published",
+    "topics": [
+      "tax",
+      "environment",
+      "transparency"
+    ],
+    "title": "Décret 2026-1142 — seuils énergétiques et hydriques du tarif réduit d’accise",
+    "summary": "Décret du 9 décembre publié le 10 décembre et entré en vigueur le 11 décembre 2026. Ses critères s’appliquent aux consommations dont l’accise devient exigible à compter du 1er janvier 2027. Pour les salles informatiques de 10 000 m² ou moins, le plafond du ratio électricité totale/électricité IT est de 1,45 en 2027–2029, 1,40 en 2030–2034, puis 1,35 à partir de 2035 ; au-delà de 10 000 m², 1,40 puis 1,20 et 1,20. L’indicateur hydrique plafonne à 0,40 puis 0,35 puis 0,30 L/kWh IT ; il compte l’eau entrante de refroidissement issue du réseau public ou d’un prélèvement naturel. Les mesures sont continues et les ratios annuels arrondis au centième. L’article L. 312-70 vise le tarif réduit pour la fraction excédant 1 GWh annuel, sous conditions cumulatives. Ce décret fixe des conditions fiscales et non des plafonds universels d’exploitation.",
+    "sourceIds": [
+      "fr-accise-decret-1142-2026",
+      "fr-cibs-l312-70-2026",
+      "curebot17-20261214-37"
+    ],
+    "effectiveFrom": "2027-01-01",
+    "milestone": "Premier exercice de consommation concerné à partir du 1er janvier 2027 ; normes de mesure à préciser par arrêté.",
+    "impacts": {
+      "operator": "Le bénéfice du tarif réduit est conditionné à des performances mesurées et à l’ensemble des autres conditions légales ; durcissement progressif.",
+      "grid": "Incitation fiscale à l’efficacité ; aucune restriction directe de puissance de raccordement."
+    }
+  },
+  {
+    "id": "us-hawley-ai-moratorium-bill-2026",
+    "scope": "national",
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-09",
+    "stage": "announced",
+    "topics": [
+      "planning",
+      "grid",
+      "territory",
+      "transparency"
+    ],
+    "title": "S. 5889 — proposition fédérale de moratoire sur les data centers IA",
+    "summary": "Le sénateur fédéral Josh Hawley présente le 9 décembre une proposition de pause d’un an sur la construction ou l’extension des data centers IA à compter d’une éventuelle promulgation. Des exceptions cumulatives sont envisagées : garanties tarifaires pour les ménages et vérification par un auditeur tiers, information et participation locales, transparence des incitations, absence d’accord de confidentialité faisant obstacle à l’examen du projet et indemnisation à 150 % de la valeur de marché en cas d’expropriation concernée. Il ne s’agit pas d’une loi du Missouri ni d’un moratoire applicable ; le texte reste proposé.",
+    "sourceIds": [
+      "us-hawley-moratorium-20261209",
+      "us-hawley-moratorium-bill-2026",
+      "curebot17-20261214-53"
+    ],
+    "impacts": {
+      "operator": "En cas d'adoption, les travaux pourraient être différés sauf respect des conditions d'exception.",
+      "grid": "Projet de protection tarifaire et de couverture des coûts, y compris si le projet est abandonné."
     }
   }
 ]

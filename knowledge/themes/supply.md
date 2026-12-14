@@ -1,6 +1,6 @@
 # Approvisionnement
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -19,17 +19,18 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2025-12-12 | IE | Publication | Nouvelle politique de raccordement de la CRU (`ie-cru-2025`) | [Décision · CRU](<https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/>) (primaire) |
 | 2025 | IE | Annonce officielle | Private Wires — projet d’ouverture encadrée des liaisons privées (`ie-private-wires-bill`) | [Gouvernement irlandais — Private Wires Policy](<https://www.gov.ie/en/department-of-climate-energy-and-the-environment/press-releases/minister-obrien-secures-government-approval-for-new-private-wires-policy-to-unlock-private-sector-investment-in-electricity-infrastructure/>) (primaire) |
 
-## Événements (22)
+## Événements (23)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-10 | FR | Contexte documenté | France — livre blanc du CSF sur le couplage SMR et data centers (`fr-fdc-smr-white-paper-2026`) | [France Datacenter — livre blanc SMR et data centers](<https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/>) (primaire) |
 | 2026-11-24 | ES | Contexte documenté | Espagne — recours de SpainDC contre le décret 1032/2026 (`es-spaindc-rd1032-appeal-2026`) | [SpainDC — annonce du dépôt du recours le 24 novembre](<https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/>) (primaire) |
 | 2026-11-12 | SE — Falun | Contexte documenté | Falun — retour d’expérience EcoDataCenter (`se-falun-ecodatacenter-2026`) | [The Guardian — EcoDataCenter Falun](<https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun>) (analyse) |
 | 2026-10-26 | ES | Contexte documenté | Espagne — révision du projet de décret avant adoption (`es-decree-revision-oct2026`) | [EnergyTag — modélisation du projet de décret](<https://energytag.org/wp-content/uploads/2026/10/20261029-FINAL-Getting-Spain-Data-Center-Decree-Right_-Hourly-Matching-That-Cuts-Emissions-and-Costs-v4-1.pdf>) (primaire) |
 | 2026-10-08 | FI — Jämsä, Kaipola | Projet ou infrastructure | Jämsä — campus IA Sesterce à Kaipola (`fi-jamsa-sesterce-campus-2026`) | [Ville de Jämsä — projet de Kaipola](<https://jamsa.fi/ajankohtaista/tiedotteet/jamsan-kaipolaan-suunnitteilla-10-miljardin-euron-tekoalykampus/>) (primaire) |
 | 2026-09-16 | FR | Contexte documenté | Colocation — choix du fournisseur d’électricité et décompte (`fr-electricity-supplier-colocation-2026`) | [CMS — choix du fournisseur d’électricité en hébergement](<https://cms.law/fr/fra/legal-updates/data-centers-et-electricite>) (analyse) |
 | 2026-08-27 | ES | Contexte documenté | Espagne — seconde consultation sur le décret de durabilité (`es-decree-second-consultation-2026`) | [MITECO — seconde consultation du décret](<https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-851.html>) (primaire) |
-| 2026-07-27 | FR | Contexte documenté | France Datacenter — groupe de travail SMR rapporté (`fr-fdc-smr-working-group-2026`) | [La Lettre — groupe de travail SMR](<https://www.lalettre.fr/fr/politique_lobbying/2026/07/27/france-datacenter-se-place-sur-les-mini-reacteurs-nucleaires-smr,110850712-art>) (analyse) |
+| 2026-07-27 | FR | Contexte documenté | France Datacenter — groupe de travail SMR rapporté (`fr-fdc-smr-working-group-2026`) | [France Datacenter — livre blanc SMR et data centers](<https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/>) (primaire) |
 | 2026-07-09 | CA — Alberta | Projet ou infrastructure | Alberta — accord de fourniture Capital Power / Meta (`ca-capital-power-meta-2026`) | [Capital Power — accord Meta, juillet 2026](<https://www.capitalpower.com/media/media_releases/capital-power-enters-long-term-energy-supply-agreement-with-meta-in-alberta/>) (primaire) |
 | 2026-07-09 | FR | Contexte documenté | Mission GIMELEC / France Datacenter — préfabrication et modularisation (`fr-prefabrication-mission-2026`) | [GIMELEC — mission de préfabrication](<https://gimelec.fr/prefabrication-des-data-centers-une-mission-strategique-confiee-au-gimelec-et-a-france-datacenter/>) (primaire) |
 | 2026-06-23 | IS — Blönduós | Projet ou infrastructure | Accord de fourniture pour l’extension du campus de Blönduós (`is-borealis-ppa-2026`) | [Annonce du contrat · Landsvirkjun](<https://www.landsvirkjun.com/news/borealis-and-landsvirkjun-sign-a-12-mw-power-purchasing-agreement>) (primaire) |

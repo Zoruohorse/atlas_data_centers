@@ -5452,5 +5452,407 @@
     "label": "Journal officiel grec — référence FEK 190/2026",
     "url": "https://search.et.gr/el/fek/?fekId=808529",
     "type": "primary"
+  },
+  {
+    "id": "fr-accise-decret-1142-2026",
+    "label": "JORF — décret 2026-1142 du 9 décembre 2026",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394",
+    "type": "primary"
+  },
+  {
+    "id": "fr-cibs-l312-70-2026",
+    "label": "CIBS — article L. 312-70, version du 1er juillet 2026",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051204903/2026-07-01",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-37",
+    "label": "L’Usine Digitale — nouvelles conditions de l’accise",
+    "url": "https://www.usine-digitale.fr/secteur-public/gouvernement/data-centers-la-france-conditionne-son-avantage-fiscal-a-des-criteres-defficacite-energetique-et-hydrique.NPSUAQIXLBED7OPAV6W3YOYPU4.html",
+    "type": "analysis"
+  },
+  {
+    "id": "us-ercot-batch-zero-audit-20261210",
+    "label": "ERCOT — rapport de vérification Batch Zero, tableau 1",
+    "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "us-ercot-reports-notice-20261210",
+    "label": "ERCOT — publication officielle des deux rapports",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+    "type": "primary"
+  },
+  {
+    "id": "us-ercot-community-impact-20261210",
+    "label": "ERCOT — Data Center State and Community Impact Report 2026",
+    "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-20",
+    "label": "ActuIA — résultats de l’audit",
+    "url": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-27",
+    "label": "Reuters via CNA — résultats de l’audit ERCOT",
+    "url": "https://www.channelnewsasia.com/business/texas-grid-operator-disqualifies-18-data-center-projects-after-review-6709136",
+    "type": "analysis"
+  },
+  {
+    "id": "us-baaja-enrolled-20261203",
+    "label": "GovInfo — H.R. 2347, texte définitif, section 2107",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html",
+    "type": "primary"
+  },
+  {
+    "id": "us-baaja-signature-20261203",
+    "label": "Maison-Blanche — promulgation du 3 décembre 2026",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+    "type": "primary"
+  },
+  {
+    "id": "us-baaja-senate-law-20261203",
+    "label": "Commission sénatoriale — loi promulguée le 3 décembre",
+    "url": "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+    "type": "primary"
+  },
+  {
+    "id": "us-hawley-moratorium-20261209",
+    "label": "Sénateur Josh Hawley — présentation du projet de loi du 9 décembre",
+    "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+    "type": "primary"
+  },
+  {
+    "id": "us-hawley-moratorium-bill-2026",
+    "label": "Texte proposé — Moratorium on AI Data Centers Act",
+    "url": "https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-53",
+    "label": "Engadget — proposition de moratoire fédéral",
+    "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+    "type": "analysis"
+  },
+  {
+    "id": "be-wallonia-farciennes-parliament-2026",
+    "label": "Parlement de Wallonie — réponse sur le recours de Google",
+    "url": "https://www.parlement-wallonie.be/pwpages?iddoc=152121&p=interp-questions-voir",
+    "type": "primary"
+  },
+  {
+    "id": "be-wallonia-plenary-20261202",
+    "label": "Parlement de Wallonie — séance du 2 décembre, arrêt du chantier",
+    "url": "https://nautilus.parlement-wallon.be/Archives/2026_2027/CRA/cra7.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-72",
+    "label": "Ouest-France — suspension des travaux à Farciennes",
+    "url": "https://www.ouest-france.fr/europe/belgique/en-belgique-lopposition-a-la-construction-de-data-centers-finit-par-payer-7a3712f6-f2f0-11f1-8c5a-7c76c7fc2509",
+    "type": "analysis"
+  },
+  {
+    "id": "be-farciennes-lemonde-20261201",
+    "label": "Le Monde — arrêt du chantier ordonné fin novembre",
+    "url": "https://www.lemonde.fr/international/article/2026/12/01/en-belgique-google-contraint-d-arreter-le-chantier-d-un-data-center-construit-malgre-un-refus-de-permis_6817242_3210.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-61",
+    "label": "L’Écho — refus du projet remanié",
+    "url": "https://www.lecho.be/entreprises/tech-science/la-region-wallonne-refuse-le-projet-de-data-center-a-ecaussinnes/10708791.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-70",
+    "label": "RTBF — refus du permis remanié à Écaussinnes",
+    "url": "https://www.rtbf.be/article/ecaussinnes-le-projet-de-data-center-de-google-refuse-par-la-region-wallonne-11827419",
+    "type": "analysis"
+  },
+  {
+    "id": "be-ecaussinnes-spw-statement-20261209",
+    "label": "Télésambre — déclaration du porte-parole du SPW",
+    "url": "https://www.telesambre.be/index.php/info/societe/la-wallonie-demande-google-de-presenter-un-projet-global-pour-ses-centres-de-donnees/84577",
+    "type": "analysis"
+  },
+  {
+    "id": "us-dcc-community-commitments-2026",
+    "label": "Data Center Coalition — six engagements des membres",
+    "url": "https://www.datacentercoalition.org/cpages/commitments",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-68",
+    "label": "DCmag — engagements de la coalition",
+    "url": "https://dcmag.fr/la-coalition-americaine-des-data-centers-sengage-sur-leau-et-lelectricite-sous-conditions/",
+    "type": "analysis"
+  },
+  {
+    "id": "us-dcc-membership-dcd-20261209",
+    "label": "DCD — conditions d’adhésion",
+    "url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-34",
+    "label": "The Guardian — suspension temporaire du campus Monarch",
+    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+    "type": "analysis"
+  },
+  {
+    "id": "us-nscale-monarch-reuters-20261210",
+    "label": "Reuters — suspension temporaire liée au financement",
+    "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-38",
+    "label": "Le Monde Informatique — étude des émissions de NOx",
+    "url": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
+    "type": "analysis"
+  },
+  {
+    "id": "us-mit-carbonmapper-nox-2026",
+    "label": "MIT — étude PNAS, DOI 10.1073/pnas.2629795123",
+    "url": "https://cs3.mit.edu/publication/119034",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-74",
+    "label": "Euronews — étude de mortalité attribuable",
+    "url": "https://fr.euronews.com/2026/12/09/etude-du-mit-la-pollution-liee-aux-centres-de-donnees-a-contribue-a-650-morts-aux-etats-un",
+    "type": "analysis"
+  },
+  {
+    "id": "us-mit-air-quality-health-20261119",
+    "label": "Environmental Research Letters — étude du 19 novembre",
+    "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4/meta",
+    "type": "primary"
+  },
+  {
+    "id": "us-mit-health-news-20261119",
+    "label": "MIT News — présentation de l’étude",
+    "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-3",
+    "label": "Actu Oise — visite annoncée des Écologistes à Rantigny",
+    "url": "https://actu.fr/hauts-de-france/rantigny_60524/projet-de-data-center-conteste-dans-l-oise-marine-tondelier-rejoint-le-combat-des-opposants_65158051.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-11",
+    "label": "Courrier picard — manifestation du 11 décembre",
+    "url": "https://www.courrier-picard.fr/id765952/article/2026-12-11/dans-loise-marine-tondelier-et-leon-ont-marche-contre-le-projet-de-data-center",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-60",
+    "label": "Oise Hebdo — annonce du déplacement",
+    "url": "https://www.oisehebdo.fr/2026/12/09/la-secretaire-nationale-des-ecologistes-marine-tondelier-attendue-a-rantigny-vendredi-pour-sopposer-au-projet-de-data-center/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-4",
+    "label": "Courrier picard — position du préfet de l’Oise",
+    "url": "https://www.courrier-picard.fr/id766339/article/2026-12-13/data-center-de-rantigny-le-projet-repond-pleinement-aux-normes-pour-le-prefet-de",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-12",
+    "label": "L’Agriculteur normand — réunion publique à Cagny",
+    "url": "https://www.agriculteur-normand.com/data-center-cagny-des-reponses-au-compte-goutte",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-24",
+    "label": "ici Normandie — inquiétudes après la réunion publique",
+    "url": "https://www.ici.fr/emissions/ici-matin-info-ici-normandie-calvados-orne/il-y-a-plein-de-zones-d-ombres-apres-une-reunion-publique-des-habitants-toujours-inquiets-du-data-center-de-cagny-2134138",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-42",
+    "label": "ici Normandie — déclarations de Sepia",
+    "url": "https://www.ici.fr/emissions/l-invite-ici-matin-normandie/data-center-a-cagny-on-a-pris-la-decision-de-ne-pas-consommer-d-eau-assure-le-promoteur-du-projet-8707071",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-13",
+    "label": "France 3 — inquiétudes des riverains",
+    "url": "https://france3-regions.franceinfo.fr/normandie/calvados/caen/un-data-center-ca-fait-peur-et-je-veux-qu-on-ne-nous-mente-pas-l-inquietude-des-voisins-d-un-futur-mega-centre-de-donnees-3464663.html",
+    "type": "analysis"
+  },
+  {
+    "id": "fr-cagny-public-meeting-20261210",
+    "label": "Val ès dunes — annonce officielle de la réunion du 10 décembre",
+    "url": "https://www.valesdunes.fr/agenda/parc-technologique-de-frenouville-cagny-reunion-dinformation/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-31",
+    "label": "France 3 — dégradations rapportées à Cagny",
+    "url": "https://france3-regions.franceinfo.fr/normandie/calvados/caen/projet-de-data-center-une-trentaine-de-tags-hostiles-decouverts-dans-une-commune-de-normandie-3464312.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-30",
+    "label": "France 3 — présentation du projet Éclairion",
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/ce-qui-a-ete-depense-doit-trouver-un-autre-chemin-un-supercalculateur-va-voir-le-jour-sur-l-ex-site-d-ynsect-a-poulainville-3464222.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-28",
+    "label": "Courrier picard — présentation du projet de supercalculateur",
+    "url": "https://www.courrier-picard.fr/id765734/article/2026-12-10/le-projet-de-super-calculateur-se-devoile-sur-lancien-site-dynsect-pres-damiens",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-26",
+    "label": "FrenchWeb — intérêt éventuel de Mistral AI",
+    "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932",
+    "type": "analysis"
+  },
+  {
+    "id": "fr-poulainville-prefect-presentation-20261210",
+    "label": "Préfet de la Somme — présentation Éclairion / Banque des Territoires",
+    "url": "https://fr.linkedin.com/posts/rollon-mouchel-blaisot-3b0900159_jai-particip%C3%A9-ce-jeudi-%C3%A0-la-pr%C3%A9sentation-activity-7537538903927324672-Dcxs",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-10",
+    "label": "La Nouvelle République — réunion de concertation du 10 décembre",
+    "url": "https://www.lanouvellerepublique.fr/indre/chateauroux-metropole/on-sent-que-beaucoup-de-choses-sont-cachees-les-dernieres-reponses-sur-le-projet-data-center-google-ne-convainquent-pas-tous-les-indriens-1797016869",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-8",
+    "label": "Ozans dire non — critique des annonces industrielles",
+    "url": "https://blogs.mediapart.fr/collectif-ozans-dire-non/blog/121226/data-center-google-dans-lindre-derriere-les-annonces-quelle-realite-industrielle",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-81",
+    "label": "Jérémie Godet — critique des estimations d’impacts et d’emplois",
+    "url": "https://fr.linkedin.com/posts/j%C3%A9r%C3%A9mie-godet-a68b78178_quand-google-et-gil-averous-calculent-les-activity-7535942511454892033-kzyb",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-29",
+    "label": "L’Alsace — recours annoncé par Bad Bellingen",
+    "url": "https://www.lalsace.fr/economie/2026/12/10/centre-de-donnees-la-commune-allemande-de-bad-bellingen-va-egalement-deposer-un-recours",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-75",
+    "label": "L’Observateur — point presse sur la reconversion d’Hornaing",
+    "url": "https://www.lobservateur.fr/hornaing-le-projet-de-data-center-se-confirme-sur-le-site-de-lancienne-centrale-thermique/",
+    "type": "analysis"
+  },
+  {
+    "id": "fr-fdc-smr-report-20261210",
+    "label": "France Datacenter — livre blanc SMR et data centers",
+    "url": "https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/",
+    "type": "primary"
+  },
+  {
+    "id": "fr-fdc-smr-press-20261210",
+    "label": "France Datacenter — communiqué du 10 décembre",
+    "url": "https://www.francedatacenter.com/ressource/communique-de-presse-rapport-smr-datacenters/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-14",
+    "label": "Data4 — expérimentation AirJoule à Marcoussis",
+    "url": "https://www.data4group.com/rse/lancement-dune-experimentation-a-marcoussis-pour-transformer-la-chaleur-des-data-centers-en-eau/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-80",
+    "label": "FNE — annonce du webinaire régional du 9 décembre",
+    "url": "https://fne.asso.fr/actualites/rencontre-visio-9-decembre-2026-16h-projets-de-data-centers-dans-les-hauts-de-france",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-88",
+    "label": "Reporterre — reportage sur la réunion des collectifs du 5 décembre",
+    "url": "https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-87",
+    "label": "France Datacenter — réponse à l’enquête Data Center Bombs",
+    "url": "https://fr.linkedin.com/posts/francedatacenter_quand-le-sc%C3%A9nario-irr%C3%A9aliste-du-pire-activity-7534587163020296192-8Hbo",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-5",
+    "label": "L’Est Républicain — AMI Parc’Innov et opposition",
+    "url": "https://www.estrepublicain.fr/economie/2026/12/12/a-bure-saudron-un-data-center-ou-un-supercalculateur-est-projete-sur-la-zone-parc-innov-les-anti-cigeo-se-mobilisent-deja",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-44",
+    "label": "Ballainvilliers — lettre du maire de novembre",
+    "url": "https://www.mairie-ballainvilliers.fr/wp-content/uploads/2026/11/Lettre_Maire_n1_3_pages.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot17-20261214-49",
+    "label": "Actu Essonne — débat de proximité",
+    "url": "https://actu.fr/ile-de-france/ballainvilliers_91044/a-quelques-metres-des-habitations-un-projet-de-data-center-fait-debat-dans-cette-commune-de-l-essonne_65157195.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-50",
+    "label": "Action agricole picarde — présentation à la Chambre d’agriculture",
+    "url": "https://www.action-agricole-picarde.com/pourquoi-lai-factory-du-bosquel-interesse-la-profession-agricole",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-32",
+    "label": "La Nouvelle République — projet Tellos et foncier agricole",
+    "url": "https://www.lanouvellerepublique.fr/allier/allier-une-usine-a-ia-dotee-de-supercalculateurs-bientot-construite-sur-des-terrains-agricoles-1796916324",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-83",
+    "label": "ici — chantier Nebius à Béthune",
+    "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/bethune/l-ancien-site-de-bridgestone-accueille-un-data-center-a-bethune-7328220",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-85",
+    "label": "La Voix du Nord — premiers serveurs en test",
+    "url": "https://www.lavoixdunord.fr/1761746/article/2026-12-07/nebius-bethune-demarre-ce-qui-doit-devenir-le-plus-gros-data-center-d-europe",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-77",
+    "label": "La Voix du Nord — caractéristiques du site",
+    "url": "https://www.lavoixdunord.fr/1762082/article/2026-12-08/le-data-center-dedie-l-intelligence-artificielle-de-bethune-en-cinq-adjectifs",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-76",
+    "label": "TechRadar — conséquences possibles de la pause suédoise pour Google",
+    "url": "https://www.techradar.com/pro/security/swedish-power-grid-operator-halts-large-load-connection-decisions-potentially-putting-major-new-google-data-center-at-risk",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-78",
+    "label": "TechPolicy.Press — analyse du projet de rapport CADA",
+    "url": "https://www.techpolicy.press/the-european-parliament-takes-a-step-from-ai-first-toward-people-first/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot17-20261214-64",
+    "label": "Joël Vormus — critique méthodologique de la note Shift",
+    "url": "https://fr.linkedin.com/pulse/data-centers-amp-shift-project-quand-le-biais-de-sinvite-jo%C3%ABl-vormus-bdave",
+    "type": "primary"
   }
 ]

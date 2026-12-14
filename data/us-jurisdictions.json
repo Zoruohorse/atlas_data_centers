@@ -235,6 +235,46 @@
     "us-hyperscale-electricity-emissions-study-2026": {
       "level": "context",
       "states": []
+    },
+    "us-tx-batch-zero-audit-results-2026": {
+      "level": "state",
+      "states": [
+        "TX"
+      ]
+    },
+    "us-tx-ercot-community-impact-report-2026": {
+      "level": "state",
+      "states": [
+        "TX"
+      ]
+    },
+    "us-baaja-signature-2026": {
+      "level": "federal",
+      "states": []
+    },
+    "us-hawley-ai-moratorium-bill-2026": {
+      "level": "federal",
+      "states": []
+    },
+    "us-dcc-community-commitments-2026": {
+      "level": "context",
+      "states": []
+    },
+    "us-wv-nscale-monarch-pause-2026": {
+      "level": "local",
+      "states": [
+        "WV"
+      ]
+    },
+    "us-ms-colossus2-nox-study-2026": {
+      "level": "local",
+      "states": [
+        "MS"
+      ]
+    },
+    "us-mit-grid-air-quality-health-study-2026": {
+      "level": "context",
+      "states": []
     }
   },
   "snapshot": {

@@ -1,6 +1,6 @@
 # Moratoires, urbanisme et autorisations
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-07. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -178,9 +178,9 @@ Sources : [SpainDC — annonce du dépôt du recours le 24 novembre](<https://sp
 - Identifiant : `be-farciennes-greenpeace-stop-request-2026` · 2026-11-23 · BE — Farciennes, Wallonie · Mobilisation
 - Fiche cartographique : [BE](https://zoruohorse.github.io/atlas_data_centers/#BE)
 
-Greenpeace indique avoir demandé à l’administration wallonne l’arrêt des travaux le 23 novembre après l’annulation du permis modificatif en août rapportée par l’association. Elle rapporte un recours de Google le 17 octobre et une audience prévue le 7 janvier 2027. Il s’agit de déclarations d’une partie au dossier ; l’état exact des autorisations et l’issue des recours restent à vérifier auprès de l’autorité.
+Greenpeace indique avoir demandé à l’administration wallonne l’arrêt des travaux le 23 novembre après l’annulation du permis modificatif en août rapportée par l’association. Elle rapporte un recours de Google le 17 octobre et une audience prévue le 7 janvier 2027. Il s’agit de déclarations d’une partie au dossier ; l’état exact des autorisations et l’issue des recours restent à vérifier auprès de l’autorité. L’arrêt des travaux fin novembre est confirmé en séance parlementaire le 2 décembre ; voir be-farciennes-work-stop-2026.
 
-Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.greenpeace.org/belgium/fr/communique-de-presse/82978/google-poursuit-ses-travaux-sans-permis-a-farciennes-greenpeace-lance-une-procedure-durgence/>) (primaire) · [Farciennes : Google poursuit les travaux d'un data center sans permis, dénonce Greenpeace](<https://www.rtbf.be/article/farciennes-google-poursuit-les-travaux-d-un-data-center-sans-permis-denonce-greenpeace-11820807>) (analyse). Autres références : voir `be-farciennes-greenpeace-stop-request-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Greenpeace Belgique — demande d’arrêt des travaux](<https://www.greenpeace.org/belgium/fr/communique-de-presse/82978/google-poursuit-ses-travaux-sans-permis-a-farciennes-greenpeace-lance-une-procedure-durgence/>) (primaire) · [Parlement de Wallonie — réponse sur le recours de Google](<https://www.parlement-wallonie.be/pwpages?iddoc=152121&p=interp-questions-voir>) (primaire) · [Parlement de Wallonie — séance du 2 décembre, arrêt du chantier](<https://nautilus.parlement-wallon.be/Archives/2026_2027/CRA/cra7.pdf>) (primaire). Autres références : voir `be-farciennes-greenpeace-stop-request-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Brebières–Corbehem — enquête publique annoncée pour décembre
 
@@ -207,7 +207,7 @@ Sources : [Loudoun County — accord préliminaire avec Amazon](<https://www.lou
 - Fin renseignée : 2027-06-30
 - Échéance : Réévaluation à l’issue de la pause annoncée au 30 juin 2027 ; éventuelle prolongation à vérifier.
 
-Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers.
+Le gestionnaire suédois annonce le 3 décembre une pause nationale jusqu’au 30 juin 2027 inclus concernant les nouveaux avis préalables, les décisions de raccordement et les modifications substantielles d’offres de raccordement pour les consommateurs individuels d’au moins 50 MW de soutirage, tous secteurs confondus. Les études et avant-projets continuent ; les contrats signés, les capacités déjà réservées et l’ordre de file ne sont en principe pas affectés. Une consommation associée à une nouvelle production locale adéquate peut recevoir une décision si les études du besoin combiné et les conditions de l’appariement sont établies. Svenska kraftnät estime à 2,75 GW les dossiers directement concernés et à 6,9 GW supplémentaires ceux potentiellement concernés, tous usages confondus. Ce n’est ni une interdiction d’implantation ni un arrêt général des raccordements des data centers. La presse évoque un risque de retard pour Google ; aucun refus individualisé ou nouvelle extension de la pause n’est établi.
 
 **Opérateurs :** Les projets atteignant le seuil dont la décision était prévue pendant cette période peuvent subir des délais supplémentaires ; les projets avec capacité déjà réservée ne sont pas assimilés aux nouvelles demandes.
 
@@ -229,9 +229,40 @@ Sources : [Gomet’ — refus de permis annoncé par un élu](<https://gomet.net
 - Identifiant : `fr-ballainvilliers-par03-enquiry-2026` · 2026-11-16 · FR — Ballainvilliers, Essonne · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-L’enquête publique concernant Data Serres (Goodman France) et le raccordement de RTE est ouverte le 16 novembre. Le calendrier initial publié fixe la clôture au 18 décembre 2026. Des résultats de recherche donnent une prolongation possible au 9 janvier 2027, non corroborée par le registre officiel consultable dans les résultats ; la date définitive doit être vérifiée. L’enquête ne vaut pas autorisation.
+L’enquête publique concernant Data Serres (Goodman France) et le raccordement de RTE est ouverte le 16 novembre. Le calendrier initial publié fixe la clôture au 18 décembre 2026. Des résultats de recherche donnent une prolongation possible au 9 janvier 2027, non corroborée par le registre officiel consultable dans les résultats ; la date définitive doit être vérifiée. L’enquête ne vaut pas autorisation. Dans sa lettre de novembre, le maire rappelle que le projet est privé et que la commune exerce un rôle consultatif auprès de l’État. Les préoccupations des riverains sont rapportées ; pas de décision finale ni de date de prolongation confirmée.
 
-Sources : [Registre officiel — projet PAR03 Ballainvilliers](<https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers/>) (primaire) · [Commune de Villiers-sur-Orge — avis d’enquête publique](<https://www.villiers-sur-orge.fr/projet-de-data-center-enquete-publique/>) (primaire) · [Mesinfos — enquête publique Data Serres](<https://mesinfos.fr/91160-ballainvilliers/ballainvilliers-enquete-sur-un-projet-de-construction-d-un-data-center-343854.html>) (analyse). Autres références : voir `fr-ballainvilliers-par03-enquiry-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+Sources : [Registre officiel — projet PAR03 Ballainvilliers](<https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers/>) (primaire) · [Commune de Villiers-sur-Orge — avis d’enquête publique](<https://www.villiers-sur-orge.fr/projet-de-data-center-enquete-publique/>) (primaire) · [Ballainvilliers — lettre du maire de novembre](<https://www.mairie-ballainvilliers.fr/wp-content/uploads/2026/11/Lettre_Maire_n1_3_pages.pdf>) (primaire). Autres références : voir `fr-ballainvilliers-par03-enquiry-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### S. 5889 — proposition fédérale de moratoire sur les data centers IA
+
+- Identifiant : `us-hawley-ai-moratorium-bill-2026` · 2026-12-09 · US · Annonce officielle
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+Le sénateur fédéral Josh Hawley présente le 9 décembre une proposition de pause d’un an sur la construction ou l’extension des data centers IA à compter d’une éventuelle promulgation. Des exceptions cumulatives sont envisagées : garanties tarifaires pour les ménages et vérification par un auditeur tiers, information et participation locales, transparence des incitations, absence d’accord de confidentialité faisant obstacle à l’examen du projet et indemnisation à 150 % de la valeur de marché en cas d’expropriation concernée. Il ne s’agit pas d’une loi du Missouri ni d’un moratoire applicable ; le texte reste proposé.
+
+**Opérateurs :** En cas d'adoption, les travaux pourraient être différés sauf respect des conditions d'exception.
+
+**Réseau :** Projet de protection tarifaire et de couverture des coûts, y compris si le projet est abandonné.
+
+Sources : [Sénateur Josh Hawley — présentation du projet de loi du 9 décembre](<https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/>) (primaire) · [Texte proposé — Moratorium on AI Data Centers Act](<https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf>) (primaire) · [Engadget — proposition de moratoire fédéral](<https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/>) (analyse). Autres références : voir `us-hawley-ai-moratorium-bill-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Farciennes / Aiseau-Presles — arrêt du chantier confirmé au Parlement wallon
+
+- Identifiant : `be-farciennes-work-stop-2026` · 2026-12-02 · BE — Farciennes, Aiseau-Presles et Sambreville · Projet ou infrastructure
+- Fiche cartographique : [BE](https://zoruohorse.github.io/atlas_data_centers/#BE)
+
+La séance du 2 décembre confirme qu’une suspension des travaux a été imposée fin novembre, après le refus du permis modificatif. Le ministre invoque notamment le prélèvement et la qualité des rejets d’eau. La réponse parlementaire confirme que Google a saisi le Conseil d’État le 17 octobre contre le refus de modification. La date du 2 décembre est celle de la confirmation parlementaire, non la date exacte de l’arrêt ; l’issue du contentieux et le périmètre des travaux autorisés par le permis initial restent à suivre.
+
+Sources : [Parlement de Wallonie — réponse sur le recours de Google](<https://www.parlement-wallonie.be/pwpages?iddoc=152121&p=interp-questions-voir>) (primaire) · [Parlement de Wallonie — séance du 2 décembre, arrêt du chantier](<https://nautilus.parlement-wallon.be/Archives/2026_2027/CRA/cra7.pdf>) (primaire) · [Ouest-France — suspension des travaux à Farciennes](<https://www.ouest-france.fr/europe/belgique/en-belgique-lopposition-a-la-construction-de-data-centers-finit-par-payer-7a3712f6-f2f0-11f1-8c5a-7c76c7fc2509>) (analyse). Autres références : voir `be-farciennes-work-stop-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Écaussinnes — refus du permis remanié de Google
+
+- Identifiant : `be-ecaussinnes-google-permit-refusal-2026` · 2026-12-09 · BE — Zoning de Feluy, Écaussinnes / Seneffe · Projet ou infrastructure
+- Fiche cartographique : [BE](https://zoruohorse.github.io/atlas_data_centers/#BE)
+
+Le porte-parole du SPW confirme le refus communiqué aux communes le 8 décembre et à Google le 9 décembre. Le permis de 2024 concernait trois centres totalisant 60 MW ; la modification porte sur un bâtiment de 162 MW et un refroidissement à l’air. L’administration considère la modification substantielle et demande un projet global. Selon la RTBF, aucun partenariat préalable prévu par le cadre wallon pour les projets d’au moins 25 MW n’a été conclu. Ce refus concerne la modification et ne démontre pas l’annulation du permis initial ni un moratoire régional ; l’arrêté original n’a pas été retrouvé.
+
+Sources : [L’Écho — refus du projet remanié](<https://www.lecho.be/entreprises/tech-science/la-region-wallonne-refuse-le-projet-de-data-center-a-ecaussinnes/10708791.html>) (analyse) · [RTBF — refus du permis remanié à Écaussinnes](<https://www.rtbf.be/article/ecaussinnes-le-projet-de-data-center-de-google-refuse-par-la-region-wallonne-11827419>) (analyse) · [Télésambre — déclaration du porte-parole du SPW](<https://www.telesambre.be/index.php/info/societe/la-wallonie-demande-google-de-presenter-un-projet-global-pour-ses-centres-de-donnees/84577>) (analyse). Autres références : voir `be-ecaussinnes-google-permit-refusal-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Qualification de projet d’intérêt national majeur
 
