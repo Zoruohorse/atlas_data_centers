@@ -3,7 +3,7 @@ import {makeTimeline} from './chronology.js';
 import {addOption, button, countryName, element, formatDate, get} from './ui.js';
 import {initialTab, modes, renderDetails} from './views/details.js';
 import {createMap} from './views/map.js';
-import {renderEuropeanFeed} from './views/feed.js';
+import {renderEuropeanFeed} from './views/feed.js?v=20261214-feed1';
 
 function start(atlas) {
   const world=atlas.view==='world';
