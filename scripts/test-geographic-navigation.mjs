@@ -8,7 +8,7 @@ for(const [file,active,worldHref] of [['index.html','europe','./?view=world&amp;
  assert(nav.includes('Périmètre géographique'));
  assert(html.includes('./css/geographic-views.css?v=20261126-3'));
  if(file==='usa.html')assert(html.includes('./css/us-atlas.css?v=20261126-3'));
- else assert(html.includes('./js/app.js?v=20261126-3'));
+ else assert(html.includes('./js/app.js?v=20261214-feed1'));
  const links=[...nav.matchAll(/<a id="view-(europe|world|usa)" href="([^"]+)"([^>]*)>/g)];
  assert.deepEqual(links.map(x=>x[1]),ids);
  assert.deepEqual(links.map(x=>x[2]),['./?ui=20261126-3',worldHref,'./usa.html?ui=20261126-3']);
