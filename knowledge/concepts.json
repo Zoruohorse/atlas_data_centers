@@ -38,7 +38,10 @@
       "us-tx-batch-zero-audit-results-2026",
       "fr-hornaing-gazelenergie-project-2026",
       "fr-poulainville-eclairion-presentation-2026",
-      "us-wv-nscale-monarch-pause-2026"
+      "us-wv-nscale-monarch-pause-2026",
+      "gb-gate2-phase2-reset-2026",
+      "de-enwg-netzpaket-2026",
+      "fr-gas-dc-requests-2026"
     ],
     "guide": "Distinguer la demande de capacité, la réservation, le contrat de raccordement, la mise sous tension et la consommation. Séparer la priorité sectorielle du classement par maturité, le gel temporaire du refus définitif, et l'attribution initiale de la réévaluation de la puissance sous-utilisée.",
     "questions": [
@@ -81,7 +84,11 @@
       "fr-ballainvilliers-par03-enquiry-2026",
       "us-hawley-ai-moratorium-bill-2026",
       "be-farciennes-work-stop-2026",
-      "be-ecaussinnes-google-permit-refusal-2026"
+      "be-ecaussinnes-google-permit-refusal-2026",
+      "gb-gate2-phase2-reset-2026",
+      "fr-plaine-commune-moratorium-2026",
+      "it-lombardy-law34-amendment-2026",
+      "fr-rantigny-environmental-authorisation-2026"
     ],
     "guide": "Ne pas mettre sur le même plan une restriction d'urbanisme, une suspension de permis environnemental, une pause de réservation électrique, une proposition législative et une mobilisation. Comparer le territoire, le seuil, les exceptions et la durée, sans attribuer une règle locale au pays entier.",
     "questions": [
@@ -114,7 +121,9 @@
       "fi-electricity-tax-2026",
       "se-electricity-tax-2023",
       "fr-accise-efficiency-decree-2026",
-      "us-baaja-permitting-2026"
+      "us-baaja-permitting-2026",
+      "us-tax-ai-data-centers-act-2026",
+      "fr-mistral-ulis-gps-financing-2026"
     ],
     "guide": "Distinguer frais de dossier, acompte, garantie remboursable, contribution de raccordement, tarif électrique, fiscalité et engagement volontaire. Les montants exprimés par MW ne sont comparables qu'après vérification de l'assiette, de la devise, du moment et des conditions de restitution.",
     "questions": [
@@ -152,7 +161,9 @@
       "fr-rte-fe2050-dc-scenarios-2026",
       "jp-occto-data-center-demand-2026",
       "fr-fdc-smr-white-paper-2026",
-      "fr-bethune-nebius-initial-tests-2026"
+      "fr-bethune-nebius-initial-tests-2026",
+      "fr-voltalis-nvidia-flex-test-2026",
+      "fr-gas-dc-requests-2026"
     ],
     "guide": "Distinguer couverture annuelle et corrélation horaire, production additionnelle et achat de certificats, production ou stockage associé et obligation d'autonomie. La flexibilité contractuelle, l'effacement et les exigences de tenue aux perturbations répondent à des objectifs différents.",
     "questions": [
@@ -191,7 +202,9 @@
       "fr-accise-efficiency-decree-2026",
       "fr-marcoussis-data4-heat-water-pilot-2026",
       "us-ms-colossus2-nox-study-2026",
-      "us-mit-grid-air-quality-health-study-2026"
+      "us-mit-grid-air-quality-health-study-2026",
+      "it-lombardy-law34-amendment-2026",
+      "it-mimit-national-guidelines-2026"
     ],
     "guide": "Comparer les indicateurs avec leurs unités, seuils et périmètres : PUE, WUE, ERF et puissance informatique ou électrique. Une obligation de déclaration ne constitue pas à elle seule une norme minimale de performance ; un projet de norme ne vaut pas norme applicable.",
     "questions": [
@@ -235,7 +248,10 @@
       "fr-de-bad-bellingen-recourse-announcement-2026",
       "us-dcc-community-commitments-2026",
       "fr-fdc-datacenterbombs-response-2026",
-      "fr-cagny-sepia-public-meeting-2026"
+      "fr-cagny-sepia-public-meeting-2026",
+      "fr-petit-landau-appeals-2026",
+      "fr-ozans-judicial-referral-2026",
+      "fr-philippe-ai-acceleration-zones-2026"
     ],
     "relations": true,
     "guide": "Distinguer projet, contestation, recours, décision administrative et mobilisation annoncée. Une source de campagne prouve une revendication, pas sa représentativité. Une similitude de règles ne prouve ni coordination, ni transfert, ni ingérence ; distinguer souveraineté numérique et sécurité électrique.",

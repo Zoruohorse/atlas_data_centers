@@ -1,6 +1,6 @@
 # Moratoires, urbanisme et autorisations
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -263,6 +263,57 @@ Sources : [Parlement de Wallonie — réponse sur le recours de Google](<https:/
 Le porte-parole du SPW confirme le refus communiqué aux communes le 8 décembre et à Google le 9 décembre. Le permis de 2024 concernait trois centres totalisant 60 MW ; la modification porte sur un bâtiment de 162 MW et un refroidissement à l’air. L’administration considère la modification substantielle et demande un projet global. Selon la RTBF, aucun partenariat préalable prévu par le cadre wallon pour les projets d’au moins 25 MW n’a été conclu. Ce refus concerne la modification et ne démontre pas l’annulation du permis initial ni un moratoire régional ; l’arrêté original n’a pas été retrouvé.
 
 Sources : [L’Écho — refus du projet remanié](<https://www.lecho.be/entreprises/tech-science/la-region-wallonne-refuse-le-projet-de-data-center-a-ecaussinnes/10708791.html>) (analyse) · [RTBF — refus du permis remanié à Écaussinnes](<https://www.rtbf.be/article/ecaussinnes-le-projet-de-data-center-de-google-refuse-par-la-region-wallonne-11827419>) (analyse) · [Télésambre — déclaration du porte-parole du SPW](<https://www.telesambre.be/index.php/info/societe/la-wallonie-demande-google-de-presenter-un-projet-global-pour-ses-centres-de-donnees/84577>) (analyse). Autres références : voir `be-ecaussinnes-google-permit-refusal-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Grande-Bretagne — arrêt des offres Gate 2 Phase 2
+
+- Identifiant : `gb-gate2-phase2-reset-2026` · 2026-12-18 · GB · Mesure temporaire
+- Fiche cartographique : [GB](https://zoruohorse.github.io/atlas_data_centers/#GB)
+- Date d'effet renseignée : 2026-12-18
+- Échéance : Calendrier de réforme annoncé pour début 2027, sans jour confirmé.
+
+Le DESNZ demande l’arrêt immédiat de la préparation et de l’émission des offres Phase 2 (projets de consommation, production et stockage ayant franchi Gate 2, généralement après 2030). NESO confirme qu’aucune offre Phase 2 ne sera émise pendant la réforme. Les offres Phase 1 restent inchangées, y compris celles dont la date de raccordement dépasse 2030. Le périmètre est la Grande-Bretagne, non l’Irlande du Nord. Le gouvernement souhaite revoir le tri selon les besoins du système et les priorités stratégiques ; il envisage d’utiliser les pouvoirs du Planning and Infrastructure Act 2025 après consultation. Aucun calendrier de reprise ni nouvelle fenêtre de candidature confirmé. Ce n’est ni un moratoire de construction ni une interdiction ciblant exclusivement les data centers.
+
+**Opérateurs :** Incertitude pour les projets Phase 2 ; distinguer les offres Phase 1 intactes.
+
+**Réseau :** Réexamen du pipeline de long terme et coordination avec Ofgem sur les questions de licences.
+
+Sources : [Document · gov.uk · Open letter on Connections Reform Gate 2 Phase 2 reset](<https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset>) (primaire) · [Document · neso.energy · Connections reform timeline](<https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline>) (primaire). Autres références : voir `gb-gate2-phase2-reset-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Plaine Commune — vote d’un moratoire sur les nouvelles implantations
+
+- Identifiant : `fr-plaine-commune-moratorium-2026` · 2026-12-15 · FR — EPT Plaine Commune, Seine-Saint-Denis · Adoption
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le conseil de territoire vote à l’unanimité le 15 décembre la délibération CT-26/4962, publiée au registre le 16. L’EPT déclare vouloir suspendre les nouvelles implantations puis encadrer les projets par les outils d’urbanisme ; il indique 17 centres sur 44 ha de foncier, dont 12 ha d’emprise bâtie. Motifs avancés : foncier, énergie, eau, chaleur urbaine, retombées locales et souveraineté. Le vote est établi, mais le dispositif juridique permettant de refuser des autorisations, les exceptions, la durée et les effets sur les dossiers engagés ne sont pas établis par le registre et le communiqué accessibles. Ne pas l’interpréter comme un refus automatique de tout permis ni une suspension électrique.
+
+**Opérateurs :** Vérifier la délibération intégrale et les éventuelles modifications du PLUi avant de conclure sur un dossier individuel.
+
+**Réseau :** Aucun arrêt général de raccordements électriques établi.
+
+Sources : [Document · plainecommune.fr · C'est voté : Plaine Commune dit stop aux data centers](<https://plainecommune.fr/vie-du-territoire/actualites/detail/actualites/data-centers-plaine-commune-dit-stop?cat=233&cat2=&cat3=&cHash=63a4988725583eb7ff5eb9a1f0433576>) (primaire) · [Plaine Commune · registre du conseil du 15 décembre, CT-26/4962](<https://webdelib.plainecommune.fr/webdelibplus/jsp/seance_agenda.jsp?assembly=Conseil+de+Territoire&date=15-12-2026&role=usager&type=apres>) (primaire) · [Presse / analyse · laclepublique.fr · Avec 17 centres de données sur son territoire, Plaine Commune vote une pause](<https://laclepublique.fr/seine-saint-denis/articles/2026/2026-12-16-plaine-commune-moratoire-data-centers/>) (analyse). Autres références : voir `fr-plaine-commune-moratorium-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Lombardie — loi régionale 34/2026 modifiant le cadre des data centers
+
+- Identifiant : `it-lombardy-law34-amendment-2026` · 2026-12-16 · IT — Lombardie · Application
+- Fiche cartographique : [IT](https://zoruohorse.github.io/atlas_data_centers/#IT)
+- Date d'effet renseignée : 2026-12-17
+
+La loi régionale n°34 du 14 décembre, art. 9, modifie la loi 11/2026 ; publication au BURL n°51 du 16 décembre et entrée en vigueur le 17 selon les analyses concordantes. Parmi les évolutions rapportées : au moins 60 % des besoins annuels en électricité des sites nouveaux et extensions couverts par des renouvelables (autoconsommation, accords d’achat ou garanties d’origine, contrôle annuel), restriction des systèmes consommant de l’eau avec exceptions dont circuits fermés avec appoint, solution de connexion à des postes existants autorisés ou en projet, majorations du coût de construction de 300 % sur certains terrains agricoles et de 500 % en zones régionales protégées. Les exemptions transitoires dépendent notamment des décisions environnementales déjà obtenues au 17 décembre ; vérifier chaque disposition. Le registre régional confirme la loi ; le lien vers le texte officiel intégral est inaccessible à l’ouverture. Les détails proviennent d’analyses concordantes qui citent l’article 9 ; pas de prohibition générale des terres agricoles ni exigence d’additionnalité déduite.
+
+**Opérateurs :** Vérifier la situation environnementale du projet, le foncier, le refroidissement, la preuve de couverture renouvelable et les conditions du raccordement.
+
+**Réseau :** Solution de connexion à un poste existant, autorisé ou en projet selon les analyses ; vérifier exceptions et pièces avant application.
+
+Sources : [Conseil régional de Lombardie · loi régionale 34 du 14 décembre 2026, art. 9 (référence)](<https://normelombardia.consiglio.regione.lombardia.it/normelombardia/accessibile/main.aspx?iddoc=lr002026121400034&view=showdoc>) (primaire) · [Conseil régional de Lombardie · registre des lois régionales](<https://www.consiglio.regione.lombardia.it/wps/portal/crl/home/leggi-e-banche>) (primaire) · [ANCE Lombardia · analyse du 17 décembre](<https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/>) (analyse). Autres références : voir `it-lombardy-law34-amendment-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Rantigny — arrêté d’autorisation environnementale
+
+- Identifiant : `fr-rantigny-environmental-authorisation-2026` · 2026-12-14 · FR — Rantigny, Oise · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le préfet de l’Oise signe le 14 décembre l’arrêté autorisant sous prescriptions la société Rantigny Data Center à exploiter le futur centre. Publication au recueil du 16 décembre. Il fait suite à l’enquête publique et à l’avis CODERST du 19 novembre. La presse rapporte 300 MW de raccordement envisagés ; ne pas confondre avec la puissance IT. L’intercommunalité envisage des travaux au S2 2027 sous réserve des autorisations d’urbanisme et du raccordement. Aucun client final, chantier engagé ou effet suspensif d’un recours n’est établi.
+
+Sources : [Préfecture de l’Oise · recueil spécial du 16 décembre, arrêté du 14 décembre](<https://www.oise.gouv.fr/system/files/2026-12/20261216_RAA_sp%C3%A9cial.pdf>) (primaire) · [Presse / analyse · picardieweb.com · Rantigny : le data center autorisé, des travaux envisagés au second semestre 2027](<https://www.picardieweb.com/rantigny-data-center-autorisation-calendrier-travaux/>) (analyse) · [Presse / analyse · clubic.com · Le préfet de l'Oise autorise le data center de 300 MW de Rantigny](<https://www.clubic.com/actualite-644818-prefet-oise-autorise-data-center-rantigny-300-mw.html>) (analyse). Autres références : voir `fr-rantigny-environmental-authorisation-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Qualification de projet d’intérêt national majeur
 

@@ -660,7 +660,7 @@
     ],
     "stage": "announced",
     "title": "RTE annonce une refonte de la file de raccordement",
-    "summary": "RTE a annoncé une évolution vers une priorité fondée sur la maturité des projets (« premier prêt, premier servi »). L’annonce s’inscrit dans la réponse à l’afflux de demandes industrielles, dont celles des data centers. En octobre, RTE précise les engagements de maturité et de montée en charge envisagés ainsi que les modalités d’accès sans limitation en contrepartie d’engagements. La surréservation francilienne fait l’objet d’une entrée territoriale distincte. Lors de la présentation Intermines du 9 octobre, les échanges évoquent des jalons de maturité, dont l’obtention du permis de construire, et une réforme à proposer au régulateur. Ces modalités discutées ne sont pas présentées comme une décision acquise. Les rencontres du 30 janvier avaient déjà ouvert la réflexion. Selon l’audition de la présidente de RTE rapportée par L’Usine Nouvelle, la priorisation par nature de projet nécessite une modification législative ; la réforme fondée sur la maturité relève d’un autre mécanisme et nécessite les décisions appropriées du régulateur. Les chiffres de file et de puissance réservée ne sont pas interchangeables.",
+    "summary": "RTE a annoncé une évolution vers une priorité fondée sur la maturité des projets (« premier prêt, premier servi »). L’annonce s’inscrit dans la réponse à l’afflux de demandes industrielles, dont celles des data centers. En octobre, RTE précise les engagements de maturité et de montée en charge envisagés ainsi que les modalités d’accès sans limitation en contrepartie d’engagements. La surréservation francilienne fait l’objet d’une entrée territoriale distincte. Lors de la présentation Intermines du 9 octobre, les échanges évoquent des jalons de maturité, dont l’obtention du permis de construire, et une réforme à proposer au régulateur. Ces modalités discutées ne sont pas présentées comme une décision acquise. Les rencontres du 30 janvier avaient déjà ouvert la réflexion. Selon l’audition de la présidente de RTE rapportée par L’Usine Nouvelle, la priorisation par nature de projet nécessite une modification législative ; la réforme fondée sur la maturité relève d’un autre mécanisme et nécessite les décisions appropriées du régulateur. Les chiffres de file et de puissance réservée ne sont pas interchangeables. Fin décembre, L’Usine Nouvelle rapporte une mise en œuvre du principe de maturité en 2027 et un objectif RTE de raccordement de 0,8 à 1 GW de projets en 2027 via les nouveaux dispositifs. Calendrier rapporté, pas de décision CRE finale retrouvée.",
     "sourceIds": [
       "rte-france-com-068f59e6",
       "arec-idf-fr-6c8fc542",
@@ -680,7 +680,8 @@
       "dc-europe-20261125-100",
       "fr-dge-20260130-meeting",
       "feb-20261125-29",
-      "us-curebot12-6"
+      "us-curebot12-6",
+      "curebot18-20261228-2"
     ],
     "actorIds": [
       "fr-rte"
@@ -1115,13 +1116,14 @@
     ],
     "stage": "consultation",
     "title": "Consultation européenne sur les normes minimales de performance",
-    "summary": "La Commission consulte sur des normes minimales de performance pour les centres de données. La consultation alimente les travaux préparatoires d’une proposition législative annoncée pour le deuxième trimestre 2027.",
+    "summary": "La Commission consulte sur des normes minimales de performance pour les centres de données. La consultation alimente les travaux préparatoires d’une proposition législative annoncée pour le deuxième trimestre 2027. La page actualisée de la Commission confirme que la période de consultation s’est terminée le 14 décembre. Le projet de règles reste en préparation, sans texte adopté identifié.",
     "sourceIds": [
       "energy-ec-europa-eu-e0283f2a",
       "eu-minimum-standards",
-      "curebot15-20261127-9"
+      "curebot15-20261127-9",
+      "eu-ec-dc-performance-consultation-closed-2026"
     ],
-    "milestone": "Clôture de la consultation le 14 décembre 2026.",
+    "milestone": "Consultation terminée le 14 décembre 2026 ; proposition législative envisagée au T2 2027, jour non fixé.",
     "impacts": {
       "operator": "Suivre les métriques et seuils envisagés."
     },
@@ -1340,7 +1342,7 @@
     "date": "2026-10-15",
     "stage": "announced",
     "title": "Île-de-France — surréservation de capacité et réforme de la file",
-    "summary": "La mesure 16 du plan gouvernemental d’électrification annonce au moins 1 GW de capacité supplémentaire pour les projets industriels et numériques franciliens grâce à un mécanisme de surréservation. La définition des paramètres est annoncée dès mi-octobre 2026, avant une éventuelle extension à d’autres régions contraintes.",
+    "summary": "La mesure 16 du plan gouvernemental d’électrification annonce au moins 1 GW de capacité supplémentaire pour les projets industriels et numériques franciliens grâce à un mécanisme de surréservation. La définition des paramètres est annoncée dès mi-octobre 2026, avant une éventuelle extension à d’autres régions contraintes. L’Usine Nouvelle indique fin décembre que le mécanisme francilien vise au moins 1 GW de projets d’électrification, avec traitement distinct des data centers. RTE prévoirait 3 Md€ de renforcement francilien d’ici 2035. Les paramètres opposables et les règles exactes restent à confirmer auprès de RTE/CRE.",
     "topics": [
       "grid",
       "power"
@@ -1351,7 +1353,8 @@
       "curebot2-20261124-21",
       "curebot2-20261124-23",
       "curebot4-20261124-8",
-      "curebot4-20261124-9"
+      "curebot4-20261124-9",
+      "curebot18-20261228-2"
     ],
     "territory": "Île-de-France",
     "actorIds": [
@@ -1431,7 +1434,7 @@
     "date": "2026-02-05",
     "stage": "effective",
     "title": "Reifegradverfahren — sélection des demandes par maturité",
-    "summary": "Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service.",
+    "summary": "Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service. La réforme EnWG publiée en décembre crée un cadre législatif distinct : voir de-enwg-netzpaket-2026. Aucune substitution automatique à la procédure opérationnelle existante n’est déduite.",
     "topics": [
       "grid",
       "power"
@@ -1441,7 +1444,10 @@
       "de-reifegrad-operational-2026",
       "feb-20261125-22",
       "avril-20261125-34",
-      "curebot16-20261207-52"
+      "curebot16-20261207-52",
+      "curebot18-20261228-7",
+      "de-bundesrat-736-26-20261218",
+      "de-bgbl-425-2026"
     ],
     "effectiveFrom": "2026-04-01",
     "actorIds": [
@@ -1543,7 +1549,7 @@
     "date": "2026-06-03",
     "stage": "effective",
     "title": "Lombardie — loi régionale sur l’implantation des centres de données",
-    "summary": "La loi régionale n°11 du 3 juin 2026, publiée le 5 juin et entrée en vigueur le 20 juin, encadre la réalisation, l’extension et le suivi des centres de données. La délibération n°6646 du 3 août précise la gestion des procédures uniques et le transfert des compétences d’autorisation environnementale intégrée (AIA) à la Région dans les cas concernés. Vérifier le partage des compétences avec l’État et les conditions exactes du site.",
+    "summary": "La loi régionale n°11 du 3 juin 2026, publiée le 5 juin et entrée en vigueur le 20 juin, encadre la réalisation, l’extension et le suivi des centres de données. La délibération n°6646 du 3 août précise la gestion des procédures uniques et le transfert des compétences d’autorisation environnementale intégrée (AIA) à la Région dans les cas concernés. Vérifier le partage des compétences avec l’État et les conditions exactes du site. La loi 34/2026 modifie le cadre à compter du 17 décembre selon les sources concordantes : voir it-lombardy-law34-amendment-2026 ; les conditions historiques de juin restent distinctes.",
     "topics": [
       "planning",
       "environment",
@@ -1555,7 +1561,11 @@
       "it-lombardy-pucd-2026",
       "it-lombardy-assolombarda-2026",
       "curebot4-20261124-46",
-      "dc-europe-20261125-20"
+      "dc-europe-20261125-20",
+      "it-lombardy-law34-2026-official",
+      "it-lombardy-law34-2026-list",
+      "it-lombardy-law34-ance-2026",
+      "it-lombardy-law34-mapthefood-2026"
     ],
     "territory": "Lombardie",
     "effectiveFrom": "2026-06-20",
@@ -2794,6 +2804,204 @@
     "impacts": {
       "operator": "En cas d'adoption, les travaux pourraient être différés sauf respect des conditions d'exception.",
       "grid": "Projet de protection tarifaire et de couverture des coûts, y compris si le projet est abandonné."
+    }
+  },
+  {
+    "id": "gb-gate2-phase2-reset-2026",
+    "scope": "national",
+    "countries": [
+      "GB"
+    ],
+    "date": "2026-12-18",
+    "topics": [
+      "grid",
+      "power",
+      "planning"
+    ],
+    "stage": "temporary",
+    "title": "Grande-Bretagne — arrêt des offres Gate 2 Phase 2",
+    "summary": "Le DESNZ demande l’arrêt immédiat de la préparation et de l’émission des offres Phase 2 (projets de consommation, production et stockage ayant franchi Gate 2, généralement après 2030). NESO confirme qu’aucune offre Phase 2 ne sera émise pendant la réforme. Les offres Phase 1 restent inchangées, y compris celles dont la date de raccordement dépasse 2030. Le périmètre est la Grande-Bretagne, non l’Irlande du Nord. Le gouvernement souhaite revoir le tri selon les besoins du système et les priorités stratégiques ; il envisage d’utiliser les pouvoirs du Planning and Infrastructure Act 2025 après consultation. Aucun calendrier de reprise ni nouvelle fenêtre de candidature confirmé. Ce n’est ni un moratoire de construction ni une interdiction ciblant exclusivement les data centers.",
+    "sourceIds": [
+      "curebot18-20261228-6",
+      "curebot18-20261228-5"
+    ],
+    "effectiveFrom": "2026-12-18",
+    "milestone": "Calendrier de réforme annoncé pour début 2027, sans jour confirmé.",
+    "impacts": {
+      "operator": "Incertitude pour les projets Phase 2 ; distinguer les offres Phase 1 intactes.",
+      "grid": "Réexamen du pipeline de long terme et coordination avec Ofgem sur les questions de licences."
+    },
+    "actorIds": [
+      "gb-neso",
+      "gb-ofgem"
+    ]
+  },
+  {
+    "id": "de-enwg-netzpaket-2026",
+    "scope": "national",
+    "countries": [
+      "DE"
+    ],
+    "date": "2026-12-23",
+    "topics": [
+      "grid",
+      "power",
+      "transparency"
+    ],
+    "stage": "published",
+    "title": "Allemagne — réforme EnWG des procédures de raccordement (Netzpaket)",
+    "summary": "Le Bundestag adopte le texte le 10 décembre ; le Bundesrat ne saisit pas le comité de médiation le 18 décembre. Loi du 21 décembre, publication le 23 décembre (BGBl. I n°425). Les nouveaux §§17a–17f prévoient notamment des règles communes de raccordement des GRT à soumettre à la BNetzA au plus tard le 1er avril 2027, des principes de priorisation (dont sécurité du système, efficacité des points de raccordement et projets industriels désignés par État fédéral et Länder), la possibilité de raccordements flexibles sous conditions et la publication cartographique mensuelle des capacités. En distribution, les nouvelles réservations en moyenne tension à partir de 135 kW sont liées à l’avancement du projet, avec possibilité de redevance raisonnable et non discriminatoire. Les dispositions de raccordement sont annoncées applicables au 1er janvier 2027 ; les règles opérationnelles resteront à confirmer par la BNetzA. Le texte voté ne vise pas spécifiquement les seuls centres de données. Le PDF final du BGBl n’a pas pu être ouvert directement ; statut de publication corroboré par le registre et les reproductions du texte.",
+    "sourceIds": [
+      "curebot18-20261228-7",
+      "curebot18-20261228-8",
+      "de-bundesrat-736-26-20261218",
+      "de-bgbl-425-2026",
+      "de-bgbl-425-2026-analysis"
+    ],
+    "effectiveFrom": "2027-01-01",
+    "milestoneDate": "2027-04-01",
+    "milestone": "Dépôt des règles communes des GRT auprès de la BNetzA au plus tard le 1er avril 2027 (§17a).",
+    "impacts": {
+      "operator": "Priorisation, jalons de projet et possibilités de raccordement flexible ; pas de garantie individuelle d’accès.",
+      "grid": "Règles harmonisées soumises au régulateur, cartes mensuelles et règles de libération des capacités."
+    },
+    "actorIds": [
+      "de-transmission-operators"
+    ]
+  },
+  {
+    "id": "fr-plaine-commune-moratorium-2026",
+    "scope": "territorial",
+    "countries": [
+      "FR"
+    ],
+    "date": "2026-12-15",
+    "topics": [
+      "planning",
+      "territory",
+      "environment",
+      "power"
+    ],
+    "stage": "adopted",
+    "title": "Plaine Commune — vote d’un moratoire sur les nouvelles implantations",
+    "summary": "Le conseil de territoire vote à l’unanimité le 15 décembre la délibération CT-26/4962, publiée au registre le 16. L’EPT déclare vouloir suspendre les nouvelles implantations puis encadrer les projets par les outils d’urbanisme ; il indique 17 centres sur 44 ha de foncier, dont 12 ha d’emprise bâtie. Motifs avancés : foncier, énergie, eau, chaleur urbaine, retombées locales et souveraineté. Le vote est établi, mais le dispositif juridique permettant de refuser des autorisations, les exceptions, la durée et les effets sur les dossiers engagés ne sont pas établis par le registre et le communiqué accessibles. Ne pas l’interpréter comme un refus automatique de tout permis ni une suspension électrique.",
+    "sourceIds": [
+      "curebot18-20261228-45",
+      "fr-plaine-commune-ct-26-4962",
+      "curebot18-20261228-26",
+      "curebot18-20261228-38",
+      "curebot18-20261228-43"
+    ],
+    "impacts": {
+      "operator": "Vérifier la délibération intégrale et les éventuelles modifications du PLUi avant de conclure sur un dossier individuel.",
+      "grid": "Aucun arrêt général de raccordements électriques établi."
+    },
+    "territory": "EPT Plaine Commune, Seine-Saint-Denis",
+    "actorIds": [
+      "fr-plaine-commune"
+    ]
+  },
+  {
+    "id": "us-tax-ai-data-centers-act-2026",
+    "scope": "national",
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-15",
+    "topics": [
+      "tax",
+      "power",
+      "transparency"
+    ],
+    "stage": "announced",
+    "title": "Tax AI Data Centers Act — proposition fiscale fédérale S. 5962 / H.R. 11462",
+    "summary": "Propositions introduites au Congrès, non adoptées. Taxe fédérale envisagée sur chaque kWh utilisé par les sites servant au moins partiellement à l’IA : 0,10 USD/kWh si la puissance totale de pointe est de 20 à 500 MW inclus ; 0,20 USD/kWh au-delà de 500 MW. Aucun taux prévu sous 20 MW. Le taux supérieur porte sur toute l’assiette et non la seule tranche excédentaire ; l’autoproduction est visée aussi. Exceptions pour certaines installations exclusivement détenues ou exploitées par universités, centres fédéraux de recherche, administrations ou entités tribales visées. Reporting annuel au Trésor proposé pour les utilities desservant des data centers dès 20 MW de pointe raccordée, au 31 janvier. Application proposée aux exercices ouverts après le 31 décembre 2026, indexation après 2027. Aucun prélèvement en vigueur au titre de ce texte.",
+    "sourceIds": [
+      "curebot18-20261228-31",
+      "us-tax-ai-s5962-2026",
+      "us-tax-ai-hr11462-2026",
+      "curebot18-20261228-34"
+    ],
+    "impacts": {
+      "operator": "Si adopté, exposition dépend de la pointe totale et des kWh consommés, y compris autoproduits.",
+      "grid": "Incitation potentielle à réduire la puissance de pointe ; pas de tarif réseau adopté."
+    }
+  },
+  {
+    "id": "it-mimit-national-guidelines-2026",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "date": "2026-12-22",
+    "topics": [
+      "planning",
+      "environment",
+      "territory",
+      "power"
+    ],
+    "stage": "announced",
+    "title": "Italie — lignes directrices nationales pour les centres de données",
+    "summary": "Le MIMIT transmet à la Conferenza Unificata le projet de lignes directrices nationales relatif à la localisation, la réalisation et la gestion des data centers, après échange avec régions, communes, IDA, MASE et département de transformation numérique. Le document vise des critères communs de localisation et de soutenabilité des projets. La transmission institutionnelle est confirmée, mais ni adoption définitive ni force obligatoire générale ne sont établies. La proposition de délégation S.1821, adoptée à la Chambre le 24 février, est distincte et en examen au Sénat. Le communiqué précise une cartographie non contraignante des sites d’au moins 6 000 m² dans SINFI, la priorité aux zones déjà équipées ou aux friches, ainsi qu’une grille suggérée d’efficacité énergétique et hydrique, chaleur, renouvelables, stockage et compensations. Les collectivités pourraient accorder des incitations selon ces critères.",
+    "sourceIds": [
+      "it-mimit-dc-guidelines-20261222",
+      "it-mimit-dc-guidelines-draft-2026",
+      "it-senate-s1821-2026",
+      "curebot18-20261228-68"
+    ]
+  },
+  {
+    "id": "it-s1821-delegation-data-centers-2026",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "date": "2026-02-24",
+    "topics": [
+      "planning",
+      "environment",
+      "sovereignty"
+    ],
+    "stage": "adopted",
+    "title": "Italie — projet de délégation législative S. 1821",
+    "summary": "La Chambre adopte un texte unifié le 24 février 2026 habilitant le gouvernement à définir un cadre pour les centres de données. Le dossier parlementaire S.1821 indique son examen au Sénat ; aucune adoption définitive établie au 28 décembre. Distinguer ce projet de la loi 49/2026 sur la procédure d’autorisation unique et des lignes directrices MIMIT.",
+    "sourceIds": [
+      "it-senate-s1821-2026",
+      "curebot18-20261228-68"
+    ]
+  },
+  {
+    "id": "it-lombardy-law34-amendment-2026",
+    "scope": "territorial",
+    "countries": [
+      "IT"
+    ],
+    "territory": "Lombardie",
+    "date": "2026-12-16",
+    "stage": "effective",
+    "title": "Lombardie — loi régionale 34/2026 modifiant le cadre des data centers",
+    "topics": [
+      "planning",
+      "environment",
+      "supply",
+      "grid",
+      "territory"
+    ],
+    "summary": "La loi régionale n°34 du 14 décembre, art. 9, modifie la loi 11/2026 ; publication au BURL n°51 du 16 décembre et entrée en vigueur le 17 selon les analyses concordantes. Parmi les évolutions rapportées : au moins 60 % des besoins annuels en électricité des sites nouveaux et extensions couverts par des renouvelables (autoconsommation, accords d’achat ou garanties d’origine, contrôle annuel), restriction des systèmes consommant de l’eau avec exceptions dont circuits fermés avec appoint, solution de connexion à des postes existants autorisés ou en projet, majorations du coût de construction de 300 % sur certains terrains agricoles et de 500 % en zones régionales protégées. Les exemptions transitoires dépendent notamment des décisions environnementales déjà obtenues au 17 décembre ; vérifier chaque disposition. Le registre régional confirme la loi ; le lien vers le texte officiel intégral est inaccessible à l’ouverture. Les détails proviennent d’analyses concordantes qui citent l’article 9 ; pas de prohibition générale des terres agricoles ni exigence d’additionnalité déduite.",
+    "sourceIds": [
+      "it-lombardy-law34-2026-official",
+      "it-lombardy-law34-2026-list",
+      "it-lombardy-law34-ance-2026",
+      "it-lombardy-law34-mapthefood-2026",
+      "curebot18-20261228-68"
+    ],
+    "effectiveFrom": "2026-12-17",
+    "actorIds": [
+      "it-regione-lombardia"
+    ],
+    "impacts": {
+      "operator": "Vérifier la situation environnementale du projet, le foncier, le refroidissement, la preuve de couverture renouvelable et les conditions du raccordement.",
+      "grid": "Solution de connexion à un poste existant, autorisé ou en projet selon les analyses ; vérifier exceptions et pièces avant application."
     }
   }
 ]

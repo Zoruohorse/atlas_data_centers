@@ -1,15 +1,16 @@
 # Approvisionnement
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
 Les documents multithématiques apparaissent dans plusieurs index. Les entrées sont classées par date documentaire ; un état absent signifie une information non renseignée.
 
-## Réglementation (8)
+## Réglementation (9)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-16 | IT — Lombardie | Application | Lombardie — loi régionale 34/2026 modifiant le cadre des data centers (`it-lombardy-law34-amendment-2026`) | [Conseil régional de Lombardie · loi régionale 34 du 14 décembre 2026, art. 9 (référence)](<https://normelombardia.consiglio.regione.lombardia.it/normelombardia/accessibile/main.aspx?iddoc=lr002026121400034&view=showdoc>) (primaire) |
 | 2026-11-21 | ES | Application | Décret royal 1032/2026 (`es-1032-2026`) | [Texte officiel · BOE](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439>) (primaire) |
 | 2026-11-17 | GR | Publication | Loi 5356/2026 — cadre spécifique de raccordement des data centers (`gr-law-5356-2026`) | [Journal officiel grec — loi 5356/2026, 17 novembre](<https://api.et.gr/apiLAW/1/2026/5356/pdf>) (primaire) |
 | 2026-09-15 | BR | Application | REDATA — loi 15.504 du 15 septembre 2026 (`br-redata-law-2026`) | [Loi fédérale 15.504 du 15 septembre](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm>) (primaire) |
@@ -19,10 +20,12 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2025-12-12 | IE | Publication | Nouvelle politique de raccordement de la CRU (`ie-cru-2025`) | [Décision · CRU](<https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/>) (primaire) |
 | 2025 | IE | Annonce officielle | Private Wires — projet d’ouverture encadrée des liaisons privées (`ie-private-wires-bill`) | [Gouvernement irlandais — Private Wires Policy](<https://www.gov.ie/en/department-of-climate-energy-and-the-environment/press-releases/minister-obrien-secures-government-approval-for-new-private-wires-policy-to-unlock-private-sector-investment-in-electricity-infrastructure/>) (primaire) |
 
-## Événements (23)
+## Événements (26)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-22 | FR | Contexte documenté | France — demandes de raccordement gazier des centres de données (`fr-gas-dc-requests-2026`) | [Presse / analyse · lemonde.fr · En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement](<https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html>) (analyse) |
+| 2026-12-15 | FR | Contexte documenté | Voltalis / NVIDIA — essai simulé de flexibilité des AI Factories (`fr-voltalis-nvidia-flex-test-2026`) | [Voltalis / NVIDIA · communiqué du 15 décembre 2026](<https://group.voltalis.com/wp-content/uploads/2026/12/CP-FR-NVIDIA-_-Voltalis-connecte-les-AI-Factories-pour-en-faire-des-actifs-flexibles-15122026.pdf>) (primaire) |
 | 2026-12-10 | FR | Contexte documenté | France — livre blanc du CSF sur le couplage SMR et data centers (`fr-fdc-smr-white-paper-2026`) | [France Datacenter — livre blanc SMR et data centers](<https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/>) (primaire) |
 | 2026-11-24 | ES | Contexte documenté | Espagne — recours de SpainDC contre le décret 1032/2026 (`es-spaindc-rd1032-appeal-2026`) | [SpainDC — annonce du dépôt du recours le 24 novembre](<https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/>) (primaire) |
 | 2026-11-12 | SE — Falun | Contexte documenté | Falun — retour d’expérience EcoDataCenter (`se-falun-ecodatacenter-2026`) | [The Guardian — EcoDataCenter Falun](<https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun>) (analyse) |
@@ -41,6 +44,7 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026 | CA | Contexte documenté | Canada — articulation des investissements IA et du gaz (`ca-federal-gas-dc-debate-2026`) | [Radio-Canada — débouchés du gaz naturel](<https://ici.radio-canada.ca/nouvelle/2296792/ottawa-ia-gaz-centres-donnees>) (analyse) |
 | 2026 | CL — Atacama | Projet ou infrastructure | Atacama — projet solaire et stockage pour un futur campus (`cl-solaer-atacama-2026`) | [DCD — projet énergétique Solaer](<https://www.datacenterdynamics.com/en/news/solaer-commits-to-data-centers-with-a-197-mw-energy-project-in-the-atacama-desert/>) (analyse) |
 | 2026 | IE | Projet ou infrastructure | Près de Dublin — projet de microgrid AVK / Pure Data Centres (`ie-pure-avk-microgrid-2026`) | [Décision · CRU](<https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/>) (primaire) |
+| 2026 | IT — Bari / Brindisi, Pouilles | Projet ou infrastructure | Bari — campus Adriatic DC annoncé (`it-bari-adriatic-dc-campus-2026`) | [Presse / analyse · dcmag.fr · Italie : le pari industriel d’un campus IA de 1GW sous le soleil des Pouilles](<https://dcmag.fr/italie-le-pari-industriel-dun-campus-ia-de-1gw-sous-le-soleil-des-pouilles/>) (analyse) |
 | 2025-12-17 | FR | Contexte documenté | Autorité de la concurrence — accès à l’énergie et frugalité de l’IA (`fr-adlc-ai-energy-2025`) | [Autorité de la concurrence — communiqué du 17 décembre](<https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/lautorite-rend-publique-son-etude-sur-les-enjeux-concurrentiels-lies-limpact>) (primaire) |
 | 2025-11-04 | ES | Contexte documenté | Data4 / TotalEnergies — contrat d’électricité renouvelable (`es-data4-total-ppa-2025`) | [TotalEnergies — contrat du 4 novembre](<https://totalenergies.com/newsroom/espagne-totalenergies-fournira-de-lelectricite-renouvelable-aux/?lang=fra>) (primaire) |
 | 2025-09-04 | FR | Contexte documenté | Data4 / EDF — contrat d’allocation de production nucléaire (`fr-data4-edf-capn-2025`) | [EDF — contrat Data4 du 4 septembre](<https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/data4-signe-un-accord-avec-edf-pour-l-approvisionnement-en-electricite-bas-carbone-de-ses-datacenters-en-france>) (primaire) |

@@ -1,6 +1,6 @@
 # Garanties financières, attribution des coûts et fiscalité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -184,6 +184,28 @@ Sources : [JORF — décret 2026-1142 du 9 décembre 2026](<https://www.legifran
 Le Sénat adopte le texte par 62 voix contre 33 le 19 novembre (AFP du 20). Il combine réforme des autorisations énergétiques et protection tarifaire face aux grandes consommations. Le 23 novembre, le sénateur Whitehouse appelle encore la Chambre à l’adopter. Au 25 novembre la promulgation n’était pas confirmée. La loi H.R. 2347 est promulguée le 3 décembre 2026. La section 2107(b), nouvelle section 229 du Federal Power Act, exclut le report des coûts incrémentaux de fourniture sur les autres clients et prévoit leur recouvrement même en cas de sortie, ainsi que des garanties financières avant les travaux. Les États peuvent différencier les tarifs et les priorités, organiser des appels compétitifs ou conditionner l’accès à de nouvelles capacités de production ou à un service non ferme. Application prospective aux sites raccordés à compter de la promulgation, avec préservation des arrangements antérieurs sous réserve des révisions permises. La section 2107(a) organise le futur cadre FERC de transport ; le seuil général de 20 MW rapporté dans la presse n’apparaît pas dans la définition finale de la section 2107. La mise en œuvre tarifaire reste à suivre.
 
 Sources : [Commission sénatoriale EPW — état au 23 novembre](<https://www.epw.senate.gov/press/dem/whitehouse-urges-swift-house-passage-of-permitting-reform-data-center-accountability-bill/>) (primaire) · [GovInfo — H.R. 2347, texte définitif, section 2107](<https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xhtml/BILLS-119hr2347enr.html>) (primaire) · [Maison-Blanche — promulgation du 3 décembre 2026](<https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/>) (primaire). Autres références : voir `us-baaja-permitting-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Tax AI Data Centers Act — proposition fiscale fédérale S. 5962 / H.R. 11462
+
+- Identifiant : `us-tax-ai-data-centers-act-2026` · 2026-12-15 · US · Annonce officielle
+- Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
+
+Propositions introduites au Congrès, non adoptées. Taxe fédérale envisagée sur chaque kWh utilisé par les sites servant au moins partiellement à l’IA : 0,10 USD/kWh si la puissance totale de pointe est de 20 à 500 MW inclus ; 0,20 USD/kWh au-delà de 500 MW. Aucun taux prévu sous 20 MW. Le taux supérieur porte sur toute l’assiette et non la seule tranche excédentaire ; l’autoproduction est visée aussi. Exceptions pour certaines installations exclusivement détenues ou exploitées par universités, centres fédéraux de recherche, administrations ou entités tribales visées. Reporting annuel au Trésor proposé pour les utilities desservant des data centers dès 20 MW de pointe raccordée, au 31 janvier. Application proposée aux exercices ouverts après le 31 décembre 2026, indexation après 2027. Aucun prélèvement en vigueur au titre de ce texte.
+
+**Opérateurs :** Si adopté, exposition dépend de la pointe totale et des kWh consommés, y compris autoproduits.
+
+**Réseau :** Incitation potentielle à réduire la puissance de pointe ; pas de tarif réseau adopté.
+
+Sources : [Document · schneider.house.gov · SENATORS WARREN, BLUNT ROCHESTER AND SCHNEIDER INTRODUCE BILL TO TAX AI DATA CENTERS](<https://schneider.house.gov/media/press-releases/senators-warren-blunt-rochester-and-schneider-introduce-bill-tax-ai-data>) (primaire) · [GovInfo · S. 5962, texte introduit le 15 décembre](<https://www.govinfo.gov/content/pkg/BILLS-119s5962is/xhtml/BILLS-119s5962is.html>) (primaire) · [GovInfo · H.R. 11462, texte introduit](<https://www.govinfo.gov/content/pkg/BILLS-119hr11462ih/xhtml/BILLS-119hr11462ih.html>) (primaire). Autres références : voir `us-tax-ai-data-centers-act-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Les Ulis — garantie publique pour le financement de Mistral
+
+- Identifiant : `fr-mistral-ulis-gps-financing-2026` · 2026-12-15 · FR — Les Ulis, Essonne · Projet ou infrastructure
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Bpifrance Assurance Export confirme une garantie des projets stratégiques de 114,5 M€ sur 229 M€ de dette bancaire pour une infrastructure de calcul Mistral aux Ulis, première mobilisation du dispositif pour un projet d’IA. Il s’agit d’une garantie de financement à hauteur de 50 % de la dette, pas d’une subvention équivalente, garantie de raccordement ou mise en service.
+
+Sources : [Bpifrance · communiqué du 15 décembre](<https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/?lang=fra>) (primaire) · [Presse / analyse · next.ink · Il s’agit du premier financement dédié au calcul pour l’IA qui bénéficie de la Garantie des Projets Stratégiques](<https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/>) (analyse). Autres références : voir `fr-mistral-ulis-gps-financing-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

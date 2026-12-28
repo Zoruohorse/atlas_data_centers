@@ -215,5 +215,19 @@
     "kind": "mandatory",
     "mechanism": "retail-incremental-cost-financial-assurance",
     "detail": "Section 2107(b) : garanties/contributions raisonnables avant travaux et recouvrement des coûts incrémentaux pour les sites concernés ; dispositions transitoires."
+  },
+  {
+    "criterionId": "grid-reservations",
+    "regulationId": "de-enwg-netzpaket-2026",
+    "kind": "procedure",
+    "mechanism": "progress-linked-reservation",
+    "detail": "§17f : en distribution, réservations en moyenne tension dès 135 kW limitées dans le temps et liées aux jalons ; paramètres à confirmer par BNetzA."
+  },
+  {
+    "criterionId": "maturity",
+    "regulationId": "de-enwg-netzpaket-2026",
+    "kind": "procedure",
+    "mechanism": "priority-criteria",
+    "detail": "§§17a–17b : principes communs de priorisation pour les GRT soumis à confirmation par BNetzA ; critères de réseau et priorités stratégiques, distincts de la procédure Reifegrad."
   }
 ]

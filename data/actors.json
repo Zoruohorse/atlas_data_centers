@@ -1564,5 +1564,105 @@
       "curebot17-20261214-68",
       "us-dcc-membership-dcd-20261209"
     ]
+  },
+  {
+    "id": "gb-neso",
+    "name": "NESO",
+    "type": "Gestionnaire de système électrique",
+    "countries": [
+      "GB"
+    ],
+    "summary": "Pilote la réforme des raccordements en Grande-Bretagne et confirme l’arrêt immédiat des offres Gate 2 Phase 2, en attente de clarification avec Ofgem.",
+    "sourceIds": [
+      "curebot18-20261228-5",
+      "curebot18-20261228-6"
+    ]
+  },
+  {
+    "id": "fr-plaine-commune",
+    "name": "Plaine Commune",
+    "type": "Collectivité territoriale",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Vote un moratoire sur les nouvelles implantations le 15 décembre 2026 ; souhaite maîtriser les effets territoriaux et environnementaux.",
+    "sourceIds": [
+      "curebot18-20261228-45",
+      "fr-plaine-commune-ct-26-4962"
+    ]
+  },
+  {
+    "id": "fr-natran",
+    "name": "NaTran",
+    "type": "Gestionnaire de réseau gazier",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Déclare au Monde une dizaine de sollicitations de data centers en 2025–2026, surtout pour secours ; contrat Béthune distinct de la distribution GRDF.",
+    "sourceIds": [
+      "curebot18-20261228-3",
+      "curebot18-20261228-10"
+    ]
+  },
+  {
+    "id": "fr-grdf",
+    "name": "GRDF",
+    "type": "Gestionnaire de réseau gazier",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Déclare au Monde environ 60 études de faisabilité et cinq contrats de raccordement, sans préciser les usages ni les clients.",
+    "sourceIds": [
+      "curebot18-20261228-3",
+      "curebot18-20261228-10"
+    ]
+  },
+  {
+    "id": "fr-edouard-philippe",
+    "name": "Édouard Philippe",
+    "type": "Responsable politique",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Défend des zones d’accélération de l’IA, des procédures accélérées et un accès préférentiel à l’électricité décarbonée pour acteurs nationaux et européens.",
+    "sourceIds": [
+      "curebot18-20261228-9"
+    ]
+  },
+  {
+    "id": "fr-voltalis",
+    "name": "Voltalis",
+    "type": "Agrégateur de flexibilité",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Annonce une intégration simulée de sa plateforme d’effacement à la plateforme NVIDIA de pilotage du calcul ; pilotes envisagés en 2027.",
+    "sourceIds": [
+      "curebot18-20261228-13"
+    ]
+  },
+  {
+    "id": "fr-alsace-nature",
+    "name": "Alsace Nature",
+    "type": "Association environnementale",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Annonce deux recours à l’encontre du projet Microsoft de Petit-Landau et Hombourg.",
+    "sourceIds": [
+      "fr-alsace-nature-appeals-20261214"
+    ]
+  },
+  {
+    "id": "fr-confederation-paysanne-alsace",
+    "name": "Confédération paysanne Alsace",
+    "type": "Syndicat agricole",
+    "countries": [
+      "FR"
+    ],
+    "summary": "Participe au recours visant l’autorisation environnementale de Petit-Landau.",
+    "sourceIds": [
+      "fr-alsace-nature-appeals-20261214"
+    ]
   }
 ]

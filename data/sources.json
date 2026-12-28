@@ -5854,5 +5854,467 @@
     "label": "Joël Vormus — critique méthodologique de la note Shift",
     "url": "https://fr.linkedin.com/pulse/data-centers-amp-shift-project-quand-le-biais-de-sinvite-jo%C3%ABl-vormus-bdave",
     "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-6",
+    "label": "Document · gov.uk · Open letter on Connections Reform Gate 2 Phase 2 reset",
+    "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-5",
+    "label": "Document · neso.energy · Connections reform timeline",
+    "url": "https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-7",
+    "label": "Bundesrat · Drucksache 736/26 (texte voté par le Bundestag)",
+    "url": "https://dserver.bundestag.de/brd/2026/0736-26.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-8",
+    "label": "Document · bundesregierung.de · Energiepolitik: Planbar, effizient und sicher",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+    "type": "primary"
+  },
+  {
+    "id": "de-bundesrat-736-26-20261218",
+    "label": "Bundesrat · Beschluss 736/26 (18 décembre)",
+    "url": "https://dserver.bundestag.de/brd/2026/0736-26B.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "de-bgbl-425-2026",
+    "label": "Bundesgesetzblatt · I 2026 n°425 (publication référencée)",
+    "url": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
+    "type": "primary"
+  },
+  {
+    "id": "de-bgbl-425-2026-analysis",
+    "label": "Buzer · texte et dates de la loi publiée",
+    "url": "https://www.buzer.de/gesetz/17911/index.htm",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-45",
+    "label": "Document · plainecommune.fr · C'est voté : Plaine Commune dit stop aux data centers",
+    "url": "https://plainecommune.fr/vie-du-territoire/actualites/detail/actualites/data-centers-plaine-commune-dit-stop?cat=233&cat2=&cat3=&cHash=63a4988725583eb7ff5eb9a1f0433576",
+    "type": "primary"
+  },
+  {
+    "id": "fr-plaine-commune-ct-26-4962",
+    "label": "Plaine Commune · registre du conseil du 15 décembre, CT-26/4962",
+    "url": "https://webdelib.plainecommune.fr/webdelibplus/jsp/seance_agenda.jsp?assembly=Conseil+de+Territoire&date=15-12-2026&role=usager&type=apres",
+    "type": "primary"
+  },
+  {
+    "id": "fr-rantigny-prefectural-order-20261214",
+    "label": "Préfecture de l’Oise · recueil spécial du 16 décembre, arrêté du 14 décembre",
+    "url": "https://www.oise.gouv.fr/system/files/2026-12/20261216_RAA_sp%C3%A9cial.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "fr-alsace-nature-appeals-20261214",
+    "label": "Alsace Nature · communiqué du 14 décembre",
+    "url": "https://alsacenature.org/revue-presse/data-center-microsoft-de-petit-landau-alsace-nature-et-la-confederation-paysanne-alsace-saisissent-la-justice/",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-31",
+    "label": "Document · schneider.house.gov · SENATORS WARREN, BLUNT ROCHESTER AND SCHNEIDER INTRODUCE BILL TO TAX AI DATA CENTERS",
+    "url": "https://schneider.house.gov/media/press-releases/senators-warren-blunt-rochester-and-schneider-introduce-bill-tax-ai-data",
+    "type": "primary"
+  },
+  {
+    "id": "us-tax-ai-s5962-2026",
+    "label": "GovInfo · S. 5962, texte introduit le 15 décembre",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5962is/xhtml/BILLS-119s5962is.html",
+    "type": "primary"
+  },
+  {
+    "id": "us-tax-ai-hr11462-2026",
+    "label": "GovInfo · H.R. 11462, texte introduit",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11462ih/xhtml/BILLS-119hr11462ih.html",
+    "type": "primary"
+  },
+  {
+    "id": "fr-bpi-mistral-gps-20261215",
+    "label": "Bpifrance · communiqué du 15 décembre",
+    "url": "https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/?lang=fra",
+    "type": "primary"
+  },
+  {
+    "id": "us-ms-naacp-xai-court-20261030",
+    "label": "Tribunal fédéral du Mississippi · ordonnance reproduite par Earthjustice",
+    "url": "https://earthjustice.org/wp-content/uploads/2026/11/naacp-v.-x.ai-corp.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "us-ms-naacp-xai-earthjustice-20261030",
+    "label": "Earthjustice · communiqué du 30 octobre",
+    "url": "https://earthjustice.org/press/2026/court-denies-xais-motion-to-dismiss-air-pollution-lawsuit-against-elon-musks-company",
+    "type": "primary"
+  },
+  {
+    "id": "it-mimit-dc-guidelines-20261222",
+    "label": "MIMIT · transmission des lignes directrices à la Conferenza Unificata",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/data-center-mimit-invia-le-linee-guida-alla-conferenza-unificata",
+    "type": "primary"
+  },
+  {
+    "id": "it-mimit-dc-guidelines-draft-2026",
+    "label": "MIMIT · proposition adressée aux collectivités",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/data-center-mimit-invia-a-enti-locali-proposta-linee-guida-nazionali",
+    "type": "primary"
+  },
+  {
+    "id": "it-senate-s1821-2026",
+    "label": "Sénat italien · dossier S. 1821",
+    "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59943&tab=datiGenerali",
+    "type": "primary"
+  },
+  {
+    "id": "eu-ec-dc-performance-consultation-closed-2026",
+    "label": "Commission européenne · consultation tenue du 21 septembre au 14 décembre",
+    "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en?etrans=de&prefLang=de",
+    "type": "primary"
+  },
+  {
+    "id": "us-ercot-community-presentation-20261217",
+    "label": "ERCOT · présentation du rapport, 17 décembre",
+    "url": "https://www.ercot.com/files/docs/2026/12/17/20261217_Data_Center_State_and_Community_Impact_Report_presentation.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-26",
+    "label": "Presse / analyse · laclepublique.fr · Avec 17 centres de données sur son territoire, Plaine Commune vote une pause",
+    "url": "https://laclepublique.fr/seine-saint-denis/articles/2026/2026-12-16-plaine-commune-moratoire-data-centers/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-38",
+    "label": "Presse / analyse · vert.eco · Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
+    "url": "https://vert.eco/chaleurs-actuelles/aubervilliers-la-courneuve-saint-denis-huit-communes-de-seine-saint-denis-suspendent-linstallation-de-data-centers/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-43",
+    "label": "Presse / analyse · lopinion.fr · « Une première étape » : l’agglomération de Saint-Denis vote un moratoire sur l’installation de datacenters",
+    "url": "https://www.lopinion.fr/economie/une-premiere-etape-lagglomeration-de-saint-denis-vote-un-moratoire-sur-linstallation-de-datacenters",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-34",
+    "label": "Presse / analyse · les-smartgrids.fr · Data centers : un mégawatt supplémentaire pourrait doubler leur taxation aux États-Unis",
+    "url": "https://les-smartgrids.fr/data-centers-taxe-electricite-seuil-puissance-500-mw/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-68",
+    "label": "Presse / analyse · agendadigitale.eu · Data center, Pastorella: “troppe regole e nessuna regia nazionale”",
+    "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-pastorella-troppe-regole-e-nessuna-regia-nazionale/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-2",
+    "label": "Presse / analyse · usinenouvelle.com · Electricité : comment RTE arbitre entre projets de décarbonation de l’industrie et datacenters en Île-de-France",
+    "url": "https://www.usinenouvelle.com/energie/electricite/electricite-comment-rte-arbitre-entre-projets-de-decarbonation-de-lindustrie-et-datacenters-en-ile-de-france.PXWOT4DK7JKFVOABHTLQQPH7FI.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-3",
+    "label": "Presse / analyse · lemonde.fr · En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-10",
+    "label": "Presse / analyse · les-smartgrids.fr · Data centers : GRDF dit avoir signé cinq contrats de raccordement au gaz en France",
+    "url": "https://les-smartgrids.fr/data-centers-grdf-cinq-contrats-raccordement-gaz-france/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-9",
+    "label": "Document · edouardphilippe.fr · Intelligence artificielle",
+    "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-4",
+    "label": "Presse / analyse · lessentieldeleco.fr · Data centers : le mirage aux emplois",
+    "url": "https://lessentieldeleco.fr/9987-data-centers-qui-va-vraiment-y-travailler/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-14",
+    "label": "Presse / analyse · ici.fr · Centre de données Google à Ozans : une action engagée devant la justice administrative",
+    "url": "https://www.ici.fr/centre-val-de-loire/indre-36/etrechet/centre-de-donnees-google-a-ozans-une-action-engagee-devant-la-justice-administrative-3676374",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-20",
+    "label": "Presse / analyse · lanouvellerepublique.fr · Le combat de David contre Goliath : des habitants se mobilisent contre le projet de data center Google à Étrechet",
+    "url": "https://www.lanouvellerepublique.fr/indre/le-combat-de-david-contre-goliath-des-habitants-se-mobilisent-contre-le-projet-de-data-center-google-a-etrechet-1797535153",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-11",
+    "label": "Presse / analyse · magcentre.fr · Le match Étrechet-Google : fin de première mi-temps à domicile",
+    "url": "https://www.magcentre.fr/384682-le-match-etrechet-google-fin-de-premiere-mi-temps-a-domicile/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-29",
+    "label": "Presse / analyse · picardieweb.com · Rantigny : le data center autorisé, des travaux envisagés au second semestre 2027",
+    "url": "https://www.picardieweb.com/rantigny-data-center-autorisation-calendrier-travaux/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-36",
+    "label": "Presse / analyse · clubic.com · Le préfet de l'Oise autorise le data center de 300 MW de Rantigny",
+    "url": "https://www.clubic.com/actualite-644818-prefet-oise-autorise-data-center-rantigny-300-mw.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-39",
+    "label": "Presse / analyse · lobservateurdebeauvais.fr · Dans l’Oise, le Data-Center contesté par des habitants et des associations a son autorisation environnementale",
+    "url": "https://www.lobservateurdebeauvais.fr/oise-data-center-rantigny-autorisation-prefecture-oise/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-41",
+    "label": "Presse / analyse · courrier-picard.fr · Le préfet de l’Oise donne le feu vert au data center de Rantigny",
+    "url": "https://www.courrier-picard.fr/id767062/article/2026-12-16/le-prefet-de-loise-donne-le-feu-vert-au-data-center-de-rantigny",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-42",
+    "label": "Presse / analyse · france3-regions.franceinfo.fr · Malgré les contestations, la préfecture de l'Oise signe l'arrêté d'autorisation environnemental pour un projet de data center XXL",
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/oise/malgre-les-contestations-la-prefecture-de-l-oise-signe-l-arrete-d-autorisation-environnemental-pour-un-projet-de-data-center-xxl-3467429.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-15",
+    "label": "Presse / analyse · actu.fr · Autorisation d'un projet de data center dans l'Oise : \"Nous avons perdu une bataille, mais pas la guerre\"",
+    "url": "https://actu.fr/hauts-de-france/rantigny_60524/autorisation-d-un-projet-de-data-center-dans-l-oise-nous-avons-perdu-une-bataille-mais-pas-la-guerre_65191133.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-12",
+    "label": "Presse / analyse · france3-regions.franceinfo.fr · Data centers : entre ambitions et interrogations, les Hauts-de-France deviennent un territoire stratégique pour les géants du numérique",
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/data-centers-entre-ambitions-et-interrogations-les-hauts-de-france-deviennent-un-territoire-strategique-pour-les-geants-du-numerique-3467867.html",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-13",
+    "label": "Voltalis / NVIDIA · communiqué du 15 décembre 2026",
+    "url": "https://group.voltalis.com/wp-content/uploads/2026/12/CP-FR-NVIDIA-_-Voltalis-connecte-les-AI-Factories-pour-en-faire-des-actifs-flexibles-15122026.pdf",
+    "type": "primary"
+  },
+  {
+    "id": "curebot18-20261228-54",
+    "label": "Presse / analyse · greenunivers.com · Voltalis et Nvidia s’attaquent à la flexibilité des data centers européens",
+    "url": "https://www.greenunivers.com/2026/12/voltalis-et-nvidia-sattaquent-a-la-flexibilite-des-data-centers-europeens-441783/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-16",
+    "label": "Presse / analyse · ladn.eu · Data center en France : « Il faut une reprise de contrôle »",
+    "url": "https://www.ladn.eu/ladn-transition/data-center-en-france-il-faut-une-reprise-de-controle/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-17",
+    "label": "Presse / analyse · montelnews.com · 10-fold data centre power demand rise “theoretical”",
+    "url": "https://www.montelnews.com/news/10-fold-data-centre-power-demand-rise-theoretical/3530219",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-18",
+    "label": "Presse / analyse · economiematin.fr · Centres de données : jusqu’à 40 TWh d’électricité en 2035, selon RTE",
+    "url": "https://www.economiematin.fr/centres-donnees-electricite-france-rte-2035",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-22",
+    "label": "Presse / analyse · les-smartgrids.fr · L’IA accélère, mais à quel rythme faut-il raccorder les centres de données ?",
+    "url": "https://les-smartgrids.fr/ia-centres-donnees-raccordement-reseau-rte-google/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-61",
+    "label": "Presse / analyse · banquedesterritoires.fr · Data centers : le réseau électrique français peut-il suivre la ruée vers l'IA ?",
+    "url": "https://www.banquedesterritoires.fr/data-centers-le-reseau-electrique-francais-peut-il-suivre-la-ruee-vers-lia",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-19",
+    "label": "Presse / analyse · jhm.fr · Projet de data center : à Bure, la contestation s’organise",
+    "url": "https://jhm.fr/a-bure-la-contestation-autour-du-data-center-sorganise/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-47",
+    "label": "Presse / analyse · reporterre.net · À Bure, après la poubelle nucléaire, un data center !",
+    "url": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-23",
+    "label": "Presse / analyse · reporterre.net · Face aux 82 data centers imposés par Macron, la résistance prend de l’ampleur",
+    "url": "https://reporterre.net/Face-aux-82-data-centers-imposes-par-Macron-la-resistance-prend-de-l-ampleur",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-48",
+    "label": "Presse / analyse · courrier-picard.fr · Les résultats de l’autre concertation préalable sur le data-center du Bosquel étaient au menu des élus communautaires à Poix-de-Picardie",
+    "url": "https://www.courrier-picard.fr/id766966/article/2026-12-16/les-resultats-de-lautre-concertation-prealable-sur-le-data-center-du-bosquel",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-25",
+    "label": "Presse / analyse · fragil.org · Limités foncièrement et énergétiquement, « il n’y aura jamais de gros data center à Nantes »",
+    "url": "https://www.fragil.org/limites-foncierement-et-energetiquement-il-ny-aura-jamais-de-gros-data-center-a-nantes/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-28",
+    "label": "Presse / analyse · global-chance.org · Analyse du projet d’implantation d’un datacenter hyperscale Microsoft à Petit-Landau (Haut-Rhin, France)",
+    "url": "https://global-chance.org/IMG/pdf/analyse-du-projet-datacenter-microsoft-petit-landau_pr-thierry-de-larochelambert2026-3.pdf",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-53",
+    "label": "Presse / analyse · global-chance.org · Projet d’hyper data center de Microsoft à Mulhouse : analyse des impacts",
+    "url": "https://global-chance.org/Projet-d-hyper-data-center-de-Microsoft-a-Mulhouse-analyse-des-impacts",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-60",
+    "label": "Presse / analyse · rue89strasbourg.com · Microsoft à Petit-Landau : deux recours en justice déposés",
+    "url": "https://www.rue89strasbourg.com/data-center-microsoft-petit-landau-deux-recours-en-justice-deposes-413417",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-62",
+    "label": "Presse / analyse · sudouest.fr · « Nous ne laisserons pas décider de l’avenir de notre territoire sans nous battre » : en Alsace, plusieurs recours déposés contre un projet de centre de données Microsoft",
+    "url": "https://www.sudouest.fr/economie/economie-du-numerique/nous-ne-laisserons-pas-decider-de-l-avenir-de-notre-territoire-sans-nous-battre-en-alsace-plusieurs-recours-deposes-contre-un-projet-de-centre-de-donnees-microsoft-31918296.php",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-66",
+    "label": "Presse / analyse · lalsace.fr · Haut-Rhin Centre de données à Petit-Landau : Alsace nature et la Confédération paysanne déposent un recours",
+    "url": "https://www.lalsace.fr/economie/2026/12/14/centre-de-donnees-a-petit-landau-alsace-nature-et-la-confederation-paysanne-deposent-un-recours",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-35",
+    "label": "Presse / analyse · lareleveetlapeste.fr · IA : cette ONG américaine attaque en justice Elon Musk en raison de la pollution de l’air causée par ces data centers",
+    "url": "https://lareleveetlapeste.fr/ia-cette-ong-americaine-attaque-en-justice-elon-musk-en-raison-de-la-pollution-de-lair-causee-par-ces-data-centers/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-63",
+    "label": "Presse / analyse · generation-nt.com · Deux tiers des data centers prévus au Texas n'ont encore aucun client",
+    "url": "https://www.generation-nt.com/actualites/data-centers-texas-aucun-client-2085997",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-67",
+    "label": "Presse / analyse · ft.pressreader.com · Majority of proposed data centres in Texas do not have customers",
+    "url": "https://ft.pressreader.com/article/281801406074182",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-65",
+    "label": "Presse / analyse · lareleveetlapeste.fr · Erin Brockovich lutte contre les data centers : « C’est un problème planétaire. C’est colossal »",
+    "url": "https://lareleveetlapeste.fr/erin-brockovich-lutte-contre-les-data-centers-cest-un-probleme-planetaire-cest-colossal/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-40",
+    "label": "Presse / analyse · lest-eclair.fr · « C’est l’industrie de demain » : Cédric Guyot en dit plus sur le projet de data center de PanaFrance à l’est de Romilly-sur-Seine",
+    "url": "https://www.lest-eclair.fr/id847012/article/2026-12-16/cest-lindustrie-de-demain-cedric-guyot-en-dit-plus-sur-le-projet-de-data-center",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-52",
+    "label": "Presse / analyse · lest-eclair.fr · Data center à l’est de Romilly-sur-Seine : la vente du terrain à PanaFrance signée ce mardi",
+    "url": "https://www.lest-eclair.fr/id846838/article/2026-12-15/data-center-lest-de-romilly-sur-seine-la-vente-du-terrain-panafrance-signee-ce",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-51",
+    "label": "Presse / analyse · tendanceouest.com · Près de Caen. Installation d'un futur data center : les riverains expriment leurs inquiétudes",
+    "url": "https://www.tendanceouest.com/actualite-444983-pres-de-caen-installation-d-un-futur-data-center-les-riverains-expriment-leurs-inquietudes",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-55",
+    "label": "Presse / analyse · next.ink · Il s’agit du premier financement dédié au calcul pour l’IA qui bénéficie de la Garantie des Projets Stratégiques",
+    "url": "https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-56",
+    "label": "Presse / analyse · presseagence.fr · NOZAY : Data centers – Les maires face aux limites du…",
+    "url": "https://presseagence.fr/nozay-data-centers-les-maires-face-aux-limites-du-permis-de-construire/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-58",
+    "label": "Presse / analyse · next.ink · La grève des techniciens s’étend à trois datacenters chez OVHcloud",
+    "url": "https://next.ink/274031/la-greve-des-techniciens-setend-a-trois-datacenters-chez-ovhcloud/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-59",
+    "label": "Presse / analyse · dcmag.fr · Eclairion va construire un data enter IA de 700 MW sur le site Ÿnsect à Poulainville",
+    "url": "https://dcmag.fr/eclairion-va-construire-un-data-enter-ia-de-700-mw-sur-le-site-ynsect-a-poulainville/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-64",
+    "label": "Presse / analyse · leprogres.fr · Ain Le Collectif Citoy’Ain marche contre l’installation d’un data center à Blyes",
+    "url": "https://www.leprogres.fr/economie/2026/12/14/le-collectif-citoy-ain-marche-contre-l-installation-d-un-data-center-a-blyes",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-70",
+    "label": "Presse / analyse · dcmag.fr · Italie : le pari industriel d’un campus IA de 1GW sous le soleil des Pouilles",
+    "url": "https://dcmag.fr/italie-le-pari-industriel-dun-campus-ia-de-1gw-sous-le-soleil-des-pouilles/",
+    "type": "analysis"
+  },
+  {
+    "id": "curebot18-20261228-71",
+    "label": "Presse / analyse · ici.fr · Stockage de données et intelligence artificielle : une usine IA à 6 milliards d'euros en projet dans l'Allier",
+    "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-pays-d-auvergne/le-projet-d-une-immense-plateforme-numerique-dans-l-allier-une-ia-factory-3694355",
+    "type": "analysis"
+  },
+  {
+    "id": "it-lombardy-law34-2026-official",
+    "label": "Conseil régional de Lombardie · loi régionale 34 du 14 décembre 2026, art. 9 (référence)",
+    "url": "https://normelombardia.consiglio.regione.lombardia.it/normelombardia/accessibile/main.aspx?iddoc=lr002026121400034&view=showdoc",
+    "type": "primary"
+  },
+  {
+    "id": "it-lombardy-law34-2026-list",
+    "label": "Conseil régional de Lombardie · registre des lois régionales",
+    "url": "https://www.consiglio.regione.lombardia.it/wps/portal/crl/home/leggi-e-banche",
+    "type": "primary"
+  },
+  {
+    "id": "it-lombardy-law34-ance-2026",
+    "label": "ANCE Lombardia · analyse du 17 décembre",
+    "url": "https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/",
+    "type": "analysis"
+  },
+  {
+    "id": "it-lombardy-law34-mapthefood-2026",
+    "label": "MapTheFood · analyse de l’article 9 et dispositions transitoires",
+    "url": "https://mapthefood.org/dossier/data-center-lombardia-suolo-agricolo/",
+    "type": "analysis"
   }
 ]

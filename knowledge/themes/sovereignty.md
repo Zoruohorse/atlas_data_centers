@@ -1,12 +1,12 @@
 # Souveraineté
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
 Les documents multithématiques apparaissent dans plusieurs index. Les entrées sont classées par date documentaire ; un état absent signifie une information non renseignée.
 
-## Réglementation (11)
+## Réglementation (12)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026-11-02 | RU | Application | Décret n°802 — réserve de capacité numérique (`ru-decree-reserve-802-2026`) | [Garant — texte du décret présidentiel n°802 publié le 2 novembre](<https://base.garant.ru/415210945/>) (primaire) |
 | 2026-10-28 | GB | Annonce officielle | Data Centre Covenant — soutien conditionnel aux projets stratégiques (`gb-data-centre-covenant-2026`) | [GOV.UK — Data Centre Covenant, 28 octobre](<https://www.gov.uk/government/publications/data-centre-covenant/the-data-centre-covenant>) (primaire) |
 | 2026-09-15 | BR | Application | REDATA — loi 15.504 du 15 septembre 2026 (`br-redata-law-2026`) | [Loi fédérale 15.504 du 15 septembre](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm>) (primaire) |
+| 2026-02-24 | IT | Adoption | Italie — projet de délégation législative S. 1821 (`it-s1821-delegation-data-centers-2026`) | [Sénat italien · dossier S. 1821](<https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59943&tab=datiGenerali>) (primaire) |
 | 2025-10-17 | TR | Publication | Appel à investissements HIT pour les centres de données (`tr-hit-data-centre-2025`) | [Présentation du dispositif · EÜAŞ](<https://www.euas.gov.tr/haberler/tesab-veri-merkezleri-raporu-turkiye-icin-veri-merkezi-ussu-olma-firsati>) (primaire) |
 | 2025-09-17 | BR | Texte abrogé | REDATA — mesure provisoire 1.318/2025 expirée (`br-redata-mp-2025`) | [Brésil — MP 1318/2025](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1318.htm>) (primaire) |
 | 2025-07-23 | RU | Publication | Cadre fédéral pour un registre des centres de données (`ru-data-centre-registry-2025`) | [Loi fédérale 244‑FZ · Garant](<https://base.garant.ru/412378214/>) (primaire) |
@@ -22,10 +23,11 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2025 | NO | Publication | Enregistrement des exploitants auprès de Nkom (`no-nkom-registration-2025`) | [Démarche d’enregistrement · Nkom](<https://nkom.no/datasenter/registreringsplikt>) (primaire) |
 | 2025 | UA | Annonce officielle | Projet de loi sur le cloud et les services de centres de données (`ua-cloud-data-centres-bill`) | [Dossier du projet de loi · Gouvernement ukrainien](<https://www.kmu.gov.ua/bills/proyekt-zakonu-pro-vnesennia-zmin-do-deiakykh-zakoniv-ukrayiny-shchodo-nadannia-khmarnykh-posluh-ta-posluh-tsentru-obrobky-danykh>) (primaire) |
 
-## Événements (45)
+## Événements (48)
 
 | Date | Périmètre | Stade enregistré | Document | Référence source |
 |---|---|---|---|---|
+| 2026-12-15 | FR — Les Ulis, Essonne | Projet ou infrastructure | Les Ulis — garantie publique pour le financement de Mistral (`fr-mistral-ulis-gps-financing-2026`) | [Bpifrance · communiqué du 15 décembre](<https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/?lang=fra>) (primaire) |
 | 2026-12-10 | FR | Contexte documenté | France — livre blanc du CSF sur le couplage SMR et data centers (`fr-fdc-smr-white-paper-2026`) | [France Datacenter — livre blanc SMR et data centers](<https://www.francedatacenter.com/ressource/rapport-smr-et-datacenters-une-opportunite-pour-lapprovisionnement-electrique-des-centres-de-donnees/>) (primaire) |
 | 2026-11-13 | FR, IE | Contexte documenté | Réunion informelle de Dublin sur l’IA (`eu-dublin-ai-2026`) | [Next — réunion de Dublin et positions françaises](<https://next.ink/267792/emmanuel-macron-revient-sur-sa-semaine-tres-chargee-sur-lia/>) (analyse) |
 | 2026-11-11 | FR | Contexte documenté | Eclairion — autorisation européenne du contrôle conjoint (`fr-eclairion-merger-2026`) | [Commission européenne — décision M.12581 du 11 novembre](<https://op.europa.eu/fr/publication-detail/-/publication/76508ca2-de7b-11f1-ba80-01aa75ed71a1/language-fr>) (primaire) |
@@ -60,6 +62,8 @@ Les documents multithématiques apparaissent dans plusieurs index. Les entrées 
 | 2026-01-26 | NL — Amsterdam | Contexte documenté | Amsterdam — débat sur la qualification du campus Pure DC (`nl-amsterdam-permit-debate-2026`) | [Décret et exposé des motifs · Staatsblad](<https://zoek.officielebekendmakingen.nl/stb-2023-492.html>) (primaire) |
 | 2026-01-21 | FR | Contexte documenté | Assemblée nationale — colloque Data for Good sur les infrastructures IA (`fr-an-dataforgood-colloquium-20260121`) | [Data for Good — annonce du colloque](<https://fr.linkedin.com/posts/dataforgood_colloque-assembl%C3%A9e-nationale-activity-7417158581138907136-scL5>) (primaire) |
 | 2026-01-06 | FR | Contexte documenté | ADEME — cinq scénarios de consommation des centres de données à 2060 (`fr-ademe-dc-scenarios-2060`) | [ADEME — communiqué du 6 janvier](<https://www.ademe.fr/presse/communique-national/centres-de-donnees-numeriques-perspectives-devolution-de-leurs-consommations/>) (primaire) |
+| 2026 | FR — Marseille | Mobilisation | Marseille — Mirabelle Lamoureux appelle à un moratoire ciblé (`fr-marseille-lamoureux-moratorium-call-2026`) | [Presse / analyse · ladn.eu · Data center en France : « Il faut une reprise de contrôle »](<https://www.ladn.eu/ladn-transition/data-center-en-france-il-faut-une-reprise-de-controle/>) (analyse) |
+| 2026 | FR | Contexte documenté | Édouard Philippe — propositions de zones d’accélération de l’IA (`fr-philippe-ai-acceleration-zones-2026`) | [Document · edouardphilippe.fr · Intelligence artificielle](<https://www.edouardphilippe.fr/programme/intelligence-artificielle>) (primaire) |
 | 2026 | FR | Contexte documenté | Loi de simplification — interpellation de douze associations (`fr-pinm-association-opposition-2026`) | [Next — lettre des douze associations](<https://next.ink/233568/datacenters-12-associations-alertent-sur-la-loi-de-simplification-et-la-souverainete/>) (analyse) |
 | 2026 | FR | Contexte documenté | François Ruffin — débat sur les infrastructures numériques (`fr-ruffin-digital-2026`) | [François Ruffin — texte programmatique](<https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/>) (primaire) |
 | 2026 | RU | Contexte documenté | Russie — continuité des services numériques et résilience (`ru-digital-continuity-debate-2026`) | [DCmag — continuité numérique Rostelecom](<https://dcmag.fr/russie-face-aux-menaces-des-drones-rostelecom-propose-le-data-center-du-jugement-dernier/>) (analyse) |
