@@ -1,6 +1,6 @@
 # Raccordement, maturité et réservation de capacité
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -28,6 +28,8 @@ Les évaluations existantes sont reproduites sans créer de nouvelle qualificati
 | Réservation de capacité | FR | Application | Obligation | Réévaluation de la puissance de raccordement en soutirage selon les modalités CRE ; option progressive jusqu’à dix ans. | `fr-uioli-2025` · [Code de l’énergie — article L.342-24](<https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047990582/2026-10-26>) (primaire) |
 | Réservation de capacité | ES | Application | Procédure | Concours de capacité à certains nœuds de transport en cas de sursouscription ; critères et garanties selon le texte applicable. | `es-demand-competition-framework` · [BOE — RD 1183/2020, version consolidée](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-17278>) (primaire) |
 | Réservation de capacité | SE | Mesure temporaire | Mesure temporaire | Pause des nouveaux avis et décisions et modifications substantielles à partir de 50 MW ; les réservations existantes sont préservées. Mécanisme distinct d'une suspension générale des réservations. | `se-svk-large-load-pause-2026` · [Svenska kraftnät — décision et FAQ du 3 décembre 2026](<https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/>) (primaire) |
+| Réservation de capacité | DE | Publication | Procédure | §17f : en distribution, réservations en moyenne tension dès 135 kW limitées dans le temps et liées aux jalons ; paramètres à confirmer par BNetzA. | `de-enwg-netzpaket-2026` · [Bundesrat · Drucksache 736/26 (texte voté par le Bundestag)](<https://dserver.bundestag.de/brd/2026/0736-26.pdf>) (primaire) |
+| Maturité des demandes | DE | Publication | Procédure | §§17a–17b : principes communs de priorisation pour les GRT soumis à confirmation par BNetzA ; critères de réseau et priorités stratégiques, distincts de la procédure Reifegrad. | `de-enwg-netzpaket-2026` · [Bundesrat · Drucksache 736/26 (texte voté par le Bundestag)](<https://dserver.bundestag.de/brd/2026/0736-26.pdf>) (primaire) |
 
 ## Cas documentés
 
@@ -38,7 +40,7 @@ Sélection de lecture, complétée automatiquement par les évaluations existant
 - Identifiant : `fr-rte-queue-2026` · 2026-07-03 · FR · Annonce officielle
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-RTE a annoncé une évolution vers une priorité fondée sur la maturité des projets (« premier prêt, premier servi »). L’annonce s’inscrit dans la réponse à l’afflux de demandes industrielles, dont celles des data centers. En octobre, RTE précise les engagements de maturité et de montée en charge envisagés ainsi que les modalités d’accès sans limitation en contrepartie d’engagements. La surréservation francilienne fait l’objet d’une entrée territoriale distincte. Lors de la présentation Intermines du 9 octobre, les échanges évoquent des jalons de maturité, dont l’obtention du permis de construire, et une réforme à proposer au régulateur. Ces modalités discutées ne sont pas présentées comme une décision acquise. Les rencontres du 30 janvier avaient déjà ouvert la réflexion. Selon l’audition de la présidente de RTE rapportée par L’Usine Nouvelle, la priorisation par nature de projet nécessite une modification législative ; la réforme fondée sur la maturité relève d’un autre mécanisme et nécessite les décisions appropriées du régulateur. Les chiffres de file et de puissance réservée ne sont pas interchangeables.
+RTE a annoncé une évolution vers une priorité fondée sur la maturité des projets (« premier prêt, premier servi »). L’annonce s’inscrit dans la réponse à l’afflux de demandes industrielles, dont celles des data centers. En octobre, RTE précise les engagements de maturité et de montée en charge envisagés ainsi que les modalités d’accès sans limitation en contrepartie d’engagements. La surréservation francilienne fait l’objet d’une entrée territoriale distincte. Lors de la présentation Intermines du 9 octobre, les échanges évoquent des jalons de maturité, dont l’obtention du permis de construire, et une réforme à proposer au régulateur. Ces modalités discutées ne sont pas présentées comme une décision acquise. Les rencontres du 30 janvier avaient déjà ouvert la réflexion. Selon l’audition de la présidente de RTE rapportée par L’Usine Nouvelle, la priorisation par nature de projet nécessite une modification législative ; la réforme fondée sur la maturité relève d’un autre mécanisme et nécessite les décisions appropriées du régulateur. Les chiffres de file et de puissance réservée ne sont pas interchangeables. Fin décembre, L’Usine Nouvelle rapporte une mise en œuvre du principe de maturité en 2027 et un objectif RTE de raccordement de 0,8 à 1 GW de projets en 2027 via les nouveaux dispositifs. Calendrier rapporté, pas de décision CRE finale retrouvée.
 
 **Opérateurs :** Suivre les modalités finales et documenter les jalons de maturité.
 
@@ -51,7 +53,7 @@ Sources : [Annonce du programme · RTE](<https://www.rte-france.com/actualites/2
 - Identifiant : `fr-idf-overbooking-2026` · 2026-10-15 · FR — Île-de-France · Annonce officielle
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-La mesure 16 du plan gouvernemental d’électrification annonce au moins 1 GW de capacité supplémentaire pour les projets industriels et numériques franciliens grâce à un mécanisme de surréservation. La définition des paramètres est annoncée dès mi-octobre 2026, avant une éventuelle extension à d’autres régions contraintes.
+La mesure 16 du plan gouvernemental d’électrification annonce au moins 1 GW de capacité supplémentaire pour les projets industriels et numériques franciliens grâce à un mécanisme de surréservation. La définition des paramètres est annoncée dès mi-octobre 2026, avant une éventuelle extension à d’autres régions contraintes. L’Usine Nouvelle indique fin décembre que le mécanisme francilien vise au moins 1 GW de projets d’électrification, avec traitement distinct des data centers. RTE prévoirait 3 Md€ de renforcement francilien d’ici 2035. Les paramètres opposables et les règles exactes restent à confirmer auprès de RTE/CRE.
 
 **Opérateurs :** Engagements financiers et visibilité sur la montée en charge à suivre ; ne pas présenter la mesure comme un droit acquis au raccordement.
 
@@ -145,7 +147,7 @@ Sources : [Décision B3027 · CREG](<https://www.creg.be/fr/publications/decisio
 - Fiche cartographique : [DE](https://zoruohorse.github.io/atlas_data_centers/#DE)
 - Date d'effet renseignée : 2026-04-01
 
-Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service.
+Les quatre GRT allemands ont engagé une procédure commune dont le premier cycle débute le 1er avril 2026. Les demandes de grandes batteries, centres de données, électrolyseurs et autres consommateurs concernés sont évaluées ensemble par cycles : maîtrise du foncier, autorisations, concept de raccordement, solidité économique et utilité pour le réseau. En cas de sursouscription, les projets les plus mûrs sont retenus. Il s’agit d’une procédure opérationnelle des GRT, distincte d’une loi ; la clarification des bases juridiques est souhaitée par les gestionnaires. Le premier cycle est clôturé le 1er décembre 2026 avec 54 offres pour 23,4 GW, dont 12 pour des data centers (5,6 GW). Voir le jalon de-reifegrad-first-cycle-2026 ; les offres ne constituent pas des mises en service. La réforme EnWG publiée en décembre crée un cadre législatif distinct : voir de-enwg-netzpaket-2026. Aucune substitution automatique à la procédure opérationnelle existante n’est déduite.
 
 **Opérateurs :** Préparer les justificatifs et respecter les fenêtres de dépôt ; vérifier les modalités propres à chaque GRT.
 
@@ -307,7 +309,7 @@ Sources : [NESO — Electricity Markets Advisory Council, 22 septembre 2026](<ht
 - Identifiant : `us-tx-batch-zero-audit-results-2026` · 2026-12-10 · US — Texas / ERCOT · Contexte documenté
 - Fiche cartographique : [US](https://zoruohorse.github.io/atlas_data_centers/?view=world#US)
 
-Sur 362 grandes charges initialement classées à titre conditionnel, 344 restent éligibles (180 072 MW) et 18 sont exclues (11 237 MW). Les 344 incluent 110 charges déjà mises sous tension, dispensées de vérification ; 234 des 252 autres charges passent le contrôle. Le contrôle porte notamment sur le foncier, les équipements, les engagements contractuels et financiers. Les résultats concernent les grandes charges Batch Zero, pas exclusivement les data centers ; une qualification n'est ni une attribution ferme de capacité ni une autorisation de mise sous tension. Des contestations ou retraits peuvent modifier ces résultats. La publication du rapport ne démontre pas à elle seule une levée de toutes les suspensions administratives.
+Sur 362 grandes charges initialement classées à titre conditionnel, 344 restent éligibles (180 072 MW) et 18 sont exclues (11 237 MW). Les 344 incluent 110 charges déjà mises sous tension, dispensées de vérification ; 234 des 252 autres charges passent le contrôle. Le contrôle porte notamment sur le foncier, les équipements, les engagements contractuels et financiers. Les résultats concernent les grandes charges Batch Zero, pas exclusivement les data centers ; une qualification n'est ni une attribution ferme de capacité ni une autorisation de mise sous tension. Des contestations ou retraits peuvent modifier ces résultats. La publication du rapport ne démontre pas à elle seule une levée de toutes les suspensions administratives. Les reprises de presse de décembre décrivent des contestations de classement et des projets retardés ; conserver les chiffres du rapport officiel, distinguer les 234 dossiers contrôlés positifs des charges déjà mises sous tension.
 
 Sources : [ERCOT — rapport de vérification Batch Zero, tableau 1](<https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf>) (primaire) · [ERCOT — publication officielle des deux rapports](<https://www.ercot.com/services/comm/mkt_notices/M-A121026-01>) (primaire) · [Texas — directive audit du 3 août](<https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit>) (primaire). Autres références : voir `us-tx-batch-zero-audit-results-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -325,7 +327,7 @@ Sources : [L’Observateur — point presse sur la reconversion d’Hornaing](<h
 - Identifiant : `fr-poulainville-eclairion-presentation-2026` · 2026-12-10 · FR — Poulainville, Somme · Projet ou infrastructure
 - Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
 
-La préfecture et la Banque des Territoires présentent le projet Éclairion de reconversion de l’ancienne usine Ÿnsect. Le préfet confirme la présentation dans sa publication. Une première phase est annoncée en 2027, puis des extensions vers 2029–2030. La pré-réservation fast-track de 700 MW documentée en juillet ne vaut pas raccordement définitif. La présence de Mistral AI est évoquée mais aucun contrat n’est confirmé.
+La préfecture et la Banque des Territoires présentent le projet Éclairion de reconversion de l’ancienne usine Ÿnsect. Le préfet confirme la présentation dans sa publication. Une première phase est annoncée en 2027, puis des extensions vers 2029–2030. La pré-réservation fast-track de 700 MW documentée en juillet ne vaut pas raccordement définitif. La présence de Mistral AI est évoquée mais aucun contrat n’est confirmé. DCMag précise les phases envisagées : première en 2027 sur les bâtiments existants, puis extension avec travaux envisagés en 2028 et livraison 2029–2030. Les 700 MW temporairement préréservés à compter du 31 juillet ne constituent pas un contrat d’Éclairion.
 
 Sources : [Préfet de la Somme — présentation Éclairion / Banque des Territoires](<https://fr.linkedin.com/posts/rollon-mouchel-blaisot-3b0900159_jai-particip%C3%A9-ce-jeudi-%C3%A0-la-pr%C3%A9sentation-activity-7537538903927324672-Dcxs>) (primaire) · [France 3 — présentation du projet Éclairion](<https://france3-regions.franceinfo.fr/hauts-de-france/somme/ce-qui-a-ete-depense-doit-trouver-un-autre-chemin-un-supercalculateur-va-voir-le-jour-sur-l-ex-site-d-ynsect-a-poulainville-3464222.html>) (analyse) · [Courrier picard — présentation du projet de supercalculateur](<https://www.courrier-picard.fr/id765734/article/2026-12-10/le-projet-de-super-calculateur-se-devoile-sur-lancien-site-dynsect-pres-damiens>) (analyse). Autres références : voir `fr-poulainville-eclairion-presentation-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
@@ -337,6 +339,45 @@ Sources : [Préfet de la Somme — présentation Éclairion / Banque des Territo
 Nscale annonce une réduction progressive puis une pause temporaire des travaux de son campus destiné notamment à Anthropic, faute de financement intégral finalisé. L’entreprise vise une reprise après clôture du financement, espérée au premier trimestre 2027. Il s’agit d’un risque de concrétisation économique, non d’un retrait réglementaire ni d’un abandon définitif du site.
 
 Sources : [The Guardian — suspension temporaire du campus Monarch](<https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing>) (analyse) · [Reuters — suspension temporaire liée au financement](<https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/>) (analyse). Autres références : voir `us-wv-nscale-monarch-pause-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Grande-Bretagne — arrêt des offres Gate 2 Phase 2
+
+- Identifiant : `gb-gate2-phase2-reset-2026` · 2026-12-18 · GB · Mesure temporaire
+- Fiche cartographique : [GB](https://zoruohorse.github.io/atlas_data_centers/#GB)
+- Date d'effet renseignée : 2026-12-18
+- Échéance : Calendrier de réforme annoncé pour début 2027, sans jour confirmé.
+
+Le DESNZ demande l’arrêt immédiat de la préparation et de l’émission des offres Phase 2 (projets de consommation, production et stockage ayant franchi Gate 2, généralement après 2030). NESO confirme qu’aucune offre Phase 2 ne sera émise pendant la réforme. Les offres Phase 1 restent inchangées, y compris celles dont la date de raccordement dépasse 2030. Le périmètre est la Grande-Bretagne, non l’Irlande du Nord. Le gouvernement souhaite revoir le tri selon les besoins du système et les priorités stratégiques ; il envisage d’utiliser les pouvoirs du Planning and Infrastructure Act 2025 après consultation. Aucun calendrier de reprise ni nouvelle fenêtre de candidature confirmé. Ce n’est ni un moratoire de construction ni une interdiction ciblant exclusivement les data centers.
+
+**Opérateurs :** Incertitude pour les projets Phase 2 ; distinguer les offres Phase 1 intactes.
+
+**Réseau :** Réexamen du pipeline de long terme et coordination avec Ofgem sur les questions de licences.
+
+Sources : [Document · gov.uk · Open letter on Connections Reform Gate 2 Phase 2 reset](<https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset>) (primaire) · [Document · neso.energy · Connections reform timeline](<https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline>) (primaire). Autres références : voir `gb-gate2-phase2-reset-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Allemagne — réforme EnWG des procédures de raccordement (Netzpaket)
+
+- Identifiant : `de-enwg-netzpaket-2026` · 2026-12-23 · DE · Publication
+- Fiche cartographique : [DE](https://zoruohorse.github.io/atlas_data_centers/#DE)
+- Date d'effet renseignée : 2027-01-01
+- Échéance : Dépôt des règles communes des GRT auprès de la BNetzA au plus tard le 1er avril 2027 (§17a).
+
+Le Bundestag adopte le texte le 10 décembre ; le Bundesrat ne saisit pas le comité de médiation le 18 décembre. Loi du 21 décembre, publication le 23 décembre (BGBl. I n°425). Les nouveaux §§17a–17f prévoient notamment des règles communes de raccordement des GRT à soumettre à la BNetzA au plus tard le 1er avril 2027, des principes de priorisation (dont sécurité du système, efficacité des points de raccordement et projets industriels désignés par État fédéral et Länder), la possibilité de raccordements flexibles sous conditions et la publication cartographique mensuelle des capacités. En distribution, les nouvelles réservations en moyenne tension à partir de 135 kW sont liées à l’avancement du projet, avec possibilité de redevance raisonnable et non discriminatoire. Les dispositions de raccordement sont annoncées applicables au 1er janvier 2027 ; les règles opérationnelles resteront à confirmer par la BNetzA. Le texte voté ne vise pas spécifiquement les seuls centres de données. Le PDF final du BGBl n’a pas pu être ouvert directement ; statut de publication corroboré par le registre et les reproductions du texte.
+
+**Opérateurs :** Priorisation, jalons de projet et possibilités de raccordement flexible ; pas de garantie individuelle d’accès.
+
+**Réseau :** Règles harmonisées soumises au régulateur, cartes mensuelles et règles de libération des capacités.
+
+Sources : [Bundesrat · Drucksache 736/26 (texte voté par le Bundestag)](<https://dserver.bundestag.de/brd/2026/0736-26.pdf>) (primaire) · [Document · bundesregierung.de · Energiepolitik: Planbar, effizient und sicher](<https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636>) (primaire) · [Bundesrat · Beschluss 736/26 (18 décembre)](<https://dserver.bundestag.de/brd/2026/0736-26B.pdf>) (primaire). Autres références : voir `de-enwg-netzpaket-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### France — demandes de raccordement gazier des centres de données
+
+- Identifiant : `fr-gas-dc-requests-2026` · 2026-12-22 · FR · Contexte documenté
+- Fiche cartographique : [FR](https://zoruohorse.github.io/atlas_data_centers/#FR)
+
+Le Monde rapporte les déclarations de NaTran (environ dix sollicitations entre 2025 et 2026, près d’un quart pour une solution transitoire ou accélérant le démarrage) et GRDF (environ 60 études de faisabilité, cinq contrats signés). Les périmètres transport et distribution sont distincts. Ces chiffres ne documentent ni cinq sites en fonctionnement ni volumes consommés. RTE rappelle la distinction entre saturation contractuelle et physique, et conteste qu’une insuffisance structurelle du réseau justifie le recours aux fossiles.
+
+Sources : [Presse / analyse · lemonde.fr · En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement](<https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html>) (analyse) · [Presse / analyse · les-smartgrids.fr · Data centers : GRDF dit avoir signé cinq contrats de raccordement au gaz en France](<https://les-smartgrids.fr/data-centers-grdf-cinq-contrats-raccordement-gaz-france/>) (analyse). Autres références : voir `fr-gas-dc-requests-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
 
 ### Loi 5356/2026 — cadre spécifique de raccordement des data centers
 

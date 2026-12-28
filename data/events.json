@@ -9,7 +9,7 @@
       "territory"
     ],
     "title": "Google à Ozans, près de Châteauroux",
-    "summary": "Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie. La réunion du 10 décembre documente des positions institutionnelles et des critiques persistantes. Google ne garantit pas la valorisation de toute la chaleur ; aucune décision de suspension n’est établie.",
+    "summary": "Google et RTE soumettent le centre de données et son raccordement à une concertation préalable du 2 novembre 2026 au 10 janvier 2027. Des oppositions locales portent notamment sur les impacts environnementaux et la transparence du projet. Selon La Nouvelle République, le 28 octobre Gil Avérous a présenté un maximum envisagé de huit bâtiments, des pistes de valorisation de chaleur, une contribution socio-économique en négociation et un suivi des températures. Ces éléments sont des annonces et propositions de l’élu, non des engagements définitifs. Lors de la présentation du 12 octobre, Google indique envisager une première phase de 120 MW raccordée à 225 kV à l’horizon 2030 ; il s’agit d’un calendrier annoncé et non d’une mise en service acquise. La presse rapporte un scénario révisé de six à huit bâtiments et une première phase de 120 MW à 225 kV, puis une phase à 400 kV. Les dates et dimensions restent prévisionnelles et les périmètres fonciers rapportés divergent. ENGIE et Google annoncent le 13 novembre un protocole d’accord portant sur les solutions énergétiques, renouvelables et de flexibilité, sous réserve d’accords ultérieurs. Les échanges du conseil communautaire du 17 novembre, les visites et réunions du 25 novembre documentent la concertation. Aucun engagement définitif de fourniture ni chaleur effectivement livrée ne sont établis. Les nouveaux reportages documentent les témoignages et la demande de suspension de la concertation du 2 décembre. Aucune suspension effective n’est établie. La réunion du 10 décembre documente des positions institutionnelles et des critiques persistantes. Google ne garantit pas la valorisation de toute la chaleur ; aucune décision de suspension n’est établie. La réunion du 17 décembre donne lieu à de nouveaux échanges ; un référé est rapporté, voir fr-ozans-judicial-referral-2026. La réunion de synthèse du 8 janvier est annoncée, sans décision finale de Google.",
     "sourceIds": [
       "fr-ozans-2026-1",
       "fr-ozans-2026-2",
@@ -36,7 +36,10 @@
       "curebot16-20261207-14",
       "curebot16-20261207-19",
       "curebot17-20261214-10",
-      "curebot17-20261214-8"
+      "curebot17-20261214-8",
+      "curebot18-20261228-11",
+      "curebot18-20261228-14",
+      "curebot18-20261228-20"
     ],
     "type": "project",
     "territory": "Ozans, Indre",
@@ -1592,7 +1595,7 @@
     "date": "2026-11-17",
     "type": "project",
     "title": "Le Bosquel — forum environnemental de la concertation préalable",
-    "summary": "La CNDP a désigné des garants pour la concertation du 21 septembre au 20 novembre sur le projet de centre de calcul et son raccordement. Après la réunion du 2 novembre, le forum du 17 novembre à Flers-sur-Noye aborde eau, bruit, paysage, travaux et raccordement ; le Courrier picard rapporte des critiques sur la précision des réponses. La concertation n’est pas une autorisation. Le Courrier picard du 19 novembre rapporte les échanges du forum avec RTE et le cabinet d’architecture ; le courrier de lecteur du 22 novembre documente une position individuelle, pas un constat de consommation ou une suspension. Les reportages de fin novembre et début décembre décrivent les inquiétudes et les échanges. Le calendrier de France Culture (début novembre au 18 décembre) diverge du calendrier initial CNDP ; aucune prolongation officielle n’est établie par ces sources. Le média agricole rapporte une présentation du projet aux élus de la Chambre d’agriculture de la Somme le 24 novembre ; l’intérêt exprimé pour les retombées ne vaut pas avis institutionnel unanime.",
+    "summary": "La CNDP a désigné des garants pour la concertation du 21 septembre au 20 novembre sur le projet de centre de calcul et son raccordement. Après la réunion du 2 novembre, le forum du 17 novembre à Flers-sur-Noye aborde eau, bruit, paysage, travaux et raccordement ; le Courrier picard rapporte des critiques sur la précision des réponses. La concertation n’est pas une autorisation. Le Courrier picard du 19 novembre rapporte les échanges du forum avec RTE et le cabinet d’architecture ; le courrier de lecteur du 22 novembre documente une position individuelle, pas un constat de consommation ou une suspension. Les reportages de fin novembre et début décembre décrivent les inquiétudes et les échanges. Le calendrier de France Culture (début novembre au 18 décembre) diverge du calendrier initial CNDP ; aucune prolongation officielle n’est établie par ces sources. Le média agricole rapporte une présentation du projet aux élus de la Chambre d’agriculture de la Somme le 24 novembre ; l’intérêt exprimé pour les retombées ne vaut pas avis institutionnel unanime. Le Courrier picard rapporte une concertation distincte sur la planification urbaine des terrains de la CC2SO du 3 octobre au 27 novembre, et une réunion de synthèse du projet annoncée le 16 décembre. L’interruption de cette dernière est documentée séparément.",
     "topics": [
       "territory",
       "environment",
@@ -1608,7 +1611,9 @@
       "curebot15-20261127-53",
       "curebot16-20261207-40",
       "curebot16-20261207-70",
-      "curebot17-20261214-50"
+      "curebot17-20261214-50",
+      "curebot18-20261228-48",
+      "curebot18-20261228-23"
     ],
     "territory": "Le Bosquel / Flers-sur-Noye",
     "actorIds": [
@@ -1886,7 +1891,7 @@
     "date": "2026-10-15",
     "type": "project",
     "title": "Petit-Landau / Hombourg — autorisation environnementale rapportée",
-    "summary": "L’Alsace rapporte la publication le 15 octobre d’un arrêté préfectoral autorisant l’exploitation du futur centre Microsoft, sous conditions. Le dossier officiel de consultation est accessible mais le texte final de l’arrêté n’a pas été retrouvé dans cette vérification. Les permis de construire restent à distinguer ; l’autorisation ne signifie pas mise en service. DNA rapporte le 30 novembre l’annonce d’un recours d’ici mi-décembre. Aucun dépôt ou effet suspensif n’est établi. Une commune allemande annonce également un recours le 10 décembre ; dépôt et effet suspensif à vérifier.",
+    "summary": "L’Alsace rapporte la publication le 15 octobre d’un arrêté préfectoral autorisant l’exploitation du futur centre Microsoft, sous conditions. Le dossier officiel de consultation est accessible mais le texte final de l’arrêté n’a pas été retrouvé dans cette vérification. Les permis de construire restent à distinguer ; l’autorisation ne signifie pas mise en service. DNA rapporte le 30 novembre l’annonce d’un recours d’ici mi-décembre. Aucun dépôt ou effet suspensif n’est établi. Une commune allemande annonce également un recours le 10 décembre ; dépôt et effet suspensif à vérifier. Les deux recours français sont désormais annoncés déposés (communiqué du 14 décembre) : voir fr-petit-landau-appeals-2026. L’annonce antérieure de recours est historique ; aucun effet suspensif ne découle du seul dépôt.",
     "topics": [
       "planning",
       "environment",
@@ -1896,7 +1901,10 @@
       "nldc-20261124-84",
       "fr-petit-landau-prefecture-consultation-2026",
       "curebot16-20261207-71",
-      "curebot17-20261214-29"
+      "curebot17-20261214-29",
+      "fr-alsace-nature-appeals-20261214",
+      "curebot18-20261228-60",
+      "curebot18-20261228-66"
     ],
     "territory": "Petit-Landau / Hombourg"
   },
@@ -3974,14 +3982,15 @@
     "date": "2025",
     "type": "context",
     "title": "France Datacenter/EY — baromètre de la filière 2025",
-    "summary": "L’étude sectorielle de juin 2025 documente la dynamique économique, les emplois, l’énergie et les difficultés de déploiement. Le document dans l’export est tronqué ; ses estimations ne sont pas fusionnées avec les données SDES, Arcep ou le baromètre 2026, dont les méthodes et années peuvent différer.",
+    "summary": "L’étude sectorielle de juin 2025 documente la dynamique économique, les emplois, l’énergie et les difficultés de déploiement. Le document dans l’export est tronqué ; ses estimations ne sont pas fusionnées avec les données SDES, Arcep ou le baromètre 2026, dont les méthodes et années peuvent différer. Une analyse de décembre 2026 rappelle que le baromètre 2025 inclut construction, équipements, exploitation et conception, et que les estimations d’emplois par MW diffèrent selon l’inclusion de prestataires. Les ratios de la DGE et du baromètre ne sont pas directement comparables ; aucune promesse d’emploi n’est enregistrée comme réalisation.",
     "topics": [
       "power",
       "planning",
       "territory"
     ],
     "sourceIds": [
-      "feb-20261125-75"
+      "feb-20261125-75",
+      "curebot18-20261228-4"
     ],
     "actorIds": [
       "fr-france-datacenter"
@@ -5881,7 +5890,7 @@
     "id": "fr-bethune-nebius-gas-supply-2026",
     "date": "2026-12-04",
     "title": "Béthune — recours au gaz envisagé pour compléter le raccordement",
-    "summary": "Reporterre rapporte, à partir de pièces de consultation, le projet de quinze groupes au gaz en complément de l’alimentation réseau pour la première phase d’Azur Datacenter / Nebius sur l’ancienne usine Bridgestone. Le porteur vise 240 MW à terme selon Nord France Invest, avec une montée en charge par paliers. Une page préfectorale confirme l’existence du dossier de consultation et d’une pièce sur les émissions ; les documents techniques n’ont pas été relus intégralement. Les groupes, volumes de gaz et émissions restent des caractéristiques et estimations rapportées, non des résultats constatés. Aucun fonctionnement effectif au gaz ni autorisation définitive ne sont déduits. Les premiers serveurs en test sont rapportés le 7 décembre, sans preuve de l’utilisation effective du gaz ; voir fr-bethune-nebius-initial-tests-2026.",
+    "summary": "Reporterre rapporte, à partir de pièces de consultation, le projet de quinze groupes au gaz en complément de l’alimentation réseau pour la première phase d’Azur Datacenter / Nebius sur l’ancienne usine Bridgestone. Le porteur vise 240 MW à terme selon Nord France Invest, avec une montée en charge par paliers. Une page préfectorale confirme l’existence du dossier de consultation et d’une pièce sur les émissions ; les documents techniques n’ont pas été relus intégralement. Les groupes, volumes de gaz et émissions restent des caractéristiques et estimations rapportées, non des résultats constatés. Aucun fonctionnement effectif au gaz ni autorisation définitive ne sont déduits. Les premiers serveurs en test sont rapportés le 7 décembre, sans preuve de l’utilisation effective du gaz ; voir fr-bethune-nebius-initial-tests-2026. Le Monde rapporte le contrat NaTran officialisé mi-octobre, un raccordement électrique renforcé envisagé d’ici 2030, et jusqu’à 19 MW électriques de groupes dans la première phase. Le complément gazier serait transitoire puis d’appoint aux pointes selon le promoteur ; aucune consommation constatée ni taux de fonctionnement établi.",
     "countries": [
       "FR"
     ],
@@ -5897,7 +5906,9 @@
       "curebot16-20261207-33",
       "fr-bethune-sig-public-consultation-2026",
       "curebot17-20261214-85",
-      "curebot17-20261214-83"
+      "curebot17-20261214-83",
+      "curebot18-20261228-3",
+      "curebot18-20261228-10"
     ],
     "territory": "Béthune, Pas-de-Calais"
   },
@@ -5923,7 +5934,7 @@
     "id": "fr-rte-fe2050-dc-scenarios-2026",
     "date": "2026-12-02",
     "title": "RTE — trajectoires de consommation des data centers dans les Futurs énergétiques",
-    "summary": "Le point d’étape indique que les variantes étudiées donnent 15 à 40 TWh de consommation annuelle des centres de données en France en 2035. RTE relève 16 GW supplémentaires de volumes de raccordement contractualisés depuis fin 2024, et souligne l’incertitude de la concrétisation et du taux d’utilisation (notamment la redondance). Les projections ne sont ni des prévisions certaines ni la somme des puissances réservées. Les trajectoires RTE sont distinctes des hypothèses du Shift Project du 26 novembre.",
+    "summary": "Le point d’étape indique que les variantes étudiées donnent 15 à 40 TWh de consommation annuelle des centres de données en France en 2035. RTE relève 16 GW supplémentaires de volumes de raccordement contractualisés depuis fin 2024, et souligne l’incertitude de la concrétisation et du taux d’utilisation (notamment la redondance). Les projections ne sont ni des prévisions certaines ni la somme des puissances réservées. Les trajectoires RTE sont distinctes des hypothèses du Shift Project du 26 novembre. La presse reprend les 15–40 TWh/an en 2035 et rapporte pour la trajectoire médiane environ 4,5 GW de grands centres mis en service à fin 2030 et un taux moyen d’utilisation de 20–25 % alors que certains sites montent en charge. Ces paramètres sont des hypothèses scénarisées et ne s’appliquent pas individu par individu.",
     "countries": [
       "FR"
     ],
@@ -5935,7 +5946,10 @@
     "type": "context",
     "sourceIds": [
       "fr-rte-fe2050-point-etape-20261202",
-      "fr-rte-fe2050-point-etape-page-20261202"
+      "fr-rte-fe2050-point-etape-page-20261202",
+      "curebot18-20261228-18",
+      "curebot18-20261228-22",
+      "curebot18-20261228-61"
     ],
     "actorIds": [
       "fr-rte"
@@ -5973,7 +5987,7 @@
     "id": "fr-bayet-tellos-land-2026",
     "date": "2026-12-03",
     "title": "Bayet — obstacles fonciers et environnementaux rapportés",
-    "summary": "Mediapart et La Montagne décrivent un projet Tellos d’usine IA à Bayet, dont la concrétisation dépend notamment de la maîtrise foncière et des procédures relatives aux zones humides et espèces protégées. Mediapart évoque 1 600 MW et 7 Md€, La Montagne 6 Md€ ; ces annonces divergentes ne sont pas traitées comme capacités accordées ou dépenses réalisées. Aucun refus définitif de l’État ni permis délivré n’est établi. Le reportage de décembre complète le débat sur le foncier agricole ; il n’établit pas de nouvelle autorisation.",
+    "summary": "Mediapart et La Montagne décrivent un projet Tellos d’usine IA à Bayet, dont la concrétisation dépend notamment de la maîtrise foncière et des procédures relatives aux zones humides et espèces protégées. Mediapart évoque 1 600 MW et 7 Md€, La Montagne 6 Md€ ; ces annonces divergentes ne sont pas traitées comme capacités accordées ou dépenses réalisées. Aucun refus définitif de l’État ni permis délivré n’est établi. Le reportage de décembre complète le débat sur le foncier agricole ; il n’établit pas de nouvelle autorisation. ICI rapporte un objectif de 6 Md€ en trois phases et un démarrage espéré en 2030. Le porteur n’a pas répondu au média ; aucune nouvelle autorisation ni décision foncière confirmée.",
     "countries": [
       "FR"
     ],
@@ -5987,7 +6001,8 @@
     "sourceIds": [
       "curebot16-20261207-29",
       "curebot16-20261207-7",
-      "curebot17-20261214-32"
+      "curebot17-20261214-32",
+      "curebot18-20261228-71"
     ],
     "territory": "Bayet, Allier"
   },
@@ -6115,7 +6130,7 @@
     "id": "fr-bure-saudron-parcinnov-ami-2026",
     "date": "2026",
     "title": "Bure–Saudron — AMI numérique rapporté et réunion annoncée",
-    "summary": "JHM rapporte un AMI lancé début septembre par le syndicat mixte Parc’Innov pour un centre de données ou un supercalculateur sur une partie d’une zone d’activité. Des opposants au nucléaire annoncent une réunion d’information le 16 décembre. Le dossier AMI original et la date précise de lancement n’ont pas été retrouvés ; aucune attribution, aucun raccordement ferme et aucune relation fonctionnelle avec Cigéo ne sont établis. L’article du 12 décembre confirme le récit d’un AMI sur 30 ha extensibles à 40 ha et rapporte la mobilisation d’opposants à Cigéo. Ne pas en déduire d’attribution ni de lien technique avec le stockage nucléaire.",
+    "summary": "JHM rapporte un AMI lancé début septembre par le syndicat mixte Parc’Innov pour un centre de données ou un supercalculateur sur une partie d’une zone d’activité. Des opposants au nucléaire annoncent une réunion d’information le 16 décembre. Le dossier AMI original et la date précise de lancement n’ont pas été retrouvés ; aucune attribution, aucun raccordement ferme et aucune relation fonctionnelle avec Cigéo ne sont établis. L’article du 12 décembre confirme le récit d’un AMI sur 30 ha extensibles à 40 ha et rapporte la mobilisation d’opposants à Cigéo. Ne pas en déduire d’attribution ni de lien technique avec le stockage nucléaire. Reporterre mentionne une pré-réservation de 1 GW à la demande de l’État le 17 septembre, distincte d’une attribution ferme. L’AMI n’est pas assimilé à un contrat ni une autorisation ; la réunion du 16/12 est documentée séparément.",
     "countries": [
       "FR"
     ],
@@ -6126,7 +6141,8 @@
     "type": "project",
     "sourceIds": [
       "curebot16-20261207-31",
-      "curebot17-20261214-5"
+      "curebot17-20261214-5",
+      "curebot18-20261228-47"
     ],
     "territory": "Bure–Saudron, Grand Est"
   },
@@ -6153,7 +6169,7 @@
     "id": "us-tx-batch-zero-audit-results-2026",
     "date": "2026-12-10",
     "title": "Texas — résultats de la vérification d’éligibilité Batch Zero",
-    "summary": "Sur 362 grandes charges initialement classées à titre conditionnel, 344 restent éligibles (180 072 MW) et 18 sont exclues (11 237 MW). Les 344 incluent 110 charges déjà mises sous tension, dispensées de vérification ; 234 des 252 autres charges passent le contrôle. Le contrôle porte notamment sur le foncier, les équipements, les engagements contractuels et financiers. Les résultats concernent les grandes charges Batch Zero, pas exclusivement les data centers ; une qualification n'est ni une attribution ferme de capacité ni une autorisation de mise sous tension. Des contestations ou retraits peuvent modifier ces résultats. La publication du rapport ne démontre pas à elle seule une levée de toutes les suspensions administratives.",
+    "summary": "Sur 362 grandes charges initialement classées à titre conditionnel, 344 restent éligibles (180 072 MW) et 18 sont exclues (11 237 MW). Les 344 incluent 110 charges déjà mises sous tension, dispensées de vérification ; 234 des 252 autres charges passent le contrôle. Le contrôle porte notamment sur le foncier, les équipements, les engagements contractuels et financiers. Les résultats concernent les grandes charges Batch Zero, pas exclusivement les data centers ; une qualification n'est ni une attribution ferme de capacité ni une autorisation de mise sous tension. Des contestations ou retraits peuvent modifier ces résultats. La publication du rapport ne démontre pas à elle seule une levée de toutes les suspensions administratives. Les reprises de presse de décembre décrivent des contestations de classement et des projets retardés ; conserver les chiffres du rapport officiel, distinguer les 234 dossiers contrôlés positifs des charges déjà mises sous tension.",
     "countries": [
       "US"
     ],
@@ -6168,7 +6184,8 @@
       "us-ercot-reports-notice-20261210",
       "curebot17-20261214-20",
       "curebot17-20261214-27",
-      "us-tx-audit-20260803"
+      "us-tx-audit-20260803",
+      "curebot18-20261228-67"
     ],
     "territory": "Texas / ERCOT",
     "actorIds": [
@@ -6179,7 +6196,7 @@
     "id": "us-tx-ercot-community-impact-report-2026",
     "date": "2026-12-10",
     "title": "Texas — enquête sur les impacts locaux des data centers",
-    "summary": "ERCOT publie en parallèle un rapport élaboré avec la PUCT et le TWDB, à partir de réponses de projets de centres de données d’au moins 25 MW non encore mis sous tension dans la zone ERCOT. Il examine aides publiques, énergie, eau, refroidissement, emploi et retombées locales. Cette population est distincte du Batch Zero (grandes charges à partir de 75 MW) ; les valeurs déclarées par les promoteurs ne constituent pas des consommations observées, ni des aides effectivement versées. Le rapport ne délivre pas d’autorisation environnementale.",
+    "summary": "ERCOT publie en parallèle un rapport élaboré avec la PUCT et le TWDB, à partir de réponses de projets de centres de données d’au moins 25 MW non encore mis sous tension dans la zone ERCOT. Il examine aides publiques, énergie, eau, refroidissement, emploi et retombées locales. Cette population est distincte du Batch Zero (grandes charges à partir de 75 MW) ; les valeurs déclarées par les promoteurs ne constituent pas des consommations observées, ni des aides effectivement versées. Le rapport ne délivre pas d’autorisation environnementale. La présentation du 17 décembre confirme 429 réponses retenues pour l’analyse (433 reçues), dont des projets de cryptomining. Le FT rapporte que 67 % des répondants cherchent un raccordement avant d’avoir un client ; il s’agit de déclarations de développeurs, non de projets annulés. Le rapport est distinct de la vérification Batch Zero.",
     "countries": [
       "US"
     ],
@@ -6193,7 +6210,10 @@
     "type": "context",
     "sourceIds": [
       "us-ercot-community-impact-20261210",
-      "us-ercot-reports-notice-20261210"
+      "us-ercot-reports-notice-20261210",
+      "us-ercot-community-presentation-20261217",
+      "curebot18-20261228-63",
+      "curebot18-20261228-67"
     ],
     "territory": "Texas / ERCOT",
     "actorIds": [
@@ -6398,7 +6418,7 @@
     "id": "fr-cagny-sepia-public-meeting-2026",
     "date": "2026-12-10",
     "title": "Cagny / Frénouville — réunion d’information sur le projet Sepia",
-    "summary": "La communauté de communes annonce une réunion le 10 décembre sur le parc technologique et centre de données envisagés sur l’ancienne sucrerie. La presse rapporte des inquiétudes portant sur le bruit, la valeur immobilière et l’eau ; L’Agriculteur normand indique au moins 230 participants. Le promoteur présente un objectif de refroidissement sans consommation d’eau, qui reste une déclaration de conception à vérifier. Les 240 MW annoncés et les emplois envisagés ne constituent pas des droits fermes ni des résultats constatés.",
+    "summary": "La communauté de communes annonce une réunion le 10 décembre sur le parc technologique et centre de données envisagés sur l’ancienne sucrerie. La presse rapporte des inquiétudes portant sur le bruit, la valeur immobilière et l’eau ; L’Agriculteur normand indique au moins 230 participants. Le promoteur présente un objectif de refroidissement sans consommation d’eau, qui reste une déclaration de conception à vérifier. Les 240 MW annoncés et les emplois envisagés ne constituent pas des droits fermes ni des résultats constatés. Tendance Ouest rapporte des demandes de garanties sur l’effacement et le bruit, ainsi qu’un remplissage initial d’environ 8 000 m³ et un circuit fermé selon Sepia. Ce sont des éléments annoncés, non des prélèvements ou mesures en fonctionnement.",
     "countries": [
       "FR"
     ],
@@ -6414,7 +6434,8 @@
       "curebot17-20261214-12",
       "curebot17-20261214-24",
       "curebot17-20261214-42",
-      "curebot17-20261214-13"
+      "curebot17-20261214-13",
+      "curebot18-20261228-51"
     ],
     "territory": "Cagny / Frénouville, Calvados"
   },
@@ -6439,7 +6460,7 @@
     "id": "fr-poulainville-eclairion-presentation-2026",
     "date": "2026-12-10",
     "title": "Poulainville — présentation du projet de calcul intensif Éclairion",
-    "summary": "La préfecture et la Banque des Territoires présentent le projet Éclairion de reconversion de l’ancienne usine Ÿnsect. Le préfet confirme la présentation dans sa publication. Une première phase est annoncée en 2027, puis des extensions vers 2029–2030. La pré-réservation fast-track de 700 MW documentée en juillet ne vaut pas raccordement définitif. La présence de Mistral AI est évoquée mais aucun contrat n’est confirmé.",
+    "summary": "La préfecture et la Banque des Territoires présentent le projet Éclairion de reconversion de l’ancienne usine Ÿnsect. Le préfet confirme la présentation dans sa publication. Une première phase est annoncée en 2027, puis des extensions vers 2029–2030. La pré-réservation fast-track de 700 MW documentée en juillet ne vaut pas raccordement définitif. La présence de Mistral AI est évoquée mais aucun contrat n’est confirmé. DCMag précise les phases envisagées : première en 2027 sur les bâtiments existants, puis extension avec travaux envisagés en 2028 et livraison 2029–2030. Les 700 MW temporairement préréservés à compter du 31 juillet ne constituent pas un contrat d’Éclairion.",
     "countries": [
       "FR"
     ],
@@ -6453,7 +6474,8 @@
       "curebot17-20261214-30",
       "curebot17-20261214-28",
       "curebot17-20261214-26",
-      "fr-poulainville-prefect-presentation-20261210"
+      "fr-poulainville-prefect-presentation-20261210",
+      "curebot18-20261228-59"
     ],
     "territory": "Poulainville, Somme"
   },
@@ -6627,5 +6649,500 @@
       "curebot17-20261214-77"
     ],
     "territory": "Béthune, Pas-de-Calais"
+  },
+  {
+    "id": "fr-gas-dc-requests-2026",
+    "date": "2026-12-22",
+    "title": "France — demandes de raccordement gazier des centres de données",
+    "summary": "Le Monde rapporte les déclarations de NaTran (environ dix sollicitations entre 2025 et 2026, près d’un quart pour une solution transitoire ou accélérant le démarrage) et GRDF (environ 60 études de faisabilité, cinq contrats signés). Les périmètres transport et distribution sont distincts. Ces chiffres ne documentent ni cinq sites en fonctionnement ni volumes consommés. RTE rappelle la distinction entre saturation contractuelle et physique, et conteste qu’une insuffisance structurelle du réseau justifie le recours aux fossiles.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "grid",
+      "power",
+      "supply",
+      "environment"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-3",
+      "curebot18-20261228-10"
+    ],
+    "actorIds": [
+      "fr-natran",
+      "fr-grdf",
+      "fr-rte"
+    ]
+  },
+  {
+    "id": "fr-philippe-ai-acceleration-zones-2026",
+    "date": "2026",
+    "title": "Édouard Philippe — propositions de zones d’accélération de l’IA",
+    "summary": "Dans son programme présidentiel collecté le 24 décembre, le candidat propose des zones inspirées des AI Growth Zones britanniques, des raccordements et permis accélérés et un accès préférentiel à l’énergie décarbonée pour les acteurs français et européens de l’IA. Date de publication exacte non précisée. Il s’agit de propositions de campagne, non de mécanismes en vigueur. L’inspiration est déclarée, sans lien institutionnel inféré.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "grid",
+      "planning",
+      "sovereignty"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-9"
+    ],
+    "actorIds": [
+      "fr-edouard-philippe"
+    ]
+  },
+  {
+    "id": "fr-ozans-judicial-referral-2026",
+    "date": "2026-12-17",
+    "title": "Ozans — référé visant la suspension de la concertation",
+    "summary": "Lors de la réunion publique du 17 décembre à Étrechet, des opposants annoncent une requête en référé devant le tribunal administratif de Paris, rapportée comme déposée et en instruction. Ils demandent notamment des études indépendantes et contestent les informations disponibles. La CNDP indique avoir répondu à la demande préalable. Aucune ordonnance de suspension ni issue juridictionnelle n’est confirmée ; la concertation reste annoncée jusqu’au 10 janvier 2027.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "planning",
+      "transparency",
+      "environment"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-14",
+      "curebot18-20261228-20",
+      "curebot18-20261228-11"
+    ],
+    "territory": "Étrechet / Ozans, Indre",
+    "actorIds": [
+      "fr-ozans-dire-non"
+    ]
+  },
+  {
+    "id": "fr-rantigny-environmental-authorisation-2026",
+    "date": "2026-12-14",
+    "title": "Rantigny — arrêté d’autorisation environnementale",
+    "summary": "Le préfet de l’Oise signe le 14 décembre l’arrêté autorisant sous prescriptions la société Rantigny Data Center à exploiter le futur centre. Publication au recueil du 16 décembre. Il fait suite à l’enquête publique et à l’avis CODERST du 19 novembre. La presse rapporte 300 MW de raccordement envisagés ; ne pas confondre avec la puissance IT. L’intercommunalité envisage des travaux au S2 2027 sous réserve des autorisations d’urbanisme et du raccordement. Aucun client final, chantier engagé ou effet suspensif d’un recours n’est établi.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "planning",
+      "environment",
+      "grid",
+      "territory"
+    ],
+    "type": "project",
+    "sourceIds": [
+      "fr-rantigny-prefectural-order-20261214",
+      "curebot18-20261228-29",
+      "curebot18-20261228-36",
+      "curebot18-20261228-39",
+      "curebot18-20261228-41",
+      "curebot18-20261228-42"
+    ],
+    "territory": "Rantigny, Oise"
+  },
+  {
+    "id": "fr-rantigny-recourse-announcement-2026",
+    "date": "2026-12-17",
+    "title": "Rantigny — annonce de recours et comité de suivi envisagé",
+    "summary": "La DINCCA annonce l’intention de contester l’autorisation devant la justice avec d’autres structures. Le président de la Vallée dorée souhaite réunir services de l’État, commune, associations et riverains dans un comité de suivi. Le dépôt effectif d’un recours et la création du comité restent à confirmer.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "planning"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-15",
+      "curebot18-20261228-29"
+    ],
+    "territory": "Rantigny, Oise",
+    "actorIds": [
+      "fr-dincca"
+    ]
+  },
+  {
+    "id": "fr-hdf-projects-snapshot-2026",
+    "date": "2026",
+    "title": "Hauts-de-France — état des projets et maturité des dossiers",
+    "summary": "France 3, dans un reportage collecté le 18 décembre, rapporte 19 projets annoncés et environ 6 GW réservés en octobre 2026, dont cinq sites bénéficiant du fast-track (Loon-Plage, Bourbourg, Escaudain, Le Bosquel, Poulainville). Bourbourg n’a pas de porteur identifié selon ce reportage ; Lezennes reste non confirmé. L’enquête sur l’évolution du PLUi d’Escaudain est rapportée close le 10 décembre. La pré-réservation et la capacité annoncée ne sont pas des mises en service.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "grid",
+      "planning",
+      "territory"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-12"
+    ],
+    "territory": "Hauts-de-France"
+  },
+  {
+    "id": "fr-voltalis-nvidia-flex-test-2026",
+    "date": "2026-12-15",
+    "title": "Voltalis / NVIDIA — essai simulé de flexibilité des AI Factories",
+    "summary": "Voltalis annonce un test réussi en simulation : sa plateforme transmet des consignes de modulation de charge de calcul à la plateforme NVIDIA. Des pilotes dans des sites en exploitation sont envisagés au S1 2027. Aucun MW d’effacement de data centers effectivement qualifié ou livré au réseau n’est documenté. Le communiqué ne crée pas une obligation de flexibilité.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "power",
+      "grid",
+      "supply"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-13",
+      "curebot18-20261228-54"
+    ],
+    "actorIds": [
+      "fr-voltalis"
+    ]
+  },
+  {
+    "id": "fr-marseille-lamoureux-moratorium-call-2026",
+    "date": "2026",
+    "title": "Marseille — Mirabelle Lamoureux appelle à un moratoire ciblé",
+    "summary": "Dans un entretien collecté le 18 décembre, la conseillère municipale chargée du numérique appelle à davantage de contrôle démocratique, à définir les besoins numériques et à suspendre les projets ne garantissant pas la souveraineté. Il s’agit de sa position, non d’une délibération de la ville ni d’un constat indépendant des nuisances.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "sovereignty",
+      "planning",
+      "environment"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-16"
+    ],
+    "territory": "Marseille"
+  },
+  {
+    "id": "eu-eudca-full-build-scenario-response-2026",
+    "date": "2026",
+    "title": "EUDCA — critique des extrapolations de demande électrique",
+    "summary": "Montel rapporte une réaction de Michael Winterson à une étude d’Investigate Europe : 733 TWh/an correspondraient à un scénario où tous les projets recensés se réalisent, sans échéance ; l’EUDCA privilégie les références temporelles ENTSO-E. Les hypothèses de réalisation ou de prix citées par d’autres intervenants ne sont pas des prévisions certaines. Les pays indexés correspondent aux pôles explicitement cités dans le commentaire ; le scénario reste européen et n’est pas ventilé par pays.",
+    "countries": [
+      "FR",
+      "DE",
+      "IE",
+      "GB",
+      "IT",
+      "ES",
+      "NL"
+    ],
+    "topics": [
+      "power",
+      "transparency"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-17"
+    ],
+    "actorIds": [
+      "eu-eudca"
+    ]
+  },
+  {
+    "id": "fr-bure-saudron-opposition-meeting-2026",
+    "date": "2026-12-16",
+    "title": "Bure–Saudron — réunion de mobilisation contre l’infrastructure numérique",
+    "summary": "JHM rapporte une réunion le 16 décembre organisée par des opposants, réunissant environ 60 personnes. Les préoccupations portent sur énergie, eau, gouvernance et retombées. Aucun projet lauréat n’est annoncé officiellement dans les sources, ni lien fonctionnel avec Cigéo.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "grid",
+      "planning"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-19",
+      "curebot18-20261228-47"
+    ],
+    "territory": "Bure / Saudron, Meuse–Haute-Marne"
+  },
+  {
+    "id": "fr-bosquel-closing-meeting-disruption-2026",
+    "date": "2026-12-16",
+    "title": "Le Bosquel — réunion de clôture interrompue",
+    "summary": "Reporterre rapporte que la réunion de synthèse du 16 décembre a été interrompue puis annulée après une mobilisation de Stop IA et Anti-technologie révolution. Des membres de l’APROB2V regrettent de ne pas avoir pu présenter leurs questions. Il s’agit d’un événement local rapporté, non d’une annulation administrative de la concertation ou du projet.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "planning",
+      "transparency"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-23"
+    ],
+    "territory": "Le Bosquel, Somme",
+    "actorIds": [
+      "fr-aprob2v"
+    ]
+  },
+  {
+    "id": "fr-nantes-data-centres-profile-2026",
+    "date": "2026",
+    "title": "Nantes — étude locale et limites d’implantation évoquées",
+    "summary": "Fragil rapporte qu’une étude de l’AURAN recense environ 15 centres en activité dans la région nantaise, majoritairement de proximité, et présente le point de vue de Jacques Priol sur les contraintes de foncier et d’énergie. Aucune interdiction réglementaire ni absence pérenne de projet hyperscale n’est établie ; l’étude originale reste à consulter.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "planning",
+      "grid"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-25"
+    ],
+    "territory": "Région nantaise"
+  },
+  {
+    "id": "fr-petit-landau-global-chance-analysis-2026",
+    "date": "2026",
+    "title": "Petit-Landau — analyse critique du dossier Microsoft",
+    "summary": "Global Chance publie une analyse de Thierry de Larochelambert datée d’octobre 2026, collectée en décembre. Elle examine notamment le dossier d’enquête, la puissance de raccordement envisagée de 200 MW, les hypothèses de consommation, les rejets thermiques et le bilan environnemental. Les critiques et modélisations sont attribuées à l’auteur ; les extraits PDF sont tronqués, et ne permettent pas de valider les résultats ou les hypothèses comme mesures observées.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "environment",
+      "power",
+      "territory",
+      "transparency"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-28",
+      "curebot18-20261228-53"
+    ],
+    "territory": "Petit-Landau / Hombourg, Haut-Rhin"
+  },
+  {
+    "id": "fr-petit-landau-appeals-2026",
+    "date": "2026-12-13",
+    "title": "Petit-Landau — deux recours déposés devant la CAA de Nancy",
+    "summary": "Alsace Nature annonce le 14 décembre deux recours, déposés le 13 selon L’Alsace : l’un conjoint avec la Confédération paysanne Alsace contre l’autorisation environnementale du 15 octobre, l’autre contre la délibération du 12 octobre de m2A mettant le PLU en compatibilité. Un troisième recours contre les permis de construire est annoncé, non établi comme déposé. Les motifs invoqués concernent énergie, bilan carbone, foncier agricole, eau et concertation. Pas de décision ni effet suspensif confirmé.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "planning",
+      "power"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "fr-alsace-nature-appeals-20261214",
+      "curebot18-20261228-60",
+      "curebot18-20261228-62",
+      "curebot18-20261228-66"
+    ],
+    "territory": "Petit-Landau / Hombourg, Haut-Rhin",
+    "actorIds": [
+      "fr-alsace-nature",
+      "fr-confederation-paysanne-alsace"
+    ]
+  },
+  {
+    "id": "us-ms-colossus2-litigation-2026",
+    "date": "2026-10-30",
+    "title": "Mississippi — poursuite du contentieux NAACP contre xAI",
+    "summary": "La plainte déposée le 14 avril par la NAACP et sa branche du Mississippi conteste des turbines à gaz alimentant Colossus 2 à Southaven, au regard du Clean Air Act et des permis requis. La juridiction fédérale rejette en octobre les demandes d’écarter la procédure du DOJ puis de xAI ; l’ordonnance du 30 octobre est reproduite par Earthjustice. Le rejet d’une demande de classement ne vaut pas jugement définitif au fond, ni injonction accordée ; les émissions anticipées par les plaignants ne constituent pas des mesures.",
+    "countries": [
+      "US"
+    ],
+    "topics": [
+      "environment",
+      "power",
+      "territory"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "us-ms-naacp-xai-court-20261030",
+      "us-ms-naacp-xai-earthjustice-20261030",
+      "curebot18-20261228-35"
+    ],
+    "territory": "Southaven, Mississippi"
+  },
+  {
+    "id": "us-tx-rowan-temple-pause-reported-2026",
+    "date": "2026-12-10",
+    "title": "Texas — suspension rapportée du projet Rowan à Temple",
+    "summary": "Le Financial Times rapporte, à la suite de Bloomberg, l’arrêt temporaire des travaux d’un projet Rowan de 400 MW dans le contexte du classement ERCOT contesté par le développeur. La puissance est un objectif de projet et le caractère définitif de l’arrêt n’est pas établi. Aucun dégel général du Texas ne découle de cet événement.",
+    "countries": [
+      "US"
+    ],
+    "topics": [
+      "grid",
+      "planning",
+      "power"
+    ],
+    "type": "project",
+    "sourceIds": [
+      "curebot18-20261228-63",
+      "curebot18-20261228-67"
+    ],
+    "territory": "Temple, Texas"
+  },
+  {
+    "id": "us-erin-brockovich-dc-mobilisation-2026",
+    "date": "2026",
+    "title": "États-Unis — mobilisation d’Erin Brockovich autour des data centers",
+    "summary": "La presse rapporte que la militante a lancé en avril 2026 un appel à témoignages auprès des riverains, notamment sur l’eau, le bruit et l’électricité. Le nombre de témoignages et les effets allégués ne constituent pas des mesures sanitaires, ni une campagne rattachée à des États particuliers.",
+    "countries": [
+      "US"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "power"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-65"
+    ]
+  },
+  {
+    "id": "fr-romilly-panafrance-land-sale-2026",
+    "date": "2026-12-15",
+    "title": "Romilly-sur-Seine — vente foncière à PanaFrance rapportée",
+    "summary": "L’Est éclair rapporte la signature le 15 décembre de la vente d’environ 39 ha de l’ex-aérodrome par la CCPRS à PanaFrance. Dans un entretien distinct le porteur envisage des dossiers d’autorisation au T3 2027, des travaux mi-2029 puis une mise en service fin 2031, conditionnés au raccordement. 650 MW sont un objectif de raccordement évoqué par le promoteur, non une capacité ferme ; emplois, recettes et chaleur sont des estimations. Les actes fonciers originaux n’ont pas été consultés.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "planning",
+      "territory",
+      "grid",
+      "power"
+    ],
+    "type": "project",
+    "sourceIds": [
+      "curebot18-20261228-40",
+      "curebot18-20261228-52"
+    ],
+    "territory": "Romilly-sur-Seine, Aube"
+  },
+  {
+    "id": "fr-mistral-ulis-gps-financing-2026",
+    "date": "2026-12-15",
+    "title": "Les Ulis — garantie publique pour le financement de Mistral",
+    "summary": "Bpifrance Assurance Export confirme une garantie des projets stratégiques de 114,5 M€ sur 229 M€ de dette bancaire pour une infrastructure de calcul Mistral aux Ulis, première mobilisation du dispositif pour un projet d’IA. Il s’agit d’une garantie de financement à hauteur de 50 % de la dette, pas d’une subvention équivalente, garantie de raccordement ou mise en service.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "sovereignty",
+      "planning",
+      "tax"
+    ],
+    "type": "project",
+    "sourceIds": [
+      "fr-bpi-mistral-gps-20261215",
+      "curebot18-20261228-55"
+    ],
+    "territory": "Les Ulis, Essonne"
+  },
+  {
+    "id": "fr-nozay-acoustic-demands-2026",
+    "date": "2026",
+    "title": "Nozay / Marcoussis — demandes de garanties acoustiques",
+    "summary": "Presse Agence rapporte des plaintes liées au bruit à Marcoussis et des demandes de garanties acoustiques de la municipalité de Nozay avant l’instruction de l’autorisation pour un projet Data4. Aucun refus ou permis délivré établi par cette source. Les allégations de nuisances et l’analyse juridique de l’article ne sont pas des mesures ni des règles nouvelles.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "planning"
+    ],
+    "type": "context",
+    "sourceIds": [
+      "curebot18-20261228-56"
+    ],
+    "territory": "Nozay / Marcoussis, Essonne",
+    "actorIds": [
+      "fr-data4"
+    ]
+  },
+  {
+    "id": "fr-ovhcloud-strike-2026",
+    "date": "2026-12-14",
+    "title": "OVHcloud — extension de la grève des techniciens",
+    "summary": "Next rapporte que le mouvement commencé le 10 décembre à Gravelines s’étend le 14 décembre à Roubaix et Strasbourg. Les revendications syndicales concernent effectifs, salaires et conditions de travail, dont les fortes températures. Aucun arrêt de service ou impact réseau établi.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "planning"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-58"
+    ],
+    "territory": "Gravelines, Roubaix, Strasbourg"
+  },
+  {
+    "id": "fr-blyes-opposition-march-2026",
+    "date": "2026-12-13",
+    "title": "Blyes — marche du collectif Citoy’Ain",
+    "summary": "Le Progrès du 14 décembre rapporte une marche d’une cinquantaine d’opposants la veille, et une pétition dépassant mille signatures selon le collectif. Les inquiétudes portent sur puissance, nuisances et ressources ; aucun résultat d’enquête ou recours déposé n’est déduit.",
+    "countries": [
+      "FR"
+    ],
+    "topics": [
+      "territory",
+      "environment",
+      "grid"
+    ],
+    "type": "mobilisation",
+    "sourceIds": [
+      "curebot18-20261228-64"
+    ],
+    "territory": "Blyes, Ain"
+  },
+  {
+    "id": "it-bari-adriatic-dc-campus-2026",
+    "date": "2026",
+    "title": "Bari — campus Adriatic DC annoncé",
+    "summary": "DCMag rapporte un projet de reconversion de friche à Bari, prévu par phases, avec deux autres campus envisagés à Brindisi. Le développeur évoque un objectif de raccordement de 500 MW auprès de Terna et un approvisionnement transitoire/appoint adossé à une centrale à gaz existante. Ni 1 GW de campus ni 500 MW d’accès ferme ne sont indépendamment confirmés ; investissement et clients restent conditionnels.",
+    "countries": [
+      "IT"
+    ],
+    "topics": [
+      "planning",
+      "grid",
+      "power",
+      "supply"
+    ],
+    "type": "project",
+    "sourceIds": [
+      "curebot18-20261228-70"
+    ],
+    "territory": "Bari / Brindisi, Pouilles"
   }
 ]

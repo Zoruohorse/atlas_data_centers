@@ -1,6 +1,6 @@
 # Performance environnementale, chaleur, eau et reporting
 
-> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-14. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
+> Vue dérivée automatiquement des JSON du dépôt. Révision documentaire : 2026-12-28. Les statuts reflètent la base, pas une vérification juridique en temps réel. Les sources originales restent la référence. Ne pas modifier cette page à la main.
 
 [Retour à l'index](../index.md)
 
@@ -106,13 +106,13 @@ Sources : [Texte officiel · EUR-Lex](<https://eur-lex.europa.eu/eli/reg_del/202
 
 - Identifiant : `eu-minimum-standards-consultation-2026` · 2026-09-21 · Union européenne · Consultation
 - Fiche cartographique : [Europe](https://zoruohorse.github.io/atlas_data_centers/)
-- Échéance : Clôture de la consultation le 14 décembre 2026.
+- Échéance : Consultation terminée le 14 décembre 2026 ; proposition législative envisagée au T2 2027, jour non fixé.
 
-La Commission consulte sur des normes minimales de performance pour les centres de données. La consultation alimente les travaux préparatoires d’une proposition législative annoncée pour le deuxième trimestre 2027.
+La Commission consulte sur des normes minimales de performance pour les centres de données. La consultation alimente les travaux préparatoires d’une proposition législative annoncée pour le deuxième trimestre 2027. La page actualisée de la Commission confirme que la période de consultation s’est terminée le 14 décembre. Le projet de règles reste en préparation, sans texte adopté identifié.
 
 **Opérateurs :** Suivre les métriques et seuils envisagés.
 
-Sources : [Avis de consultation · Commission européenne](<https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en?prefLang=fr>) (primaire) · [Étude préparatoire · Commission européenne](<https://energy.ec.europa.eu/resources/preparatory-studies/minimum-performance-standards-eu-data-centres_en>) (primaire) · [De nouvelles règles vertes et labels européens pour encadrer les data centres](<https://fr.euronews.com/2026/11/26/de-nouvelles-regles-vertes-et-labels-europeens-pour-encadrer-les-data-centres>) (analyse). Autres références : voir `eu-minimum-standards-consultation-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+Sources : [Avis de consultation · Commission européenne](<https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en?prefLang=fr>) (primaire) · [Étude préparatoire · Commission européenne](<https://energy.ec.europa.eu/resources/preparatory-studies/minimum-performance-standards-eu-data-centres_en>) (primaire) · [Commission européenne · consultation tenue du 21 septembre au 14 décembre](<https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en?etrans=de&prefLang=de>) (primaire). Autres références : voir `eu-minimum-standards-consultation-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ### Étiquetage européen — acte délégué C(2026) 3472
 
@@ -218,6 +218,29 @@ Sources : [MIT — étude PNAS, DOI 10.1073/pnas.2629795123](<https://cs3.mit.ed
 Une étude modélise les émissions supplémentaires de production électrique attribuables aux centres de données en 2023 et estime environ 650 décès prématurés attribuables (intervalle 95 % : 559–740). Il s’agit d’une estimation épidémiologique et de dispersion à l’échelle nationale, non d’un décompte de décès individuels constatés ni de la seule pollution sur site. L’article de décembre relaie la publication de novembre.
 
 Sources : [Environmental Research Letters — étude du 19 novembre](<https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4/meta>) (primaire) · [MIT News — présentation de l’étude](<https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119>) (primaire) · [Euronews — étude de mortalité attribuable](<https://fr.euronews.com/2026/12/09/etude-du-mit-la-pollution-liee-aux-centres-de-donnees-a-contribue-a-650-morts-aux-etats-un>) (analyse). Autres références : voir `us-mit-grid-air-quality-health-study-2026` dans [events.json](../../data/events.json) et [sources.json](../../data/sources.json).
+
+### Lombardie — loi régionale 34/2026 modifiant le cadre des data centers
+
+- Identifiant : `it-lombardy-law34-amendment-2026` · 2026-12-16 · IT — Lombardie · Application
+- Fiche cartographique : [IT](https://zoruohorse.github.io/atlas_data_centers/#IT)
+- Date d'effet renseignée : 2026-12-17
+
+La loi régionale n°34 du 14 décembre, art. 9, modifie la loi 11/2026 ; publication au BURL n°51 du 16 décembre et entrée en vigueur le 17 selon les analyses concordantes. Parmi les évolutions rapportées : au moins 60 % des besoins annuels en électricité des sites nouveaux et extensions couverts par des renouvelables (autoconsommation, accords d’achat ou garanties d’origine, contrôle annuel), restriction des systèmes consommant de l’eau avec exceptions dont circuits fermés avec appoint, solution de connexion à des postes existants autorisés ou en projet, majorations du coût de construction de 300 % sur certains terrains agricoles et de 500 % en zones régionales protégées. Les exemptions transitoires dépendent notamment des décisions environnementales déjà obtenues au 17 décembre ; vérifier chaque disposition. Le registre régional confirme la loi ; le lien vers le texte officiel intégral est inaccessible à l’ouverture. Les détails proviennent d’analyses concordantes qui citent l’article 9 ; pas de prohibition générale des terres agricoles ni exigence d’additionnalité déduite.
+
+**Opérateurs :** Vérifier la situation environnementale du projet, le foncier, le refroidissement, la preuve de couverture renouvelable et les conditions du raccordement.
+
+**Réseau :** Solution de connexion à un poste existant, autorisé ou en projet selon les analyses ; vérifier exceptions et pièces avant application.
+
+Sources : [Conseil régional de Lombardie · loi régionale 34 du 14 décembre 2026, art. 9 (référence)](<https://normelombardia.consiglio.regione.lombardia.it/normelombardia/accessibile/main.aspx?iddoc=lr002026121400034&view=showdoc>) (primaire) · [Conseil régional de Lombardie · registre des lois régionales](<https://www.consiglio.regione.lombardia.it/wps/portal/crl/home/leggi-e-banche>) (primaire) · [ANCE Lombardia · analyse du 17 décembre](<https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/>) (analyse). Autres références : voir `it-lombardy-law34-amendment-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
+
+### Italie — lignes directrices nationales pour les centres de données
+
+- Identifiant : `it-mimit-national-guidelines-2026` · 2026-12-22 · IT · Annonce officielle
+- Fiche cartographique : [IT](https://zoruohorse.github.io/atlas_data_centers/#IT)
+
+Le MIMIT transmet à la Conferenza Unificata le projet de lignes directrices nationales relatif à la localisation, la réalisation et la gestion des data centers, après échange avec régions, communes, IDA, MASE et département de transformation numérique. Le document vise des critères communs de localisation et de soutenabilité des projets. La transmission institutionnelle est confirmée, mais ni adoption définitive ni force obligatoire générale ne sont établies. La proposition de délégation S.1821, adoptée à la Chambre le 24 février, est distincte et en examen au Sénat. Le communiqué précise une cartographie non contraignante des sites d’au moins 6 000 m² dans SINFI, la priorité aux zones déjà équipées ou aux friches, ainsi qu’une grille suggérée d’efficacité énergétique et hydrique, chaleur, renouvelables, stockage et compensations. Les collectivités pourraient accorder des incitations selon ces critères.
+
+Sources : [MIMIT · transmission des lignes directrices à la Conferenza Unificata](<https://www.mimit.gov.it/it/notizie-stampa/data-center-mimit-invia-le-linee-guida-alla-conferenza-unificata>) (primaire) · [MIMIT · proposition adressée aux collectivités](<https://www.mimit.gov.it/it/notizie-stampa/data-center-mimit-invia-a-enti-locali-proposta-linee-guida-nazionali>) (primaire) · [Sénat italien · dossier S. 1821](<https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59943&tab=datiGenerali>) (primaire). Autres références : voir `it-mimit-national-guidelines-2026` dans [regulations.json](../../data/regulations.json) et [sources.json](../../data/sources.json).
 
 ## Explorer l'ensemble des documents associés
 

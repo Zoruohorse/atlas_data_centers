@@ -275,6 +275,26 @@
     "us-mit-grid-air-quality-health-study-2026": {
       "level": "context",
       "states": []
+    },
+    "us-tax-ai-data-centers-act-2026": {
+      "level": "federal",
+      "states": []
+    },
+    "us-ms-colossus2-litigation-2026": {
+      "level": "local",
+      "states": [
+        "MS"
+      ]
+    },
+    "us-tx-rowan-temple-pause-reported-2026": {
+      "level": "local",
+      "states": [
+        "TX"
+      ]
+    },
+    "us-erin-brockovich-dc-mobilisation-2026": {
+      "level": "context",
+      "states": []
     }
   },
   "snapshot": {
